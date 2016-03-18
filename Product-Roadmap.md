@@ -6,7 +6,7 @@ The four themes we’re addressing in the near future include:
 - deciding to use the standards, 
 - working with the standards, 
 - giving back (contributing) to the standards, and 
-- and using a federal website that incorporates the standards as a member of the public. the standards as an end user. 
+- and using a federal website that incorporates the standards as a member of the public.
 
 
 ##Themes##
