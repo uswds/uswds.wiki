@@ -3,10 +3,10 @@
 Here, you’ll find our product roadmap — an up-to-date report on the work we’re doing. 
 
 The four themes we’re addressing in the near future include: 
-- deciding to use the standards, 
-- working with the standards, 
-- giving back (contributing) to the standards, and 
-- and using a federal website that incorporates the standards as a member of the public.
+- Deciding to use the standards
+- Working with the standards
+- Giving back (contributing) to the standards
+- Using a federal website that incorporates the standards as a member of the public
 
 
 ##Themes##
