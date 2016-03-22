@@ -3,10 +3,10 @@
 Here, you’ll find our product roadmap — an up-to-date report on the work we’re doing. 
 
 The four themes we’re addressing in the near future include: 
-- Deciding to use the standards
-- Working with the standards
-- Giving back (contributing) to the standards
-- Using a federal website that incorporates the standards as a member of the public
+- Deciding to use the Standards
+- Working with the Standards
+- Giving back (contributing) to the Standards
+- Using a federal website that incorporates the Standards as a member of the public
 
 
 ##Themes##
@@ -41,7 +41,7 @@ The four themes we’re addressing in the near future include:
  - Contribution guidelines for both designers and developers.
 
 ###General public###
-- Members of the public  want easy-to-use forms and interactions.
+- Members of the public want easy-to-use forms and interactions.
  - Form patterns that include recommendations for just-in-time instructions.
  - Form templates structured in short chunks. 
  - Form patterns that allow for easy recovery of mistakes.
