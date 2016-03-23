@@ -16,18 +16,22 @@ Our roadmap provides a more granular view of what we’ll be working on. In gene
 * Menu navigation
 * Site navigation 
 * Additional components, including headers and navigation
+
 2) **Forms**
 * Simple forms (one page or shorter)
 * Long forms (longer than one page)
 * Form language
+
 3) **Security**
 * Logins, passwords, and 2FA
 * Establishing site trust and credibility
 * Electronic signatures
+
 4) **Notifications and communication** 
 * Breaking news alerts
 * Presenting data
 * Other components, as necessary
+
 5) **Other components**
 * Search patterns
 * Transaction flows
