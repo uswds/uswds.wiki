@@ -14,6 +14,8 @@ We also take into account the needs of those who are implementing government web
 
 Finally, we strive to create components that are broadly applicable and can be reused by numerous agencies. In addition to being more cost-effective than single- or limited-use tools, reusable tools also provide value to a greater number of agencies and individuals, which is another of our goals. 
 
+### Tools and components we’ll be addressing
+
 Our roadmap provides a more granular view of what we’ll be working on. In general, here are the categories of tools and components we’ll be addressing:
 
 1.) **Components for standing up a site quickly**
