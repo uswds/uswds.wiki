@@ -16,7 +16,7 @@ Finally, we strive to create components that are broadly applicable and can be r
 
 Our roadmap provides a more granular view of what we’ll be working on. In general, here are the categories of tools and components we’ll be addressing:
 
-1) **Components for standing up a site quickly**
+1.) **Components for standing up a site quickly**
 * Front end scaffolding (HTML, JavaScript, and CSS)
 * Application shell (header/footer)
 * User registration forms
@@ -25,22 +25,22 @@ Our roadmap provides a more granular view of what we’ll be working on. In gene
 * Site navigation 
 * Additional components, including headers and navigation
 
-2) **Forms**
+2.) **Forms**
 * Simple forms (one page or shorter)
 * Long forms (longer than one page)
 * Form language
 
-3) **Security**
+3.) **Security**
 * Logins, passwords, and 2FA
 * Establishing site trust and credibility
 * Electronic signatures
 
-4) **Notifications and communication** 
+4.) **Notifications and communication** 
 * Breaking news alerts
 * Presenting data
 * Other components, as necessary
 
-5) **Other components**
+5.) **Other components**
 * Search patterns
 * Transaction flows
 * Other components, as necessary
