@@ -1,5 +1,3 @@
-#Product roadmap#
-
 Here, you’ll find our product roadmap — an up-to-date report on the work we’re doing. 
 
 The four themes we’re addressing in the near future include: 
