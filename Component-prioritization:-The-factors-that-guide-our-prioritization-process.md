@@ -6,7 +6,7 @@ Along similar lines, we’d like to provide more insight into how we’re choosi
 
 The general public’s needs are by far the most important factor influencing how we add to and refine the Draft U.S. Web Design Standards. Our primary goal is to provide developers and designers with the components they need to create functional, accessible, and easy-to-use government websites. This, in turn, helps members of the public more easily access the resources they need. Every part of the Standards, from colors to code, meets high accessibility standards and is [Section 508](http://www.section508.gov/summary-section508-standards) compliant, meaning sites built using the Standards have a broader reach.
 
-## Agency needs
+## Implementer needs
 
 We also take into account the needs of those who are implementing government websites and using the Standards. The Standards are intended to be used to create consistent, trustworthy, and enjoyable digital experiences. We frequently consult with our agency partners and other interested groups to determine how best to represent their needs via the components we develop.
 
