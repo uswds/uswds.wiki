@@ -1,8 +1,16 @@
 We recently published an initial version of our [product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap) to provide interested folks a better sense of what tasks we’ll be undertaking (and in what relative order). 
 
-Along similar lines, we’d like to provide more insight into how we’re choosing the order in which we research, build, and test new components. The general public’s needs are by far the most important factor influencing how we add to and refine the Draft U.S. Web Design Standards. Our primary goal is to provide developers and designers with the components they need to create functional, accessible, and easy-to-use government websites. This, in turn, helps members of the public more easily access the resources they need. Every part of the Standards, from colors to code, meets high accessibility standards and is [Section 508](http://www.section508.gov/summary-section508-standards) compliant, meaning sites built using the Standards have a broader reach.
+Along similar lines, we’d like to provide more insight into how we’re choosing the order in which we research, build, and test new components. 
+
+## General public’s needs
+
+The general public’s needs are by far the most important factor influencing how we add to and refine the Draft U.S. Web Design Standards. Our primary goal is to provide developers and designers with the components they need to create functional, accessible, and easy-to-use government websites. This, in turn, helps members of the public more easily access the resources they need. Every part of the Standards, from colors to code, meets high accessibility standards and is [Section 508](http://www.section508.gov/summary-section508-standards) compliant, meaning sites built using the Standards have a broader reach.
+
+## Agency needs
 
 We also take into account the needs of those who are implementing government websites and using the Standards. The Standards are intended to be used to create consistent, trustworthy, and enjoyable digital experiences. We frequently consult with our agency partners and other interested groups to determine how best to represent their needs via the components we develop.
+
+## Reusability
 
 Finally, we strive to create components that are broadly applicable and can be reused by numerous agencies. In addition to being more cost-effective than single- or limited-use tools, reusable tools also provide value to a greater number of agencies and individuals, which is another of our goals. 
 
