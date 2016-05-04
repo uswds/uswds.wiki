@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## node-sass@3.6.0 / Node 6 Error
 
 There is a known issue between the node-sass 3.6.0 and Node 6 release. If you see the error output below, be sure to upgrade to `node-sass@v3.7.0`. See the following issue thread for more information: https://github.com/sass/node-sass/issues/1484 
