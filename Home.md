@@ -1,4 +1,4 @@
-## Welcome to the Draft U.S. Web Design Standards wiki!
+Welcome to the Draft U.S. Web Design Standards wiki!
 
 ### [Product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap)
 This is work that we intend to work on in the immediate future.
