@@ -29,7 +29,6 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 * **In progress:** Work that has been assigned and is currently being worked on.
 * **Need more info:** There is not enough information in order to move forward. Information is requested from the submitter or team member is assigned to research. 
 * **On Hold:** Work is currently paused, or not able to move forward due to conflict.
-* **Pending:** Pending review needed for acceptance.
 * **Review needed:** Pull request review needed.
 * **Revisions needed:** Requires corrections based on team feedback.
 
