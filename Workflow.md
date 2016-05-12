@@ -1,4 +1,6 @@
-This page is meant to help define the workflow process the core team uses. Check out our [Waffle board](https://waffle.io/18F/web-design-standards) to see our current workflow status and what we are currently working on.
+This page is meant to help define the workflow process the core team uses. Check out our [Waffle board](https://waffle.io/18F/web-design-standards) to see our current workflow status and what we are currently working on. 
+
+For more information about our labeling system, head on over to our [label glossary](https://github.com/18F/web-design-standards/wiki/Label-glossary).
 
 ## Issues
 The table below outlines the steps and processes the core team takes when reviewing issues that have been submitted to the repo.
