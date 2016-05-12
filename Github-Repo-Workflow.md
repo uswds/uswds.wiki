@@ -1,0 +1,119 @@
+This page is meant to help define the workflow process the core team uses. Check out our [Waffle board](https://waffle.io/18F/web-design-standards) to see our current workflow status and what we are currently working on.
+
+## Issues
+The table below outlines the steps and processes the core team takes when reviewing issues that have been submitted to the repo.
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col" align="left">Phase</th>
+      <th scope="col" align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" align="left">Inbox</th>
+      <td>Catch all for everything that is new. Next step is moving into the Backlog.</td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Backlog</th>
+      <td>
+        <ul>
+          <li>Add “[Status] Backlog”</li>
+          <li>Add Type[s]</li>
+          <li>Add Category/ies</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Ready</th>
+      <td>
+        <ul>
+          <li>Add “[Status] Accepted”</li>
+          <li>Remove “[Status] Backlog”</li>
+          <li>Add “[Status] Help wanted”</li>
+          <li>Add Priority/ies</li>
+          <li>Add any relevant milestones, relating back to user stories</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">In Progress</th>
+      <td>
+        <ul>
+          <li>Add assignee; person who is working on the solve</li>
+          <li>Add “[Status] In Progress”</li>
+          <li>Remove “[Status] Accepted” and “[Status] Help wanted”</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Review/QA</th>
+      <td>
+        <li>Pull request has been merged</li>
+        <li>Test on staging site</li>
+        <li>Add “[Status] Review needed”</li>
+        <li>Remove “[Status] In progress”</li>
+      </td>
+    </tr>
+    <tr>
+    <tr>
+      <th scope="row" align="left">Done</th>
+      <td>Code has passed all automated tests, manual checks and content reviews from core team members. It has also been reviewed on staging. Issue is closed.</td>
+    </tr>
+  </tbody>
+</table>
+
+## Pull requests
+The table below outlines the steps and processes the core team takes when reviewing pull requests that have been submitted to the repo.
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col" align="left">Phase</th>
+      <th scope="col" align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" align="left">Inbox</th>
+      <td>Catch all for everything that is new. Next step is moving into the Backlog.</td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Backlog</th>
+      <td>
+        <ul>
+          <li>Add “[Status] Backlog”</li>
+          <li>Add Type[s]</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Ready</th>
+      <td>
+        <ul>
+          <li>Add “[Status] Accepted”</li>
+          <li>Remove “[Status] Backlog”</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">In Progress</th>
+      <td>
+        <ul>
+          <li>Add assignee; person who is reviewing pull request</li>
+          <li>Add “[Status] In Progress”</li>
+          <li>Remove “[Status] Accepted”</li>
+        </ul>
+      </td>
+    </tr>
+     <tr>
+      <th scope="row" align="left">Review/QA</th>
+      <td>Statement adopted by the Continental Congress declaring independence from the British Empire.</td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Done</th>
+      <td>Code has passed all automated tests, manual checks and content reviews from core team members. It has also been merged in to the staging branch.</td>
+    </tr>
+  </tbody>
+</table>
