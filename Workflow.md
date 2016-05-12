@@ -111,7 +111,10 @@ The table below outlines the steps and processes the core team takes when review
     </tr>
      <tr>
       <th scope="row" align="left">Review/QA</th>
-      <td>Statement adopted by the Continental Congress declaring independence from the British Empire.</td>
+      <td>
+        <li>Add “[Status] Review needed”</li>
+        <li>Remove “[Status] In Progress”</li>
+      </td>
     </tr>
     <tr>
       <th scope="row" align="left">Done</th>
