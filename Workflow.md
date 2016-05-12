@@ -61,7 +61,7 @@ The table below outlines the steps and processes the core team takes when review
     <tr>
     <tr>
       <th scope="row" align="left">Done</th>
-      <td>Code has passed all automated tests, manual checks and content reviews from core team members. It has also been reviewed on staging. Issue is closed.</td>
+      <td>Code has passed all automated tests, manual checks and content reviews from core team members. It has also been reviewed on staging for browser and device testing. Issue is closed.</td>
     </tr>
   </tbody>
 </table>
