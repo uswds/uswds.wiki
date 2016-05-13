@@ -2,7 +2,7 @@ The component maturity scale is a way to indicate the level of robustness of any
 
 We should also clearly communicate the robustness of each new pattern to the folks using it by displaying the maturity level in the UI for each particular component and indicating the maturity in release notes and other documentation.
 
-The draft Design contribution guidelines (needs link) help define the activities that help move a component from one maturity level to the next. 
+The draft Design [contribution guidelines](https://github.com/18F/web-design-standards/blob/18f-pages-staging/.github/CONTRIBUTING.md) help define the activities that help move a component from one maturity level to the next. 
 
 
 This system is inspired by: http://usajobs.github.io/design-system/getting-started/#maturity (who outline a maturity scale of their own in Getting Started and who use these labels on the individual component page).
@@ -17,6 +17,9 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 ### Next level: Proposed
 
 
+***
+
+
 ## Proposed
 ### Definitions of done
 * Includes everything from the hypothesis phase and:
@@ -27,6 +30,10 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 
 ###Next phase: alpha
 
+
+***
+
+
 ## Alpha
 ### Definitions of done
 * Includes what is included in proposed and has been reviewed by the design team: 
@@ -34,6 +41,8 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
   * No secondary research that would explicitly reject the pattern has been surfaced (and/or secondary research supporting the pattern has been attached)
 
 ### Next phase: beta
+
+***
 
 ## Beta
 ### Definitions of done
@@ -45,6 +54,8 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 
 ### Next phase: recommended
 
+***
+
 ## Recommended
 ### Definitions of done
 *Includes everything in proposed, alpha, and beta stages as well as:
@@ -53,6 +64,8 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
   *Pattern has been in beta for [period of time] and external teams report few problems using it
 
 ### Next phase: deprecated
+
+***
 
 ## Deprecated
 ### Definitions of done
