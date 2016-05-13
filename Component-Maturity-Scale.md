@@ -46,11 +46,11 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 
 ## Beta
 ### Definitions of done
-*Includes everything in proposed and alpha stages as well as:
-  *Pattern is generally usable for people with relatively ‘normal’ digital literacy on multiple devices
-  *Pattern works in multiple configurations with other components in the standards
-  *First draft of documentation has been written
-  *Pattern is available in beta in the web design standards
+* Includes everything in proposed and alpha stages as well as:
+  * Pattern is generally usable for people with relatively ‘normal’ digital literacy on multiple devices
+  * Pattern works in multiple configurations with other components in the standards
+  * First draft of documentation has been written
+  * Pattern is available in beta in the web design standards
 
 ### Next phase: recommended
 
@@ -58,10 +58,10 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 
 ## Recommended
 ### Definitions of done
-*Includes everything in proposed, alpha, and beta stages as well as:
-  *Pattern has been proven to be easy to use for people with multiple disabilities (blind, low vision, cognitive disabilities, motor disabilities, low language and low digital literacy) on multiple devices.
-  *Documentation is complete
-  *Pattern has been in beta for [period of time] and external teams report few problems using it
+* Includes everything in proposed, alpha, and beta stages as well as:
+  * Pattern has been proven to be easy to use for people with multiple disabilities (blind, low vision, cognitive disabilities, motor disabilities, low language and low digital literacy) on multiple devices.
+  * Documentation is complete
+  * Pattern has been in beta for [period of time] and external teams report few problems using it
 
 ### Next phase: deprecated
 
