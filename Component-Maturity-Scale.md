@@ -2,7 +2,7 @@ The component maturity scale is a way to indicate the level of robustness of any
 
 We should also clearly communicate the robustness of each new pattern to the folks using it by displaying the maturity level in the UI for each particular component and indicating the maturity in release notes and other documentation.
 
-The draft Design [contribution guidelines](https://github.com/18F/web-design-standards/blob/18f-pages-staging/.github/CONTRIBUTING.md) help define the activities that help move a component from one maturity level to the next. 
+The draft design [contribution guidelines](https://github.com/18F/web-design-standards/blob/18f-pages-staging/.github/CONTRIBUTING.md) help define the activities that help move a component from one maturity level to the next. 
 
 
 This system is inspired by: http://usajobs.github.io/design-system/getting-started/#maturity (who outline a maturity scale of their own in Getting Started and who use these labels on the individual component page).
