@@ -2,6 +2,9 @@ This page is meant to help define the workflow process the core team uses. Check
 
 For more information about our labeling system, head on over to our [label glossary](https://github.com/18F/web-design-standards/wiki/Label-glossary).
 
+## Component Maturity Lifecycle
+Components of the draft web design standards have a defined maturity lifecycle that lives outside, but is related to, the workflow of issues and pull requests. You can find the maturity lifecycle here - https://github.com/18F/web-design-standards/wiki/Component-Maturity-Scale. This maturity model is meant to describe how a component goes from inception through becoming an official component of the draft web design standards. 
+
 ## Issues
 The table below outlines the steps and processes the core team takes when reviewing issues that have been submitted to the repo.
 
