@@ -44,3 +44,5 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 * **Maintenance:** Fixing product defects.
 * **Question**
 * **New:** A completely new, discrete unit added to the package. 
+* **Website:** Relates to the draft web design standards website
+* **Components:** Related to a specific component in the draft web design standards. 
