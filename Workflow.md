@@ -116,7 +116,7 @@ The table below outlines the steps and processes the core team takes when review
      <tr>
       <th scope="row" align="left">Review/QA</th>
       <td>
-        <li><strong>Skip this column.</strong> This phase is not necessary since the “In Progress” label is when the pull request is being reviewed.</li>
+        <strong>Skip this column.</strong> This phase is not necessary since the “In Progress” label is when the pull request is being reviewed.
       </td>
     </tr>
     <tr>
