@@ -20,7 +20,6 @@
 * Opportunity Project - http://opportunity.census.gov/
 * ITdashboard - https://itdashboard.gov
 * Federalist - https://federalist.18f.gov/
-* Social and Behavioral Sciences Team - https://sbst.gov/
 * Digital Contracting Cookbook - https://pages.18f.gov/contracting-cookbook/
 * OSBU Forecast - https://gsaforecast.gsa.gov/
 * 18F Micropurchasing - https://micropurchase.18f.gov/
