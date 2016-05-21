@@ -4,7 +4,7 @@
 * Federal Election Commission (FEC) - https://beta.fec.gov/
 * Social and Behavioral Sciences Team (SBST) - https://sbst.gov/
 * Vote.gov - https://vote.usa.gov/
-* USAJOBS - http://usajobs.github.io/design-system/
+* USAJOBS - https://usajobs.gov/
 * USDA New Farmers - https://newfarmers.usda.gov/
 * Template Tool - http://alexose.github.io/experiments/correspondence/
 * USGS Earthquake Hazards Program - http://earthquake.usgs.gov/theme/ http://earthquake.usgs.gov/earthquakes/eventpage/ci37272591#general_summary
