@@ -3,7 +3,7 @@
 * EPA e-manifest form - https://e-manifest.18f.gov/
 * Federal Election Commission (FEC) - https://beta.fec.gov/
 * Social and Behavioral Sciences Team (SBST) - https://sbst.gov/
-* Voter Registration - https://vote.usa.gov/
+* Vote.gov - https://vote.usa.gov/
 * USAJOBS - http://usajobs.github.io/design-system/
 * USDA New Farmers - https://newfarmers.usda.gov/
 * Template Tool - http://alexose.github.io/experiments/correspondence/
@@ -21,7 +21,6 @@
 * ITdashboard - https://itdashboard.gov
 * Federalist - https://federalist.18f.gov/
 * Social and Behavioral Sciences Team - https://sbst.gov/
-* vote.gov  vote.usa.gov
 * Digital Contracting Cookbook - https://pages.18f.gov/contracting-cookbook/
 * OSBU Forecast - https://gsaforecast.gsa.gov/
 * 18F Micropurchasing - https://micropurchase.18f.gov/
