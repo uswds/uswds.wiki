@@ -1,6 +1,6 @@
 - US Digital Service Playbook - https://playbook.cio.gov
 - Vets.gov - https://www.vets.gov/
-- EPA e-manifest form - https://e-manifest.18f.gov/web
+- EPA e-manifest form - https://e-manifest.18f.gov/
 - Federal Election Commission (FEC) - https://beta.fec.gov/
 - Social and Behavioral Sciences Team (SBST) - https://sbst.gov/
 - Voter Registration - https://vote.usa.gov/
