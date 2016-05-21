@@ -10,7 +10,7 @@
 * USGS Earthquake Hazards Program - http://earthquake.usgs.gov/theme/ http://earthquake.usgs.gov/earthquakes/eventpage/ci37272591#general_summary
 * We the People - Whitehouse Petitions - https://petitions.whitehouse.gov/
 * One page open source - https://pages.18f.gov/onepage-opensource/
-* cloud.gov cloud.gov
+* cloud.gov - https://cloud.gov
 * Compliance viewer - https://compliance-viewer.18f.gov/
 * Hack the Pay Gap - https://paygap.pif.gov/
 * National Week of Making - https://weekofmaking.pif.gov/
