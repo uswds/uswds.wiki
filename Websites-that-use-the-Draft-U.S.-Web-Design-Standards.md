@@ -27,4 +27,4 @@
 * Broadcasting Board of Governors - http://innovation.bbg.gov/
 * Navy 6th Fleet - http://www.c6f.navy.mil/
 
-Note: these websites are in different states of completion (e.g. prototype, MVP, live) and use the design standards at different levels of involvement (e.g. fonts, colors, components, frontend code).
+Note: these websites are in different states of completion (e.g. prototype, MVP, live) and use the design standards at different levels of involvement (e.g. fonts, colors, components, front end code).
