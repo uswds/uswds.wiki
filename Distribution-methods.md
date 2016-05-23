@@ -1,4 +1,4 @@
-This is to keep track of all the different distribution implementations of the Draft Standards.
+Here are all the different distribution implementations of the Draft Standards.
 
 | Type  | Author | URL |
 | ------------- | ------------- | ------------- |
