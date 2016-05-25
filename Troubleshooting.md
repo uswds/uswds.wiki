@@ -1,9 +1,9 @@
 ## node-sass@3.6.0 / Node 6 Error
 
-There is a known issue between the node-sass 3.6.0 and Node 6 release. If you see the error output below, be sure to upgrade to `node-sass@v3.7.0`. See the following issue thread for more information: https://github.com/sass/node-sass/issues/1484 
+There is a known issue between the node-sass 3.6.0 and Node 6 release. If you see the error output below, be sure to upgrade to `node-sass@v3.7.0`. See the following issue thread for more information: https://github.com/sass/node-sass/issues/1484
 
 ```
-➜  govt-wide-patternlibrary git:(18f-pages-staging) npm start
+➜  govt-wide-patternlibrary git:(staging) npm start
 
 > uswds@0.9.1 prestart /Users/mayaben-ari/Code/govt-wide-patternlibrary
 > gulp copy-vendor-sass
@@ -48,4 +48,4 @@ npm ERR! There is likely additional logging output above.
 
 npm ERR! Please include the following file with any support request:
 npm ERR!     /Users/mayaben-ari/Code/govt-wide-patternlibrary/npm-debug.log
-``` 
+```

@@ -19,9 +19,9 @@ Patch versions consist of backwards compatible bugs and security fixes.
 
 ## Release Process
 
-- `18f-pages-staging` branch [Default, not stable]
+- `staging` branch [Default, not stable]
 - `v0.9.x` [Stable]
-- `18f-pages` branch [Stable]
+- `master` branch [Stable]
 
 ### Alpha phase
 The alpha phase will have a deadline based off of the product roadmap or patch releases. At this point, we will cut v0.9.x (or subsequent default release branches) from staging.
