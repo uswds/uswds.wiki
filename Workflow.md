@@ -110,6 +110,7 @@ The table below outlines the steps and processes the core team takes when review
           <li>Add assignee; person who is reviewing pull request</li>
           <li>Add “[Status] In Progress”</li>
           <li>Remove “[Status] Accepted”</li>
+          <li>Remove “[Status] Review needed”</li>
         </ul>
       </td>
     </tr>
