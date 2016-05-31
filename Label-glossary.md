@@ -21,7 +21,7 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 ## Work Status
 * **Abandoned:** Contributor no longer responsive in correspondence.
 * **Accepted:** Reviewed and approved by core teammate, included on product roadmap.
-* **Backlog:** A build up of work that needs to be reviewed before moving to “Accepted”.
+* **Backlog:** A build up of work that’s been initially reviewed and correlating labels applied. It needs to be reviewed before moving to “Accepted”.
 * **Blocked:** Not able to move forward with work due to conflict.
 * **Completed:** Merged in and closed.
 * **Help wanted:** Contributors open to claiming and tackling. Description and acceptance criteria have been written.
