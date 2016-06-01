@@ -42,7 +42,7 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 * **Bug:** Error, failure, or flaw in the product.
 * **Enhancement:** Modification of product to enhance performance or correct faults for items that already exist.
 * **Maintenance:** Fixing product defects.
-* **Question**
+* **Question:** An inquiry asking for more information.
 * **New:** A completely new, discrete unit added to the package. 
 * **Website:** Relates to the draft web design standards website
 * **Components:** Related to a specific component in the draft web design standards. 
