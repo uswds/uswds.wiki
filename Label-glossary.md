@@ -39,7 +39,7 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 * **Minor:** A nice feature to have if there are resources, but the product functions well without it. Also known as "could be betters." (For example: feature requests, cosmetic enhancements)
 
 ## Type
-* **Bug:** Error, failure or flaw in the product.
+* **Bug:** Error, failure, or flaw in the product.
 * **Enhancement:** Modification of product to enhance performance or correct faults for items that already exist.
 * **Maintenance:** Fixing product defects.
 * **Question**
