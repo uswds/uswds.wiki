@@ -33,10 +33,10 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 * **Revisions needed:** Requires corrections based on team feedback.
 
 ## Priority
-* **Blocker:** Needs immediate attention. Prevents the product from working if it were released in that state. (e.g. build failing, tests not passing)
-* **Critical:** A critical requirement without which it is unacceptable to stakeholders. Impacts the applications functionality. (e.g. feature not working in all browsers, content not accessible to screen readers)
-* **Major:** A necessary but deferrable requirement which makes the product less usable but still functional. Does not impact the application’s functionality. (e.g. typos)
-* **Minor:** A nice feature to have if there are resources, but the product functions well without it. Also known as "could be betters." (e.g. feature requests, cosmetic enhancements)
+* **Blocker:** Needs immediate attention. Prevents the product from working if it were released in that state. (For example: build failing, tests not passing)
+* **Critical:** A critical requirement without which it is unacceptable to stakeholders. Impacts the applications functionality. (For example: feature not working in all browsers, content not accessible to screen readers)
+* **Major:** A necessary but deferrable requirement which makes the product less usable but still functional. Does not impact the application’s functionality. (For example: typos)
+* **Minor:** A nice feature to have if there are resources, but the product functions well without it. Also known as "could be betters." (For example: feature requests, cosmetic enhancements)
 
 ## Type
 * **Bug:** Error, failure or flaw in the product.
