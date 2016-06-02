@@ -60,7 +60,7 @@ This system is inspired by: http://usajobs.github.io/design-system/getting-start
 ### Definitions of done
 * Includes everything in proposed, alpha, and beta stages as well as:
   * Pattern has been proven to be easy to use for people with multiple disabilities (blind, low vision, cognitive disabilities, motor disabilities, low language and low digital literacy) on multiple devices.
-  * Documentation is complete
+  * Documentation is complete, including context of use rationale.
   * Pattern has been in beta for [period of time] and external teams report few problems using it
 
 ### Next phase: deprecated
