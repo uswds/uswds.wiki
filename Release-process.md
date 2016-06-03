@@ -1,4 +1,4 @@
-This page is to help outline the release cycle for the Draft U.S. Web Design Standards.
+This page is to help outline the [release cycle](https://github.com/18F/web-design-standards/releases) for the Draft U.S. Web Design Standards.
 
 ## Release numbering
 The Draft U.S. Web Design Standards leverages [semantic versioning](http://semver.org/) when assigning our release numbers. Here is an outline of how to determine what types of goals each version is looking to achieve now and in the future.
