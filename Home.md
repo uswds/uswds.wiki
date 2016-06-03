@@ -15,7 +15,7 @@ Official releases for the Draft U.S. Web Design Standards.
 ### [Troubleshooting](https://github.com/18F/web-design-standards/wiki/Troubleshooting)
 Troubleshooting guidance for known issues with the Draft U.S. Web Design Standards.
 
-### [Websites that use the Draft U.S. Web Design Standards](https://github.com/18F/web-design-standards/wiki/Websites-that-use-the-Draft-U.S.-Web-Design-Standards)
+### [Websites using the Standards](https://github.com/18F/web-design-standards/wiki/Websites-that-use-the-Draft-U.S.-Web-Design-Standards)
 
 ### [Workflow](https://github.com/18F/web-design-standards/wiki/Workflow)
 The workflow process process the core team uses for incoming issues and pull requests.
