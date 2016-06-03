@@ -24,9 +24,11 @@ Patch versions consist of backwards compatible bugs and security fixes.
 - `master` branch [Stable]
 
 ### Alpha phase
-The alpha phase will have a deadline based off of the product roadmap or patch releases. At this point, we will cut v0.9.x (or subsequent default release branches) from staging.
+The alpha phase will have a deadline based off of the product roadmap or patch releases. At this point, we will cut v0.9.x (or subsequent default release branches) from the `staging` branch into `release` branch.
 
 ### Beta phase
-Testing and updating any bug fixes that need to be completed prior to the final release. Bugs in this phase are considered "Release blockers" if it's a regression from a previous version or if it's an important bug in a new feature. The release comes out of beta once these bugs are resolved. Fixes will be merged into default branch and pulled into our release branch.
+Testing and updating any bug fixes that need to be completed prior to the final release. Bugs in this phase are considered "Release blockers" if it's a regression from a previous version or if it's an important bug in a new feature. The release comes out of beta once these bugs are resolved. Fixes will be merged into default branch and pulled into our release branch. Quality assurance testing is also to completed on our release instance.
 
-### Final
+### Final 
+
+🎉 🎉 🎉 
