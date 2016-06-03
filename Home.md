@@ -12,7 +12,7 @@ A glossary of the labels used on the Draft U.S. Web Design Standards to help you
 ### [Product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap)
 This is work that we intend to work on in the immediate future.
 
-### [Release process](https://github.com/18F/web-design-standards/releases)
+### [Release process](https://github.com/18F/web-design-standards/wiki/Release-Process)
 Official releases for the Draft U.S. Web Design Standards.
 
 ### [Troubleshooting](https://github.com/18F/web-design-standards/wiki/Troubleshooting)
