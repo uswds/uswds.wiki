@@ -20,7 +20,7 @@ Patch versions consist of backwards compatible bugs and security fixes.
 ## Release Process
 
 - `staging` branch [Default, not stable]
-- `v0.9.x` [Stable]
+- `release` [Not stable]
 - `master` branch [Stable]
 
 ### Alpha phase
