@@ -3,6 +3,12 @@ Welcome to the Draft U.S. Web Design Standards wiki!
 ### [Component prioritization](https://github.com/18F/web-design-standards/wiki/Component-prioritization:-The-factors-that-guide-our-prioritization-process)
 The factors that guide our UI component prioritization process.
 
+### [Component Maturity Scale](https://github.com/18F/web-design-standards/wiki/Component-Maturity-Scale)
+The defined maturity scale all components of the Draft U.S. Web Design Standards will progress though. 
+
+### [Contribution Guidelines: Design](https://github.com/18F/web-design-standards/wiki/Contribution-Guidelines:-Design)
+Interested in contributing a new design the Draft U.S. Web Design Standards? Find out how to get started using our Contribution Guidelines.
+
 ### [Distribution methods](https://github.com/18F/web-design-standards/wiki/Distribution-methods)
 A table of various distribution implementations of the Draft Standards.
 
