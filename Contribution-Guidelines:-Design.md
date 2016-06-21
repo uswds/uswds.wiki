@@ -37,7 +37,7 @@ Each new submission should:
  
 * Identify the user need your pattern solves.
 * Let us know why your submitted pattern is the best choice (including its advantages over alternative patterns). 
-* Include your original design files; if you’re unable to include your original files, please include a rendering of the design: a wireframe, design mockup, interaction pattern, or prototype.
+* Include your original design files; if you’re unable to include your original files, please include a rendering of the design: a wireframe, design mockup, interaction pattern, or prototype. We also ask that the files you submit contain only the components being added or modified. A member of our team will then take your artwork and make all corresponding updates to the master sticker sheet files.
 * If you’re proposing a content change, please include a complete draft of the content you’re recommending and explain how it reflects the conventions of the 18F Content Guide. If you’re proposing minor changes —spelling corrections, corrections of typos, and so on — you can disregard this step. 
 * Describe any primary or secondary research that supports this pattern. This description should include the research methods used, description of participants, and links to supporting documentation, including interview protocols, prototype(s) used, and so on.
 
