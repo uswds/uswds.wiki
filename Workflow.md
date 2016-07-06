@@ -46,7 +46,7 @@ The table below outlines the steps and processes the core team takes when review
       <th scope="row" align="left">In Progress</th>
       <td>
         <ul>
-          <li>Add assignee; person who is working on the solve</li>
+          <li>Add assignee; whomever is working on a solve for this issue. This could easily be a contributor who has submitted a pull request that solves to the issue.</li>
           <li>Add “[Status] In Progress”</li>
           <li>Remove “[Status] Accepted” and “[Status] Help wanted”</li>
         </ul>
@@ -108,16 +108,20 @@ The table below outlines the steps and processes the core team takes when review
       <td>
         <ul>
           <li>Add assignee; person who is reviewing pull request</li>
-          <li>Add “[Status] In Progress”</li>
+          <li>Add “[Status] In Progress”*</li>
           <li>Remove “[Status] Accepted”</li>
           <li>Remove “[Status] Review needed”</li>
         </ul>
+        * If the pull request is a “Work in Progress” (WIP) it will move into this column. Otherwise, skip this column and move directly to Review/QA.
       </td>
     </tr>
      <tr>
       <th scope="row" align="left">Review/QA</th>
       <td>
-        <strong>Skip this column.</strong> This phase is not necessary since the “In Progress” label is when the pull request is being reviewed.
+        <ul>
+          <li>Add assignee; person who is reviewing pull request</li>
+          <li>Add “[Status] Review needed”</li>
+        </ul>
       </td>
     </tr>
     <tr>
