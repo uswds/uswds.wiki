@@ -14,12 +14,6 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
 * The core team has decided to tackle this UI pattern.
 * The pattern has been listed in the public roadmap.
 
-### Next phase: Proposed
-
-
-***
-
-
 ## Proposed
 ### Definitions of done
 * Includes everything from the hypothesis phase, as well as:
@@ -28,21 +22,11 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
   * Includes a rendering of the design: a wireframe, design mock-up, interaction pattern, prototype, or (link to) a finished pattern.
   * Describes any primary or secondary research that supports this pattern (include who you tested with, what kind of research you conducted, and links to any supporting documentation, including interview protocols, prototype used, and so on).
 
-###Next phase: alpha
-
-
-***
-
-
 ## Alpha
 ### Definitions of done
 * Includes everything from the proposed phase, which has been reviewed by the design team, as well as:
   * The pattern has passed all heuristic assessments.
   * Our team hasn't surfaced any secondary research that would explicitly reject the pattern (Alternatively: The person submitting the pattern has attached secondary research that supports it).
-
-### Next phase: beta
-
-***
 
 ## Beta
 ### Definitions of done
@@ -52,20 +36,12 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
   * First draft of documentation is written.
   * Pattern is available in beta in the Draft U.S. Web Design Standards.
 
-### Next phase: recommended
-
-***
-
 ## Recommended
 ### Definitions of done
 * Includes everything in the proposed, alpha, and beta phases, as well as:
   * Pattern is usable, on multiple devices, by people with multiple disabilities (blind, low vision, cognitive disabilities, motor disabilities, low language skills, low digital literacy, and more).
   * Documentation, including context of use rationale, is complete.
   * Pattern has been in beta for [period of time] and external teams report few problems using it.
-
-### Next phase: deprecated
-
-***
 
 ## Deprecated
 ### Definitions of done
