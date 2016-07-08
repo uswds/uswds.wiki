@@ -1,50 +1,38 @@
-Here, you’ll find our product roadmap — an up-to-date report on the work we’re doing. 
+Here, you’ll find our product roadmap — a prioritized summary of the work we’re doing to improve and expand the Standards. 
 
-The four themes we’re addressing in the near future include: 
+Each milestone includes objectives that relate to one of our four themes: 
 - Deciding to use the Standards
-- Working with the Standards
-- Giving back (contributing) to the Standards
-- Using a federal website that incorporates the Standards as a member of the public
+- Working with the Standards 
+- Contributing to the Standards
+- Using a federal website built with the Standards
 
+##Milestone 1##
 
-##Themes##
+- A public, up-to-date product road map.
+- A public maintenance plan.
+- A bare-bones HTML starter page, with CSS and JS pre-linked and necessary tags and classes.
+- Defined processes for active and public implementer support.
+- Contribution guidelines for both designers and developers.
+- Form patterns that include recommendations for just-in-time instructions.
+- UI components are comprised of clean, semantic code.
+- Simple "Getting Started" process and instructions.
+- A core set of common, usable web components.
+- Ready to go HTML templates (and related design stencils) for common types of government site pages.
 
-###Deciding to use the Standards###
-- Decision makers, designers, and developers want to know if the Standards will work for their projects.
- - A public, up-to-date product road map.
- - UI components are comprised of clean, semantic code. 
- - The Standards offer core set of common, usable web components.
- - Deciders and implementers want to see case studies so they can assess whether it will work for their project.
- - Deciders want to know that they can customize the standards to fit their agency's brands and needs. Implementers want to be able to do this easily.
-- Decision makers, designers, and developers want to know how the Standards will be maintained.
- - A public maintenance plan.
- - Guidance on how to manage updates to the standards in individual projects.
-- Contract managers want to know how to include use of the Standards in their contracts.
- - Boilerplate language to include in government contracts.
+##Milestone 2##
+- Form templates structured in short chunks.
+- Language toggle and other web components related to multilingual sites.
+- Case studies that illustrate how the Standards can be used.
+- Boilerplate language to include in government contracts.
+- The ability to quickly copy and paste code from the website.
+- Concise, focused documentation that is easy to find but out of the way.
+- Form patterns that allow for easy recovery of mistakes.
+- Website chrome in Spanish.
+- Easy ways to customize the Standards to fit an agency’s brand and needs.
+- Design stencils and assets.
 
-###Working with the Standards###
-- Designers and developers need to be able to get started quickly.
- - A bare-bones HTML starter page, with CSS and JS pre-linked and necessary tags and classes.
- - Simple "Getting Started" process and instructions.
- - Ready to go HTML templates (and related design stencils) for common types of government site pages. 
- - Ability to quickly copy/paste code from the website.
- - Design stencils and assets. 
- - A starter project representing a simple, static site with a few common pages.
-- Designers and developers want to know where to go for help.
- - Defined processes for active and public implementer support.
- - Concise, focused documentation that is easy to find but out of the way.
-
-###Giving back###
-- Contributors want to know how to share their suggestions for improving the Standards.
- - Contribution guidelines for both designers and developers.
-
-###General public###
-- Members of the public want easy-to-use forms and interactions.
- - Form patterns that include recommendations for just-in-time instructions.
- - Form templates structured in short chunks. 
- - Form patterns that allow for easy recovery of mistakes.
- - Interaction patterns for "Save as you go" functionality.
- - Way-finding components, such as progress indicators. 
-- Non-native English speakers want to be able to read and understand the content.
- - Language toggle and other web components related to multilingual sites.
- - Website chrome in Spanish.
+##Milestone 3##
+- Interaction patterns for save-as-you-go functionality
+- Guidance on how to manage updates to the Standards in your own project.
+- A fork-able starter project representing a simple, static site with a few common pages.
+- Wayfinding components, such as progress indicators.
