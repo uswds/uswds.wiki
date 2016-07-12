@@ -7,7 +7,7 @@ Here are all the different distribution implementations of the Draft Standards.
 | A node-sass based NPM package  | @openbrian  | https://github.com/openbrian/18f-contrib-web-design-standards  |
 | Django  | @paultag (USDS)  | https://github.com/department-of-veterans-affairs/django-designstandards |
 | NuGet package  | [Abdul Ahad Monty](https://www.nuget.org/profiles/montyaahad)  | https://www.nuget.org/packages/web-design-standards/ |
-| WordPress theme  | @bbertucc  | https://github.com/bbertucc/us-web-design-standards-wp  |
+| WordPress theme  | @bbertucc  | https://github.com/BBGInnovate/bbgRedesign |
 :warning: **Some of the above are not affiliated with and have not been tested by the core team so use at your own discretion.**
 
 If you have new methods to add to the list, open an issue or send us an email and we will update the above.
