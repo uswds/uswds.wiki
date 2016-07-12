@@ -16,7 +16,7 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
 
 ## Proposed
 ### Definitions of done
-* Includes everything from the hypothesis phase, as well as:
+Includes everything from the hypothesis phase, as well as:
   * Identifies what user need the pattern solves.
   * Lists alternative patterns that support this user need (along with reasons why the submitted pattern is the best choice).
   * Includes a rendering of the design: a wireframe, design mock-up, interaction pattern, prototype, or (link to) a finished pattern.
@@ -24,13 +24,13 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
 
 ## Alpha
 ### Definitions of done
-* Includes everything from the proposed phase, which has been reviewed by the design team, as well as:
+Includes everything from the proposed phase, which has been reviewed by the design team, as well as:
   * The pattern has passed all heuristic assessments.
   * Our team hasn't surfaced any secondary research that would explicitly reject the pattern (Alternatively: The person submitting the pattern has attached secondary research that supports it).
 
 ## Beta
 ### Definitions of done
-* Includes everything from the proposed and alpha phases, as well as:
+Includes everything from the proposed and alpha phases, as well as:
   * Pattern is generally usable, on multiple devices, for people with relatively "normal" digital literacy.
   * Pattern works in multiple configurations with other components in the Standards.
   * First draft of documentation is written.
@@ -38,7 +38,7 @@ Our system is inspired by http://usajobs.github.io/design-system/getting-started
 
 ## Recommended
 ### Definitions of done
-* Includes everything in the proposed, alpha, and beta phases, as well as:
+Includes everything in the proposed, alpha, and beta phases, as well as:
   * Pattern is usable, on multiple devices, by people with multiple disabilities (blind, low vision, cognitive disabilities, motor disabilities, low language skills, low digital literacy, and more).
   * Documentation, including context of use rationale, is complete.
   * Pattern has been in beta for [period of time] and external teams report few problems using it.
