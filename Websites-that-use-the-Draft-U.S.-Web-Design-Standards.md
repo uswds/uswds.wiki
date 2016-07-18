@@ -26,7 +26,7 @@ Below are a handful of the 75+ website and applications currently using the Draf
 * OSBU Forecast - https://gsaforecast.gsa.gov/
 * 18F Micropurchasing - https://micropurchase.18f.gov/
 * GSA - https://gsa.gov
-* Broadcasting Board of Governors - http://innovation.bbg.gov/
+* Broadcasting Board of Governors - http://bbg.gov/
 * Navy 6th Fleet - http://www.c6f.navy.mil/
 
 Note: these websites are in different states of completion (e.g. prototype, MVP, live) and use the design standards at different levels of involvement (e.g. fonts, colors, components, front end code).
