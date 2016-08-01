@@ -1,6 +1,6 @@
 We recently published an initial version of our [product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap) to provide interested folks a better sense of what tasks we’ll be undertaking (and in what relative order). 
 
-Along similar lines, we’d like to provide more insight into how we’re choosing the order in which we research, build, and test new components. 
+Along similar lines, we’d like to provide more insight into how we’re choosing the order in which we research, build, and test new components.
 
 ## General public’s needs
 
@@ -12,7 +12,7 @@ We also take into account the needs of those who are implementing government web
 
 ## Reusability
 
-Finally, we strive to create components that are broadly applicable and can be reused by numerous agencies. In addition to being more cost-effective than single- or limited-use tools, reusable tools also provide value to a greater number of agencies and individuals, which is another of our goals. 
+Finally, we strive to create components that are broadly applicable and can be reused by numerous agencies. In addition to being more cost-effective than single- or limited-use tools, reusable tools also provide value to a greater number of agencies and individuals, which is another of our goals.
 
 ### Tools and components we’ll be addressing
 
@@ -24,7 +24,7 @@ Our roadmap provides a more granular view of what we’ll be working on. In gene
 * User registration forms
 * Accordion
 * Menu navigation
-* Site navigation 
+* Site navigation
 * Additional components, including headers and navigation
 
 2.) **Forms**
@@ -37,7 +37,7 @@ Our roadmap provides a more granular view of what we’ll be working on. In gene
 * Establishing site trust and credibility
 * Electronic signatures
 
-4.) **Notifications and communication** 
+4.) **Notifications and communication**
 * Breaking news alerts
 * Presenting data
 * Other components, as necessary
