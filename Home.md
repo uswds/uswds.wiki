@@ -7,19 +7,19 @@ Welcome to the Draft U.S. Web Design Standards wiki!
 * [[Contribution Guidelines|(https://github.com/18F/web-design-standards/wiki/Contribution-Guidelines:-Design)]]
 
 ### Current initiatives
-The Draft U.S. Web Design Standards team is working towards releasing a V1.0 of the components. This includes the design and development files for each component, as well as the necessary documentation to assist teams in adopting the draft web design standards for their project.
+The Draft U.S. Web Design Standards team is working toward releasing a V1.0 of the components. This includes the design and development files for each component, as well as documentation to help teams adopt the Draft U.S. Web Design Standards for their projects.
 
-In addition, research is being done to learn how project teams are using the pre-release versions of the components and what teams have learned while using them.
+In addition, our team is doing research to learn how project teams are using the pre-release versions of the components and what teams have learned while using them.
 
-## How to Contribute
+## How to contribute
 ### [Contribution Guidelines: Design](https://github.com/18F/web-design-standards/wiki/Contribution-Guidelines:-Design)
-Interested in contributing a new design the Draft U.S. Web Design Standards? Find out how to get started using our Contribution Guidelines.
+Interested in contributing a new design to the Draft U.S. Web Design Standards? Find out how to get started using our Contribution Guidelines.
 
 ## User research
 * [[Research Strategy]]
 * [[Pre-Release Research]]
 
-## Project Planning
+## Project planning
 
 ### [Release process](https://github.com/18F/web-design-standards/wiki/Release-Process)
 Official releases for the Draft U.S. Web Design Standards.
@@ -28,15 +28,15 @@ Official releases for the Draft U.S. Web Design Standards.
 A table of various distribution implementations of the Draft Standards.
 
 ### [Workflow](https://github.com/18F/web-design-standards/wiki/Workflow)
-The workflow process process the core team uses for incoming issues and pull requests.
+The workflow process the core team uses for incoming issues and pull requests.
 
 ### [Label glossary](https://github.com/18F/web-design-standards/wiki/Label-glossary)
-A glossary of the labels used on the Draft U.S. Web Design Standards to help you get a better understanding on what they mean and how we use them.
+A glossary of the labels used on the Draft U.S. Web Design Standards and descriptions of how our team applies them.
 
-## Project Planning
+## Project planning
 
 ### [Product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap)
-This is work that we intend to work on in the immediate future.
+Our roadmap features work we intent to start on in the immediate future.
 
 ### [Component prioritization](https://github.com/18F/web-design-standards/wiki/Component-prioritization:-The-factors-that-guide-our-prioritization-process)
 The factors that guide our UI component prioritization process.
