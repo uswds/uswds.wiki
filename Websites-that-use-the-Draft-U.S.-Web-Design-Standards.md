@@ -1,4 +1,4 @@
-Below are a handful of the 75+ website and applications currently using the Draft U.S. Web Design Standards. If your project is currently using the Standards and you do not see it on this list, please feel free to email the core team at [uswebdesignstandards@gsa.gov](mailto:uswebdesignstandards@gsa.gov)
+Below are a handful of the 80+ website and applications currently using the Draft U.S. Web Design Standards. If your project is currently using the Standards and you do not see it on this list, please feel free to email the core team at [uswebdesignstandards@gsa.gov](mailto:uswebdesignstandards@gsa.gov)
 
 * US Digital Service Playbook - https://playbook.cio.gov
 * Vets.gov - https://www.vets.gov/
