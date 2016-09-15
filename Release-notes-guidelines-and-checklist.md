@@ -54,12 +54,12 @@ For each item you include in the notes, please link to the relevant issue so rea
 
 ## Release notes pre-publication checklist
 
-[  ] I’ve filled in the three major fields (version number, release title, notes) in the notes template.
-[  ] I’ve listed all of the bug fixes and updates that took place during this sprint cycle.
-[  ] For each item (fix or update), I’ve linked to the relevant issue.
-[  ] I’ve deleted headings for sections that don’t contain any news.
-[  ] I’ve listed all outside contributors in the Kudos section and have linked to relevant issues.
-[  ] I’ve made sure the notes have the appropriate tone and follow the project-specific style sheet.
-[  ] Zip file has been added to the notes.
-[  ] I’ve copy edited the notes.
-[  ] I’ve shared the notes with the team and have incorporated team members’ feedback. 
+- [ ] I’ve filled in the three major fields (version number, release title, notes) in the notes template.
+- [ ] I’ve listed all of the bug fixes and updates that took place during this sprint cycle.
+- [ ] For each item (fix or update), I’ve linked to the relevant issue.
+- [ ] I’ve deleted headings for sections that don’t contain any news.
+- [ ] I’ve listed all outside contributors in the Kudos section and have linked to relevant issues.
+- [ ] I’ve made sure the notes have the appropriate tone and follow the project-specific style sheet.
+- [ ] I've added the zip file to the notes.
+- [ ] I’ve copy edited the notes.
+- [ ] I’ve shared the notes with the team and have incorporated team members’ feedback. 
