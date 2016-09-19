@@ -8,7 +8,7 @@ By examining the strengths and weaknesses of the various implementations by the 
 
 This comparative analysis focused on 3 main heuristics to evaluate against: Aesthetics, Ease of Use and Help and Documentation. Each of these categories was broken down even further into subcategories specific to style guides which included Navigation, Code Snippets, Showcase, Accessibility, Staying up to Date, and Getting Started.
 
-Below are the final recommendations that were revealed through performing the comparative analysis. For additional information on how these recommendations were created, please refer to the [key findings](https://docs.google.com/a/gsa.gov/document/d/1iDGf6Mb-E4Bqryu35btnWHZfpFu1yrPnShGd39ZEF7I/edit?usp=sharing) and [comparative analysis spreadsheet](https://docs.google.com/a/gsa.gov/spreadsheets/d/1YQbnJ3z5U_i1TENafOL-KhAWexH9WkGI1879x58gyCs/edit?usp=sharing).
+Below are the final recommendations that were revealed through performing the comparative analysis. For additional information on how these recommendations were created, please refer to the [key findings](https://github.com/18F/web-design-standards/files/480803/KeyFindingsDoc.pdf) and [comparative analysis spreadsheet](https://github.com/18F/web-design-standards/files/480802/ComparativeAnalysisSpreadsheet.xlsx).
 
 ##Key Recommendations
 
