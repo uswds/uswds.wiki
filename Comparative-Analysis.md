@@ -1,14 +1,14 @@
 #Draft Web Design Standards Comparative Analysis
 
 ##Overview
-In order to gain a better understanding of what’s currently out there regarding pattern libraries, style guides, and front-end framework documentation, a comparative analysis was performed. This analysis targeted 8 “competitors” including a few of the most widely-used, well-established frameworks. In addition to the most popular, some guides were included in the list that are not as well known, but are quickly gaining momentum in the category and should have something to teach us.
+In order to gain a better understanding of what’s currently out there regarding pattern libraries, style guides, and front-end framework documentation, a [comparative analysis](https://methods.18f.gov/decide/comparative-analysis/) was performed. This analysis targeted 8 “competitors” including a few of the most widely-used, well-established frameworks. In addition to the most popular, some guides were included in the list that are not as well known, but are quickly gaining momentum in the category and should have something to teach us.
 
 ##Process
 By examining the strengths and weaknesses of the various implementations by the related websites, we were able to uncover insights about what types of patterns can be adopted as well as what should be avoided. This helps us to make informed design decisions.
 
 This comparative analysis focused on 3 main heuristics to evaluate against: Aesthetics, Ease of Use and Help and Documentation. Each of these categories was broken down even further into subcategories specific to style guides which included Navigation, Code Snippets, Showcase, Accessibility, Staying up to Date, and Getting Started.
 
-Below are the final recommendations that were revealed through performing the comparative analysis. For additional information on how these recommendations were created, please refer to the key findings and comparative analysis spreadsheet.
+Below are the final recommendations that were revealed through performing the comparative analysis. For additional information on how these recommendations were created, please refer to the [key findings](https://docs.google.com/a/gsa.gov/document/d/1iDGf6Mb-E4Bqryu35btnWHZfpFu1yrPnShGd39ZEF7I/edit?usp=sharing) and [comparative analysis spreadsheet](https://docs.google.com/a/gsa.gov/spreadsheets/d/1YQbnJ3z5U_i1TENafOL-KhAWexH9WkGI1879x58gyCs/edit?usp=sharing).
 
 ##Key Recommendations
 
