@@ -10,6 +10,7 @@
   * [[Chicago June Observations]]
 * Artifacts
   * [[User Profiles|WDS User Archetypes.pdf]]
+* [[Comparative Analysis]]
 
 **Development**
 * [[Release Process]]
