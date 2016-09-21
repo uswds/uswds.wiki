@@ -30,6 +30,7 @@ One theme we heard from several interviewees is that our contribution policies a
 * Several interviewees expressed confusion about whether they’re “allowed” to contribute back to the Standards.
 * Some people were confused about the types of contributions they can make. For instance, a few people were unsure about whether they could contribute findings from their user research.
 * Along similar lines, several interviewees felt that contributions they’d like to make might be “too specific” (specialized) to be of value to the Standards — in effect, they felt that components that work for their agency might not be more widely applicable.
+
 ###Recommendations
 * Including the full contribution guidelines on the Standards site might render the site content a bit unwieldy. That said, we could provide more context in each of the Contribution Guidelines sections (designers and developers), including the types of contributions we’re looking for, encouragement for submitting things that may be too specific, and more.
 * If the team decides to create an external-facing WDS intro course (webinar), we should definitely include a section on contributing to the Standards. In it, we could stress that the Standards rely on outside contributions, and we could provide concrete, actionable steps folks can take to start the contribution process.
@@ -44,16 +45,19 @@ One theme we heard from several interviewees is that our contribution policies a
 * Taking time away from their project is a huge constraints for teams, which impacts their ability to contribute back to the standards.
 * It is unclear what it means to contribute, is that code, designs, research, etc?
 * The process of submitting a contribution through a pull request is too high of a burden to ask from some teams, especially those with little experience with github.
+
 ###Recommendation
 * Allow for different tiers of contributions, screenshots, full code samples, written ideas, etc.
 * Feature a contribution workflow that is not solely dependent on using github, at least directly, and is more proactive.
 * Provide a method for teams to submit usability test findings they have collected on their product that might pertain to the draft web design standards.
 * Communicate value statements around why teams should contribute back to the project.
+
 ##Feature request
 * Some teams looking to use the draft web designs standards are building more complicating web applications. These teams are looking to the standards to provide usage guidance on interactive elements and more complicated components.
 * The components offered currently are many of the basic components that many teams need to get started, but some teams need to better understand how to how to extend existing components.
 * Teams are looking to understand how different components can be used together in the form of an overall framework. E.g. Search results with pagination or Profile pages that focus on upper management teams.
 * Some agencies have a strong visual brand that products need to adhere to, these teams are looking for guidance from the standards on how they could apply their brand to using the standards.
+
 ###Recommendation
 * Develop a component roadmap the details out when new components and guidance will be released.
 * Provide guidance and potential new extended components to support web application use.
@@ -66,6 +70,7 @@ One theme we heard from several interviewees is that our contribution policies a
 * Guidance on how to use the hierarchy based components, like typography
 * What does the meaning of standard mean?
 * Using the HTML and CSS had different approaches. Depending on the maturity of the front-end development process, usage of the standards and the associated stylesheets ranged from including the standards as a third party library where updates are pulled directly from NPM to opening up chrome dev tools and copying the styles to the one element they were choosing to implement.
+
 ###Recommendation
 * More examples of other sites utilizing the standards along with ready-to-use HTML page templates could help users with less design resources tackle some of their page layout concerns.
 * Better communication around proposed components can help users decide whether or not they need to deviate from the standards and build a custom component or just wait a few weeks for the piece they need to be released.
@@ -78,6 +83,7 @@ One theme we heard from several interviewees is that our contribution policies a
 * Team without front end designers present on them are unaware of how to customize components with custom code or styling.
 * Components have had to be extended or replaced to meet product specific needs. E.g. Data Grid
 * One team has created a UI Kit, which produces web components, to allow teams to easily churn out components.
+
 ###Recommendation
 * Write tutorials for customizing and integrating the standards into some of the major frameworks on the market.
 * Investigate how the standards can better support web components to make implementing the standards easier for teams and to encourage reusability.
@@ -88,6 +94,7 @@ One theme we heard from several interviewees is that our contribution policies a
 * Components didn’t support customization very well.
 * Draft, Alpha, and Beta language made teams hesitant, or hard to get support. The use of the word Draft in the standards could cause friction when selling the idea of standards usage to upper management as it implies that it is not ready to go. Alpha and Beta in the maturity scale may be perceived by dev teams as components that are too buggy to use rather than lacking in feature-richness.
 * How will updates impact a team’s use of the WDS. Teams that are not experienced with using third-party libraries in their projects may implement the standards in ways that make it very difficult for updates to get pulled into the code. Copy/pasting is very common.
+
 ###Recommendation
 * The use of the word “Draft” may need to be examined if we’re looking for increased adoption. However, many other things can be done to help sell the standards. (Detailed below)
 * The word/label choice component maturity scale may need to be re-evaluated. It seems to be misinterpreted.
@@ -109,6 +116,7 @@ Our team has long discussed the merits of adding a case studies section or portf
 * Quantitative selling points — success metrics for the Standards — also came up in several of our conversations. Our interviewees shared that having concrete data about how the Standards might benefit one’s team could be a major selling point for wary or less technical stakeholders.
 * Somewhat related to the Standards’ name (“Standards”) was the suggestion that the WDS seek endorsement from trusted governmental groups such as GPAT, NIST, and the CIO council. Receiving endorsement from these (and other similar) groups would grant the Standards increased legitimacy, perhaps making them easier to pitch to reluctant stakeholders.
 * The people we spoke to also noted that talking points or other sales collateral to present to senior management would be useful; this material could be concise and fairly non-technical in nature.
+
 ###Recommendations
 * Our long-range comms plan includes creating a case studies page for standards.usa.gov, and our research validated that this is a task we should prioritize. We could begin by highlighting a few higher-profile sites using the Standards and then gradually introduce new case studies, as time allows.
 * Our comms plan also includes the task of creating a non-technical one sheet to present to senior management and other stakeholders. In addition to listing more abstract benefits of the Standards, it could include quantitative benefits.
@@ -120,6 +128,7 @@ Our team has long discussed the merits of adding a case studies section or portf
 * Justification on why certain components aren’t included. Sometimes a component isn’t included because it’s being actively developed. Sometimes it isn’t being developed because it isn’t generic enough to fit with the rest of the standards. There could be many other reasons for this to be true.
 * How different components interact with each other, how do you use the WDS as a system. There was some confusion on teams, especially those that were lacking design resources, on how the standards can actually fit together. The standards in their current state answer the question of how a component should look but not where the component should sit on a page.
 * How do use images in different contexts, background image, icons, how do you caption things. There is not currently any image guidance in the standards so users who want to build a gallery of images or utilize a background image in the hero area of their page are left to figure it out on their own.
+
 ###Recommendation
 * Users could benefit from page templates when it comes to showing how different components interact with each other. Additionally, some users mentioned wanting to see examples of other implementations to get ideas around how they could adapt the standards for their own use.
 * Additional/better communication around components that are currently in development seems necessary. Very few users knew of the current product roadmap existence so it may not be in the most visible place.  
@@ -130,14 +139,17 @@ Our team has long discussed the merits of adding a case studies section or portf
 * Inability to use the code from WDS because of CMS platform, e.g. Drupal. Using the standards on a CMS can be difficult. Depending on the theme that is in place already there may be a lot of conflicting class names and css resets that make it tricky to implement.
 * Recommendations on starting point when using different CMS - e.g. Wordpress Theme Underscores. There are ultimately good ways to work with the standards using a CMS (as evidenced by the BBG and others) and the USWDS could provide some instruction on how to go about that instead of relying on the existing knowledge of the implementation teams.
 * Guidance on how components can be incorporated into different theme engine.
+
 ###Recommendation
 * A huge number of government sites are driven by CMS platforms like Wordpress and Drupal and while it may not be worth maintaining an “official” USWDS theme, providing instructions on how to build a theme that uses the standards could potentially trickle down to hundreds or thousands of sites.
 * CMS driven sites are likely to have such a wide variety of content styles that one theme would not solve all the problems. However, it may be worth building out a barebones theme that can showcase how to properly set up the standards in a maintainable way so others can learn from that. Or reach out to experts in the community who may have already done something like this (BBG?)
+
 ##Updating WDS
 * How do I get properly notified about updates and compatibility changes? Some users had a hard time keeping up with the updates that were coming out. They would often read about them through 18F twitter or the 18F blog but that content is mixed in with a lot of other things.
 * Teams use of the standards impact their ability, or desire, to updating to the latest version. The way that teams use the standards can vary quite a bit. Some have comprehensive front-end build processes using tools like Gulp and others are copy/pasting a few lines of code at a time.
 * Updates only desirable if a new feature or component is present. If new features aren’t coming, it’s often not worth the risk of dropping in a new stylesheet and breaking something. Especially true for teams with messier build/development processes.
 * Insights into release schedule and product roadmap. The product roadmap exists on the documentation site but almost nobody knew about it.
+
 ###Recommendation
 * Possibly move or rename the product roadmap. Users understood what it was when they found it but didn’t seem to associated “about our work” with a place they could find a product roadmap.
 * Best practices for including the standards in your project could benefit users who are utilizing the standards in a more haphazard fashion. Seeing the way that the new documentation site consumes the standards may be a helpful example.
@@ -150,6 +162,7 @@ Prior to the listening tour, we’d hypothesized that the content on standards.u
 * Accessibility was a topic that came up often. Several teams indicated a need for additional guidance on accessibility concerns for specific components.
 * Some teams mentioned their desire for “quicker access” to information about implementing different components. In its current state, the Standards site presents this information following more contextual information about the components, which could create a barrier to folks who face extremely tight deadlines and also need detailed implementation guidance.
 * Currently, individual component pages don’t list a “last updated” date. Our interviewees said they’d like to know when things were last updated so they can be sure they’re using the most current version of a components. Our recently completed comparative analysis revealed that several other frameworks’ sites link to their GitHub repos and feature drop-downs that allow users to load previous versions of a component — changes we might consider.
+
 ###Recommendations
 * With our findings in mind, we could reevaluate our current static documentation and our new “context of use” content to determine which might better serve our users. It’s possible that we may be able to incorporate some of the next context of use content into our current site copy, or we may decide that the new copy isn’t as valuable.
 * We should review each component’s accessibility guidance and identify how it might be made more robust. From there, we could contact members of the Accessibility guild to see if they’d be willing to partner with us in creating guidance for components without it. Additionally, we could link to additional accessibility resources for those folks who want to do further research.
@@ -160,24 +173,29 @@ Prior to the listening tour, we’d hypothesized that the content on standards.u
 Right now, we communicate about updates and new releases via Twitter and by publishing release notes. While these channels reach an adequate number of users, our interviewees brought up alternative communication channels that may help us reach a broader audience:
 * One observation a few teams shared is that the Standards team doesn’t currently “push out” updates about the Standards; rather, our communication style requires users to seek out this information.
 * Our interviewees also noted that our team provides notifications of updates after the fact, rather than providing notice before and after an update is made. Participants showed interest in receiving notifications about soon-to-be-made updates.
+
 ###Recommendations
 * In addition to using our current communication channels, we could consider adding others that “push out” information to our users and prospective users. Some options include listserv messages, a Standards-specific newsletter, items in 18F’s external newsletter, and so on.
 * If possible, we could publicize changes to the Standards before and after those changes are made; this would give users more time to plan for said changes. (Twitter would be a great medium for this task.)
+
 ##Component Maturity Scale
 * Teams experienced confusion and pushback when stakeholders and development teams say the labels “alpha” and “beta” on components.
 * It was unclear if teams are should use components that are currently listed as alpha or beta.
 * Give the government aversion to risk, seeing words like alpha and beta made teams consider other solutions or to create a homebrew solution.
 * Using terms like alpha and beta “Shows 18F’s bias towards an engineering mindset”, which can be offputting for some organizations.
 * The explanation behind the maturity scale is not easily found by teams which means the labels are shown without context of their meaning.
+
 ###Recommendation
 * Rethink the need and purpose of the maturity scale
 * Improve the wayfinding to any content that might speak to the maturity scale.
 * Balance the “18F bias towards engineering” to prevent putting potential users off
+
 ##Use of the word “Standards”
 Nearly every group we talked to raised a point about the Standards being called the Standards. Groups’ attitudes toward our name varied: Some seemed generally in favor of it, while others had questions or reservations. Some common name-related themes included the following:
 * Within the context of government, the word Standards has a fairly specific meaning, and several groups mentioned this to us. While most groups understood that our Standards are really more guidelines than edicts, some interviewees wondered whether the Standards would ever be made mandatory. Related to the government-specific usage of standards, some groups recommended we seek approval from/endorsement by trusted regulatory bodies — NIST and GPAT, for example — to legitimize our self-definition of Standards.
 * Related to the previous point, some people wondered what the term standards means in relation to the Web Design Standards: Are folks expected to use the Standards as a design system, or can they pick and choose certain components? How does the classification of Standards impact customizability? Is usage of the Standards enforced (or will it be)?
 * Several people expressed confusion about the inclusion of Draft in the Standards’ name; a few asked, “When will the Standards be finished?” Others shared that Draft seems at odds with Standards — how can something that’s unfinished be enforced as a best practice?
+
 ###Recommendations
 * On our site and in our other documentation, we could provide more context around how we chose the name Draft U.S. Web Design Standards, along with how we define standards (i.e., not strictly in the governmental sense).
 * We could provide additional guidance about using the Standards, stressing customizability and the option to use all of the components or only selected ones. If we choose to create case studies or a portfolio, we could highlight a range of applications of the Standards.
@@ -189,6 +207,7 @@ Nearly every group we talked to raised a point about the Standards being called 
 * When new team members join a project, they have an easier time understanding how the project because there is a historical record tied to the use of the standards that explains the current state.
 * Teams are able to get started quicker because the standards give them a starting point that has already been vetted and provides a strong foundation to grow from.
 * The standards allow teams to focus on more complex design problems and content, because basics design patterns are covered.
+
 ###Recommendation
 * Provide cases studies of teams that are using the standards and how it has benefited them to show other teams the benefit and impact the standards provide.
 * Create tutorials that illustrate how to quickly get set up with the standards so teams can begin customizing and extending for their product.
