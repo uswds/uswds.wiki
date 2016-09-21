@@ -11,6 +11,7 @@
 * Artifacts
   * [[User Profiles|WDS User Archetypes.pdf]]
 * [[Comparative Analysis]]
+* [[August Listening Tour Findings]]
 
 **Development**
 * [[Release Process]]
