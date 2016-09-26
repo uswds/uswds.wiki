@@ -1,8 +1,8 @@
 ##Description of research
 
-In August of 2016, we performed a “listening tour” with teams that are actively using (or hoping to use) the  Standards. The 18F team met with product teams at seven different federal agencies; with each, they spent two hours observing how teams use the USWDS and discussing those teams’ pain points with and hopes for the Standards.
+In August of 2016, we performed a “listening tour” with teams that are actively using (or hoping to use) the Standards. The 18F team met with product teams at seven different federal agencies; with each, they spent two hours observing how teams use the USWDS and discussing those teams’ pain points with and hopes for the Standards.
 
-Below is a collection of themes that came out of the research, each with data points explaining why the theme exists and what the USWDS product team should consider doing in the future to better support its users.
+What follows is a collection of themes that came out of the research. Each is accompanied by data points explaining why the theme exists, along with strategies the USWDS product team should consider undertaking to better support its users. 
 
 ##Major findings
 After we’d completed our interviews and synthesis, we on the 18F research team drew the high-level conclusions described in the following paragraphs. If you have time, we do encourage you to read the entirety of this document; that said, we recognize that time is scarce, and this summary provides a good glimpse into what we uncovered.
@@ -17,7 +17,7 @@ After we’d completed our interviews and synthesis, we on the 18F research team
 
 *Getting started instructions don’t address the diverse development environment present in the federal government:* Though most of our users reported having had a straightforward experience getting started with the Standards, several pointed out that our Getting started instructions did not fit within their unique development environment. Providing alternative sets of instructions, or broadening the current set, could make the instructions more useful to a larger group of users.
 
-*The method of setting up the Standards impacts team’s ability to smooth upgrade to future updates:* Updating the local copy of the Standards should not be impacted based on the development environment of the team. Any team should be able to update to the latest version of the standards, which have small or non-breaking changes, by perform little to no custom actions or procedures. Updates which include large scale change should have custom upgrading instructions associated with them to help guide teams currently using the standards.
+*The method of setting up the Standards impacts teams’ ability to smoothly upgrade to future updates:* Several teams shared that one’s development environment shouldn’t impact a team’s ability to update their local copy of the Standards. Rather, any team should be able to update to the latest version of the Standards, which may have small or non-breaking changes, by perform few or no custom actions or procedures. Updates that include large-scale change should be accompanied by custom upgrading instructions to help guide teams through the upgrade process. 
 
 *An updated product identity could encourage wider use:* Finally, users shared that changes to the Standards’ brand identity could encourage more users to adopt them. Many of our interviewees were confused by the inclusion of Draft in the Standards’ name (and a few asked when the Standards would be “finished”); this perception that the Standards are incomplete may serve as a barrier to adoption. Other people were confused about our team’s usage of the term Standards, which has a specific meaning in a government context.
 
