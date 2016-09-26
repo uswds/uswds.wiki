@@ -25,6 +25,7 @@
 
 **Documentation**
 * [[Release notes guidelines and checklist]]
+* [[Style sheet (content)]]
 
 **References**
 * [[Component Maturity Scale]]
