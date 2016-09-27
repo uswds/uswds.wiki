@@ -85,15 +85,15 @@ One theme we heard from several interviewees is that our contribution policies a
 * Showcasing examples of how to effectively include the standards in a project with its own custom styles should set users up for success when it comes to implementing updates.
 * There may be a need to showcase sample CSS alongside sample HTML for users who only want to utilize a single component from the standards. However, this may be solved by more formally spelling out the “right” way to use the standards stylesheet.
 
-##Customizing WDS
-* When using the draft web design standards, it’s unclear how teams should begin to use the code base and how best to deviate from components present in the code base.
-* Some teams have been using frameworks like Bootstrap and Foundation and need to understand how best to merge the standards into those frameworks.
-* Team without front end designers present on them are unaware of how to customize components with custom code or styling.
+##Customizing the Draft U.S. Web Design Standards
+* When using the draft web design standards, it’s unclear how teams should begin to use the code base and how best to deviate from components present in the code base. 
+* Some teams have been using frameworks like Bootstrap and Foundation and need to understand how best to merge the standards into those frameworks. 
+* Team without front end designers present on them are unaware of how to customize components with custom code or styling. 
 * Components have had to be extended or replaced to meet product specific needs. E.g. Data Grid
-* One team has created a UI Kit, which produces web components, to allow teams to easily churn out components.
+* One team has created a UI Kit, which produces web components, to allow teams to easily churn out components. 
 
 ###Recommendation
-* Write tutorials for customizing and integrating the standards into some of the major frameworks on the market.
+* Write tutorials for customizing and integrating the standards into some of the major frameworks on the market. 
 * Investigate how the standards can better support web components to make implementing the standards easier for teams and to encourage reusability.
 * Look to other frameworks like Bootstrap and Material to draw inspiration on how to handle customization and guidance
 
