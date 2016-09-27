@@ -28,10 +28,10 @@ The following section details the more specific findings from which we created o
 
 One theme we heard from several interviewees is that our contribution policies aren’t as accessible as they could be. People we talked to noted the following:
 
-*The fact that our contribution policies live on GitHub gives them a “hidden” quality. Many users first visit the Standards website (not one of our repos), and we don’t list the full guidelines on the site. Additionally, both the designer and developer Getting started pages feature contribution guidelines as the last section, thereby de-emphasizing them.
-*Several interviewees expressed confusion about whether they’re “allowed” to contribute back to the Standards.
-*Some people were confused about the types of contributions they can make. For instance, a few people were unsure about whether they could contribute findings from their user research. 
-*Along similar lines, several interviewees felt that contributions they’d like to make might be “too specific” (specialized) to be of value to the Standards — in effect, they felt that components that work for their agency might not be more widely applicable. 
+* The fact that our contribution policies live on GitHub gives them a “hidden” quality. Many users first visit the Standards website (not one of our repos), and we don’t list the full guidelines on the site. Additionally, both the designer and developer Getting started pages feature contribution guidelines as the last section, thereby de-emphasizing them.
+* Several interviewees expressed confusion about whether they’re “allowed” to contribute back to the Standards.
+* Some people were confused about the types of contributions they can make. For instance, a few people were unsure about whether they could contribute findings from their user research. 
+* Along similar lines, several interviewees felt that contributions they’d like to make might be “too specific” (specialized) to be of value to the Standards — in effect, they felt that components that work for their agency might not be more widely applicable. 
 
 
 ###Recommendations
