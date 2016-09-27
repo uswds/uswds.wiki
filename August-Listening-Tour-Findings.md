@@ -21,15 +21,18 @@ After we’d completed our interviews and synthesis, we on the 18F research team
 
 *An updated product identity could encourage wider use:* Finally, users shared that changes to the Standards’ brand identity could encourage more users to adopt them. Many of our interviewees were confused by the inclusion of Draft in the Standards’ name (and a few asked when the Standards would be “finished”); this perception that the Standards are incomplete may serve as a barrier to adoption. Other people were confused about our team’s usage of the term Standards, which has a specific meaning in a government context.
 
+##Detailed findings
+The following section details the more specific findings from which we created our major findings. These address the entire experience of learning about and using the Standards, including how users find implementation information, how users perceive our contribution guidelines, features users would like to see added, and more.
 
 ##Awareness of contribution policy
 
 One theme we heard from several interviewees is that our contribution policies aren’t as accessible as they could be. People we talked to noted the following:
 
-* The fact that our contribution policies live on GitHub gives them a “hidden” quality. Many users first visit the Standards website (not one of our repos), and we don’t list the full guidelines on the site. Additionally, both the designer and developer Getting Started pages feature contribution guidelines as the last section, thereby de-emphasizing them.
-* Several interviewees expressed confusion about whether they’re “allowed” to contribute back to the Standards.
-* Some people were confused about the types of contributions they can make. For instance, a few people were unsure about whether they could contribute findings from their user research.
-* Along similar lines, several interviewees felt that contributions they’d like to make might be “too specific” (specialized) to be of value to the Standards — in effect, they felt that components that work for their agency might not be more widely applicable.
+*The fact that our contribution policies live on GitHub gives them a “hidden” quality. Many users first visit the Standards website (not one of our repos), and we don’t list the full guidelines on the site. Additionally, both the designer and developer Getting started pages feature contribution guidelines as the last section, thereby de-emphasizing them.
+*Several interviewees expressed confusion about whether they’re “allowed” to contribute back to the Standards.
+*Some people were confused about the types of contributions they can make. For instance, a few people were unsure about whether they could contribute findings from their user research. 
+*Along similar lines, several interviewees felt that contributions they’d like to make might be “too specific” (specialized) to be of value to the Standards — in effect, they felt that components that work for their agency might not be more widely applicable. 
+
 
 ###Recommendations
 * Including the full contribution guidelines on the Standards site might render the site content a bit unwieldy. That said, we could provide more context in each of the Contribution Guidelines sections (designers and developers), including the types of contributions we’re looking for, encouragement for submitting things that may be too specific, and more.
@@ -38,38 +41,43 @@ One theme we heard from several interviewees is that our contribution policies a
 * We could more actively solicit contributions. Many of our interviewees mentioned that they get most of their Standards-related information on Twitter; we could periodically tweet requests for new components or ideas to see whether we can increase contribution rates.
 * Finally, our documentation could emphasize that component (or idea) specificity shouldn’t be a deterrent to contribution! Encouraging folks to share any and all contributions, regardless of how tailored they are to a certain agency’s mission, might improve our contribution rates.
 
+
 ##Obstacles to contribution
-* Teams using the standards were not sure how to contribute back to the project. This included not being sure what mechanisms exist to allow for external contributions or those teams having the ability and knowledge on how to contribute.
-* Many teams didn’t know what they would pull out a single component from their code case or design work to submit it in as a contributions.
-* The focus of teams using the standards is to work on the assigned product and to get the next release out the door. There is little impulse or drive to contribute back, further more there isn’t any call to action to encourage outside contributions.
-* Taking time away from their project is a huge constraints for teams, which impacts their ability to contribute back to the standards.
-* It is unclear what it means to contribute, is that code, designs, research, etc?
-* The process of submitting a contribution through a pull request is too high of a burden to ask from some teams, especially those with little experience with github.
+* Teams using the Standards often weren’t sure how to contribute back to the project. This included not being sure what mechanisms exist to allow for external contributions, as well as feeling like they (the teams) didn’t have the ability and knowledge to contribute.
+* Many teams didn’t know what features they’s pull from a single component from their code case or design work to submit it as a contribution. 
+* Many teams using the Standards are highly focused on working on their assigned product and getting the next release out the door.  These teams may have little impulse or drive to contribute back, especially in the absence of strong calls to action soliciting outside contributions. 
+* Relatedly, the time required to make contributions is a big constraint for some teams, which impacts their ability to contribute back to the Standards. 
+* What, exactly, contributing to the Standards looks like might be unclear to some users. For example, people might not understand whether they should contribute code, designs, or research.
+* The process of submitting a contribution through a pull request is too high of a burden for some teams, especially those with little experience with GitHub.
+
 
 ###Recommendation
-* Allow for different tiers of contributions, screenshots, full code samples, written ideas, etc.
-* Feature a contribution workflow that is not solely dependent on using github, at least directly, and is more proactive.
-* Provide a method for teams to submit usability test findings they have collected on their product that might pertain to the draft web design standards.
-* Communicate value statements around why teams should contribute back to the project.
+* Allow for different tiers of contributions, including screenshots, full code samples, written ideas, and so on.
+* Feature a contribution workflow that isn’t solely dependent on using GitHub (at least directly), and that’s more proactive which illustrates how teams can contribute to the project. 
+* Provide a method for teams to submit usability test findings they have collected on their product that might pertain to the Draft U.S. Web Design Standards. 
+* Communicate value statements around why teams should contribute back to the project. 
 
 ##Feature request
-* Some teams looking to use the draft web designs standards are building more complicating web applications. These teams are looking to the standards to provide usage guidance on interactive elements and more complicated components.
-* The components offered currently are many of the basic components that many teams need to get started, but some teams need to better understand how to how to extend existing components.
-* Teams are looking to understand how different components can be used together in the form of an overall framework. E.g. Search results with pagination or Profile pages that focus on upper management teams.
-* Some agencies have a strong visual brand that products need to adhere to, these teams are looking for guidance from the standards on how they could apply their brand to using the standards.
+* Some teams looking to use the Draft U.S. Web Design Standards are building more complicated web applications, which the current component set doesn’t properly support. These teams are looking to the Standards to provide usage guidance on interactive elements and more complicated components, which we currently don’t offer. 
+* The components we currently offer are comparatively basic and are useful for teams who are looking to get started on a project. However,some teams need to better understand how to how to extend the existing components.
+* Teams are looking to understand how different components can be used together in the form of an overall framework — for example, how to use search results with pagination or profile pages that focus on upper management teams.
+* Some agencies have a strong visual brand that products need to adhere to. Teams from these agencies seek guidance from the Standards on how they could apply their brand while using the Standards.
+
 
 ###Recommendation
-* Develop a component roadmap the details out when new components and guidance will be released.
-* Provide guidance and potential new extended components to support web application use.
-* Offer tools that allow teams to easily customize the visual layer of the standards to match their agency’s brand.
-* Provide templates that show the components working in the form of a framework, like Search Results.
+* Develop a component roadmap that details when new components and guidance will be released.
+* Provide guidance and (potentially) new extended components to support web application use.
+* Offer tools that allow teams to easily customize the visual layer of the Standards to match their agencies’ brands.
+* Provide templates that show the components working in the form of a framework (for example,Search Results). 
 
-##Using Web Design Standards
-* How much can I deviate from the standards? There were a lot of questions around when it is appropriate to deviate from the standards, whether it be for choosing a darker color or designing a component that doesn’t exist yet. This concern also applies to some of the team dynamics seen in teams utilizing the standards. If a designer is using the standards to mock something up but breaks pixel-perfection the engineers who are implementing the design may believe the designer was trying to customize something when really it was just a misunderstanding. This can hurt code-reusability and defeat the purpose of using standards in the first place.
-* How do I create effective designs with the standards given. Many of the consumers of the USWDS are on engineering-heavy teams that lack any permanent designer and are often starved for resources. While a designer may be able to look at a type hierarchy and know when to use an H2 vs an H4, someone without a design background may have trouble.
-* Guidance on how to use the hierarchy based components, like typography
-* What does the meaning of standard mean?
-* Using the HTML and CSS had different approaches. Depending on the maturity of the front-end development process, usage of the standards and the associated stylesheets ranged from including the standards as a third party library where updates are pulled directly from NPM to opening up chrome dev tools and copying the styles to the one element they were choosing to implement.
+
+##Using the Draft U.S. Web Design Standards
+* Several people expressed confusion about how much they can deviate from the Standards. There were a lot of questions around when it is appropriate to deviate from the Standards, whether it be for choosing a darker color or designing a component that doesn’t exist yet. This concern also applies to some of the team dynamics seen in teams utilizing the Standards. If, for example, a designer is using the Standards to mock something up but breaks pixel-perfection, the engineers who are implementing the design may believe the designer was trying to customize something when really it was just a misunderstanding. This can hurt code reusability and defeat the purpose of using the Standards in the first place. 
+* Folks also noted wanting to learn more about how to create effective designs using the Standards as they’re currently presented. Many of the consumers of the Standards are on engineering-heavy teams that lack any permanent designer and are often starved for resources. While a designer may be able to look at a type hierarchy and know when to use an H2 versus an H4, someone without a design background may have trouble making such a distinction.
+* People requested additional guidance on how to use the hierarchy-based components, such as typography.
+* Numerous people asked about the meaning of the word standards in the context of our name. 
+* People using the HTML and CSS had different approaches. Depending on the maturity of each team’s front-end development process, usage of the Standards (and the associated stylesheets) included including the Standards as a third-party library with updates pulled directly from NPM, and opening up Chrome dev tools and copying the styles to the one element they were choosing to implement, among other uses.
+
 
 ###Recommendation
 * More examples of other sites utilizing the standards along with ready-to-use HTML page templates could help users with less design resources tackle some of their page layout concerns.
