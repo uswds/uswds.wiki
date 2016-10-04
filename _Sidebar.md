@@ -6,8 +6,7 @@
 * [[Strategy|Research Strategy]]
 * Templates
   * [[Research Plan|Research Plan Template]]
-* Pre 1.0 Release
-  * [[Chicago June Observations]]
+* [[Chicago June Observations]]
 * Artifacts
   * [[User Profiles|WDS User Archetypes.pdf]]
 * [[Comparative Analysis]]
