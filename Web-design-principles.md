@@ -1,0 +1,20 @@
+## Web standards
+Whenever possible, we will embrace any relevant web standards, namely:
+
+1. [HTML(5) living standard][HTML]: the markup that defines web documents and their content
+1. [Cascading Style Sheets (CSS)][CSS]: the language that determines the visual appearance and layout of web documents
+1. [JavaScript][]: the language that drives interactive and otherwise scripted behaviors of web documents
+1. [Accessible Rich Internet Applications (ARIA)][ARIA]: a standard set of HTML conventions and patterns for ensuring document accessibility for differently abled users
+
+## Progressive enhancement
+The design system should favor patterns and solutions that function as intended in less compliant or otherwise "competent" environments (such as older, non-compliant web browsers; or on smaller screens), and provide improved user experiences in newer, more compliant, or otherwise "better" ones. Some tactics for progressive enhancement include:
+
+* [Mobile first design][mobile first], which optimizes for smaller screens then successively enhances (or otherwise modifies) designs for larger screens
+* [Polyfills][polyfill], some of which modify browser APIs to be more compliant with web standards (see [above](#web-standards))
+
+[HTML]: https://html.spec.whatwg.org/
+[ARIA]: http://w3c.github.io/aria/aria/aria.html
+[CSS]: https://www.w3.org/Style/CSS/
+[JavaScript]: https://www.w3.org/standards/webdesign/script
+[polyfill]: https://en.wikipedia.org/wiki/Polyfill
+[mobile first]: http://www.lukew.com/resources/mobile_first.asp
