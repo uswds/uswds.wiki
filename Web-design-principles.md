@@ -1,3 +1,5 @@
+#### 📓 ⚠️ This document is a draft, and may be subject to heavy revision! ⚠️ 📓 
+
 ## Web standards
 Whenever possible, we will embrace any relevant web standards, namely:
 
