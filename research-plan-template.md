@@ -197,5 +197,3 @@ Pre-task Question
 <TASK>
 
 -----
-
-**[Research Participant Consent Form](https://docs.google.com/document/d/1qy6yWXQFOT7Nh2eQ5EzJrq2qlz4F3RZmpHYW97JSGl0/edit)**
