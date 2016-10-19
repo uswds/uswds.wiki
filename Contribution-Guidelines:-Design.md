@@ -1,6 +1,6 @@
 # Contribution guidelines: design
 
-Welcome! We’re glad you’re interested in contributing to the Standards. Before contributing, please review these guidelines. You may also want to review our [Component Maturity Scale](https://docs.google.com/document/d/1Ycvxf5V--hnkWG4-PwZi4vnxokUFUWAmuBsP5ulHFPI/edit#). 
+Welcome! We’re glad you’re interested in contributing to the Standards. Before contributing, please review these guidelines. You may also want to review our [Component Maturity Scale]https://github.com/18F/web-design-standards/wiki/Component-Maturity-Scale). 
 
 The Standards team is dedicated to maintaining a consistent, top-quality product; accordingly, we conduct a design review for every proposed design change we receive. (We don’t, however, review changes that affect only the underlying code — [the dev team does that](https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md).)
 
