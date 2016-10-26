@@ -1,4 +1,9 @@
-#### 📓 ⚠️ This document is a draft, and may be subject to heavy revision! ⚠️ 📓 
+> **This document is a draft, and may be subject to heavy revision!**
+
+### Table of contents
+1. [Web standards](#web-standards)
+1. [Progressive enhancement](#progressive-enhancement)
+1. [Performance](#performance)
 
 ## Web standards
 Whenever possible, we will embrace any relevant web standards, namely:
@@ -11,8 +16,14 @@ Whenever possible, we will embrace any relevant web standards, namely:
 ## Progressive enhancement
 The design system should favor patterns and solutions that function as intended in less compliant or otherwise "competent" environments (such as older, non-compliant web browsers; or on smaller screens), and provide improved user experiences in newer, more compliant, or otherwise "better" ones. Some tactics for progressive enhancement include:
 
-* [Mobile first design][mobile first], which optimizes for smaller screens then successively enhances (or otherwise modifies) designs for larger screens
-* [Polyfills][polyfill], some of which modify browser APIs to be more compliant with web standards (see [above](#web-standards))
+#### Mobile first design
+[Mobile first] design optimizes for smaller screens then successively enhances (or otherwise modifies) designs for larger screens.
+
+#### JavaScript Polyfills
+[Polyfills][polyfill] make it easier to write browser JavaScript by "upgrading" browser APIs to be more compliant with web standards (see [above](#web-standards)). Browsers that cannot be upgraded are served simpler—**but fully accessible**—versions of the requested content.
+
+## Performance
+Government web sites should load and respond quickly. We can provide best practices for performant web pages and sites, and advice or tools for measuring and improving page load times and user interactions.
 
 [HTML]: https://html.spec.whatwg.org/
 [ARIA]: http://w3c.github.io/aria/aria/aria.html
