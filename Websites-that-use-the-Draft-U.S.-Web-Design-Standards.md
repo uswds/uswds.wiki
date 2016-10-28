@@ -30,7 +30,7 @@ Below are a handful of the 80+ website and applications currently using the Draf
 * [Navy 6th Fleet](http://www.c6f.navy.mil/)
 * [NYC School Finder](http://schoolfinder.nyc.gov/)
 * [U.S. Data Federation](http://federation.data.gov/)
-* [Worker.gov] (http://worker.gov/0
+* [Worker.gov] (http://worker.gov/)
 * [Milwaukee Police Scanner](https://mke-police.herokuapp.com/)
 * [Login.gov] (https://pages.18f.gov/identity-intro/)
 * [NASA Style Guide Draft] (https://app.frontify.com/d/NZPXDvjOcz5x/nasa-web-style-guide)
