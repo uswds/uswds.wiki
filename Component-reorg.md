@@ -7,10 +7,12 @@
   * In [Sass]/[SCSS] environments, via [`@import`][sass import]
   * In JavaScript "bundles", via `require()`
 
-1. **Define a self-documenting directory layout.**
+1. **Establish a self-documenting directory layout.**
 
-  This should make sense in GitHub, package managers ([npm]), [Fractal] (or
-  [Jekyll], etc.), and as a static download (zip).
+  The layout should "make sense" in the context of GitHub, package
+  managers such as [npm], static site generators ([Jekyll],
+  [Fractal], etc.), and as a static download (zip). If we're
+  successful, this could also increase open source contributions.
 
 
 ## Layout
@@ -19,24 +21,31 @@ github](/18F/web-design-standards).
 
 <pre>
 uswds/
+├── dist/
+├── fractal/
+|   ├── index.js
+|   └── README.md
 ├── <a href="#src">src/</a>
 |   ├── <a href="#srccomponents">components/</a>
 |   |   ├── <a href="#srccomponentscomponent">some-component/</a>
 |   |   ├── index.js
 |   |   └── README.md
-|   ├── fonts/
-|   ├── images/
-|   ├── lib/
+|   ├── abstract/
+|   |   ├── _variables.scss
 |   |   ├── _functions.scss
 |   |   ├── _mixins.scss
-|   |   ├── _etc.scss
+|   |   └── README.md
+|   ├── assets/
+|   |   ├── fonts/
+|   |   ├── images/
 |   |   └── README.md
 |   ├── vendor/
 |   ├── <a href="#srcuswdsjs">uswds.js</a>
 |   ├── <a href="#srcuswdsscss">uswds.scss</a>
 |   └── README.md
-├── dist/
 ├── <a href="#packagejson">package.json</a>
+├── CONTRIBUTING.md
+├── LICENSE.md
 └── README.md
 </pre>
 
@@ -46,10 +55,19 @@ In general:
     and how to use it. Some of these may be used to generate documentation in
     [Fractal].
 
+  * Every individually downloadable component will need to contain a copy of
+    our `LICENSE.md`.
+
 ### `/package.json`
 The top-level `package.json` file tells [npm] which other JavaScript modules
 this project depends on and where to publish the package to when we mint new
-releases. It can also be used to define common [tasks][npm scripts].
+releases. It can also be used to define common [tasks][npm scripts]. At the
+very least, it will need to:
+
+1. Set `"main": "src/uswds.js"` to enable `require('uswds')`, rather than
+   `require('uswds/src/uswds')`.
+1. Define a `"postinstall"` script that copies any relevant npm-installed
+   dependency files (such the Bourbon and Neat SCSS sources) to `src/vendor`.
 
 ### `/src/`
 The top-level `src` directory contains all of the "raw" source files: [SCSS],
@@ -73,6 +91,9 @@ for use with the [Sass][] [`@import` statement][sass import]:
 ```scss
 @import 'uswds/uswds';
 ```
+
+We may also choose to support [Eyeglass], which would require a separate
+`eyeglass-exports.js` to declare where the SCSS and related assets live.
 
 ### `/src/components/`
 The components directory contains a separate subdirectory for each component,
@@ -130,6 +151,17 @@ more of the following files:
   exists, and can be used to document any of the component's unique JS
   dependencies, or basic module usage.
 
+#### Component downloads
+Components will be made downloadable via [Fractal] with a link to an
+automatically generated zip archive containing all of the relevant files. Note
+that:
+
+1. We will _not_ include SCSS sources in the downloads, since these will
+   reference other files external to the component directory.
+1. We _may_ need to create some sort of manifest file for components that
+   require external assets, such as fonts (`typography`) or images (such as UI
+   icons).
+
 Here's an example layout of the components hierarchy with a couple of different
 "types" of components:
 
@@ -175,3 +207,4 @@ uswds/src/components/
 [browserify]: http://browserify.org
 [webpack]: https://webpack.github.io/docs/tutorials/getting-started/#welcome
 [javascript import]: http://fredkschott.com/post/2014/06/require-and-the-module-system/
+[Eyeglass]: http://eyeglass.rocks
