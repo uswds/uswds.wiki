@@ -81,7 +81,7 @@ as well as the following files:
 * `_all.scss` is an [SCSS][] [partial][sass partial] that will import all of
   the contained components.
 * `index.js` is a JavaScript module exporting a _function_ that initializes all
-  of the components takes with an optional HTML class and/or [custom element]
+  of the components with an optional HTML class and/or [custom element]
   prefix, which defaults to `usa`, as in:
 
   ```js
