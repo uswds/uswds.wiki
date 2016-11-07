@@ -20,6 +20,7 @@
 
 **Project Planning**
 * [[Product Roadmap]]
+  * [[Analytics Strategy]]
 * [[Prioritization|Component Prioritization]]
 
 **Documentation**
