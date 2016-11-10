@@ -21,7 +21,6 @@ github](/18F/web-design-standards).
 
 <pre>
 uswds/
-├── dist/
 ├── fractal/
 |   ├── index.js
 |   └── README.md
