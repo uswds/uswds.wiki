@@ -26,6 +26,7 @@
 **Documentation**
 * [[Release notes guidelines and checklist]]
 * [[Style sheet (content)]]
+* [[Web Design Standards Wins]]
 
 **References**
 * [[Component Maturity Scale]]
