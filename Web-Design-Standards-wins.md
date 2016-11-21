@@ -1,4 +1,4 @@
-### Press / Media / Tech / Government Memos & Mentions:
+# Press, Tech, Government Memos & Mentions:
 
 * [Jeb Bush loves the Web Design Standards!](https://twitter.com/jebbush/status/657331929549819905)
 
@@ -59,6 +59,8 @@
 * Content Strategy Delaware "Government CS Summit: Changing the Digital Face of Government" Angela Colter, November 2016
 
 # Numbers:
+
+_(As of November 2016)_
 
 ### Google Analytics 
 
