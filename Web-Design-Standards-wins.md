@@ -120,7 +120,7 @@ Stars are a way to keep track of repositories that you find interesting. Any rep
 
 ### [475 Forks](https://github.com/18F/web-design-standards/network)
 
-### Forks of a repository allows users to freely experiment with changes without affecting the original project. Most commonly, forks are used to either propose changes to someone else's project or to use someone else's project as a starting point for a user’s own ideas.
+Forks of a repository allows users to freely experiment with changes without affecting the original project. Most commonly, forks are used to either propose changes to someone else's project or to use someone else's project as a starting point for a user’s own ideas.
 
 **Why does it matter?** We can see what an impact the USWDS are having because organizations are forking the repo and using it on their own projects to create impact around the world.
 
