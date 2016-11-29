@@ -34,7 +34,7 @@ Here is a comparison of the task success rates in the [first] and [second] tests
 
   <tr>
     <th align="left">code for the login or submit UI element</th>
-    <td align="left"><a href="https://www.optimalworkshop.com/a/usagov/treejack/results/75462/tasks/605093/pietree/usagov">2</a></td>
+    <td align="left"><a href="https://www.optimalworkshop.com/a/usagov/treejack/results/75462/tasks/605093/pietree/usagov">6</a></td>
     <td align="left"><a href="https://www.optimalworkshop.com/a/usagov/treejack/results/75643/tasks/606177/pietree/usagov">3</a></td>
     <td align="left">-3</td>
   </tr>
@@ -109,7 +109,7 @@ Here is a comparison of the task success rates in the [first] and [second] tests
 ### Takeaways
 * People appear to find "things" (of certain kinds, anyway; more on that below) more easily when they are on display right at the root level.
 * Conversely, the more we categorized components by nesting them in directories with similar types of things, the harder they were to find.
-* We should consider taking a cue from [Material Design Lite's](http://getmdl.io/) decidedly [flat directory structure](https://github.com/google/material-design-lite/tree/mdl-1.x/src), in which the <code>src</code> directory contains a single directory for each component, rather than attempting to further categorize them in any way.
+* We should consider taking a cue from [Material Design Lite's](http://getmdl.io/) decidedly [flat directory structure](https://github.com/google/material-design-lite/tree/mdl-1.x/src), in which the <code>src</code> directory contains a single directory for each component, rather than attempting to categorize them in any way.
 
 ### What didn't work
 For me, the hardest thing to grapple with is a lack of data for the existing directory structure. Without this, it's hard to really know whether these new trees are any better than what we have now. If I were to do this again, I would run the first test with the existing structure, and recruit a set of participants willing to test multiple trees (preferably, in a random order).
