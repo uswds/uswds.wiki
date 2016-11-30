@@ -15,7 +15,7 @@ The [second test][second] eliminated the `src` directory and moved `components` 
 
   > Clarify the difference between patterns, components, and settings. Condense, rename, or remove one of them.
 
-My main takeaway is this: **We can't assume anything about our users.** As is often the case in design, the solution to the problem of helping people find things in our file structure appears to be _relentless simplification_. My hunch is that "flattening" the directory structure and removing some of the directories that exist purely for categorization (e.g. `patterns` vs. `components`, as opposed to just putting everything in `components`)
+My main takeaway is this: **We can't assume anything about our users.** As is often the case in design, the solution to the problem of helping people find things in our file structure appears to be _relentless simplification_. My hunch is that "flattening" the directory structure and removing some of the directories that exist purely for categorization (e.g. `patterns` vs. `components`, as opposed to just putting everything in `components`) will help people avoid going up and down the tree in search of specific things.
 
 If you have any observations or thoughts on either our methodology or the results, please let us know in [this issue](https://github.com/18F/web-design-standards/issues/1558).
 
