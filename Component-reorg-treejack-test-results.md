@@ -1,3 +1,32 @@
+In November, 2016 we ran two [treejack tests](https://www.optimalworkshop.com/treejack) to validate a [proposed reorganization](https://github.com/18F/web-design-standards/wiki/Component-reorg) of the USWDS directory structure. (The "I" in this document is [Shawn Allen](/shawnbot).)
+
+### Test trees
+The [first test][first] used the [originally proposed structure](https://github.com/18F/web-design-standards/wiki/Component-reorg/777651e3790c8ee42a8b4c96da0b438c2e693d03), which kept the top-level `src` tree and reorganized its contents into `abstract`, `assets`, and `components` subdirectories.
+
+The [second test][second] eliminated the `src` directory and moved `components` to the tree root, moved `fonts` and `images` from `src/assets` to the root, and renamed `abstract` to `settings`. The goal here was to improve the ease of completing tasks compared to the time it took users in the first test.
+
+### Observations
+* Unfortunately, we only dramatically improved people's "scores" on a single task; the average score for all tasks actually dropped slightly from 4.5, which is pretty bad to begin with.
+* I went into the first test armed with some [fancy Sass guidelines](https://sass-guidelin.es/), and didn't even consider that people wouldn't know what to make of the `abstract` directory. (Spoiler alert: they didn't!) Six participants [responded to the question](https://www.optimalworkshop.com/a/usagov/treejack/results/75462#/t/analysisTools/questions) of what they would change about the file structure with a response along the lines of, "What the heck does 'abstract' mean?" In hindsight, this might have been the most obtuse name possible for a project aimed at users with little to no knowledge of Sass, let alone any specific set of wonky guidelines. 
+
+  What I found even more interesting, though, was that the directory named `settings` performed _slightly worse_ than `abstract`. My only hope is that we can blame this on the fact that there were more participants in the second test (115 started, 63 completed) than the first (48 started, 23 completed), and likely not much overlap in the participants of both tests.
+
+* I categorized some of our components into more specific directories, with [form templates] in a new `patterns` directory alongside `components`, assuming that users would understand the distinction (something like: "pattern is to component as template is to function"). Just to make things even more confusing, we decided to add an `examples` directory at the last minute. Users were almost universally confused by these three directories at one point or another, which I guess proves that the "component" vs. "pattern" distinction isn't as universal as I'd assumed. To quote one of the participants when asked what they would change:
+
+  > Clarify the difference between patterns, components, and settings. Condense, rename, or remove one of them.
+
+My main takeaway is this: **We can't assume anything about our users.** As is often the case in design, the solution to the problem of helping people find things in our file structure appears to be _relentless simplification_. My hunch is that "flattening" the directory structure and removing some of the directories that exist purely for categorization (e.g. `patterns` vs. `components`, as opposed to just putting everything in `components`)
+
+If you have any observations or thoughts on either our methodology or the results, please let us know in [this issue](https://github.com/18F/web-design-standards/issues/1558).
+
+### Takeaways
+* People appear to find things more easily when they are on display right at the root level.
+* Conversely, the more we categorized components by nesting them in directories with similar types of things, the harder they were to find.
+* We should consider taking a cue from [Material Design Lite's](http://getmdl.io/) decidedly [flat directory structure](https://github.com/google/material-design-lite/tree/mdl-1.x/src), in which the <code>src</code> directory contains a single directory for each component, rather than attempting to categorize them in any way.
+
+In other words: don't assume that people know the difference between "components", "patterns", or other abstract names for things.
+
+### Scoreboard
 Here is a comparison of the task success rates in the [first] and [second] tests:
 
 <table>
@@ -106,15 +135,12 @@ Here is a comparison of the task success rates in the [first] and [second] tests
 
 </table>
 
-### Takeaways
-* People appear to find "things" (of certain kinds, anyway; more on that below) more easily when they are on display right at the root level.
-* Conversely, the more we categorized components by nesting them in directories with similar types of things, the harder they were to find.
-* We should consider taking a cue from [Material Design Lite's](http://getmdl.io/) decidedly [flat directory structure](https://github.com/google/material-design-lite/tree/mdl-1.x/src), in which the <code>src</code> directory contains a single directory for each component, rather than attempting to categorize them in any way.
-
 ### What didn't work
 For me, the hardest thing to grapple with is a lack of data for the existing directory structure. Without this, it's hard to really know whether these new trees are any better than what we have now. If I were to do this again, I would run the first test with the existing structure, and recruit a set of participants willing to test multiple trees (preferably, in a random order).
 
 The other thing that we should've been more careful about was rewriting the "General display settings" task in the second test. The first tree tested abysmally (see: "abstract" above), but we didn't validate the same question in the second; instead, we repurposed that task to see whether users were able to figure out which parts could be "customized" (same thing in theory, but completely different language), then added a new task to determine whether people could find the usage instructions. The repurposed task tested only _barely_ better (a score of 2 overall, as opposed to 1), but the usage instructions tested reasonably well at 5 overall.
 
+[form templates]: https://standards.usa.gov/form-templates/
+[wiki]: https://github.com/18F/web-design-standards/wiki/Component-reorg-treejack-test-results
 [first]: https://www.optimalworkshop.com/a/usagov/treejack/results/75462#/t/analysisTools/taskResults
 [second]: https://www.optimalworkshop.com/a/usagov/treejack/results/75643#/t/analysisTools/taskResults
