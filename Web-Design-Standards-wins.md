@@ -90,7 +90,7 @@ Below are statistics on event tracking on various buttons from dates that range 
 
 ### Github 
 
-**[36 known websites and application**s](https://github.com/18F/web-design-standards/wiki/Websites-that-use-the-Draft-U.S.-Web-Design-Standards)** use the U.S. Web Design Standards **
+**[More than 100 agencies and sites use the Web Design Standards](https://github.com/18F/web-design-standards/blob/staging/WHO_IS_USING_USWDS.md)**
 
 These include [vets.gov](https://www.vets.gov/), [code.gov](https://code.gov/), and the [NASA Style Guide Draft](https://app.frontify.com/d/NZPXDvjOcz5x/nasa-web-style-guide).
 
