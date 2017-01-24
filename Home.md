@@ -17,7 +17,6 @@ Interested in contributing a new design to the Draft U.S. Web Design Standards? 
 
 ## User research
 * [[Research Strategy]]
-* [[Pre-Release Research]]
 * [[Comparative Analysis]]
 
 ## Project planning
