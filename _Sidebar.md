@@ -26,7 +26,7 @@
 **Documentation**
 * [[Release notes guidelines and checklist]]
 * [[Style sheet (content)]]
-* [[Who is using USWDS]]
+* [[Sites using the WDS|https://github.com/18F/web-design-standards/blob/staging/WHO_IS_USING_USWDS.md]]
 * [[Web Design Standards Wins]]
 
 **References**
