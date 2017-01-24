@@ -26,6 +26,7 @@
 **Documentation**
 * [[Release notes guidelines and checklist]]
 * [[Style sheet (content)]]
+* [[Who is using USWDS]]
 * [[Web Design Standards Wins]]
 
 **References**
