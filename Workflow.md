@@ -26,7 +26,7 @@ The table below outlines the steps and processes the core team takes when review
         <ul>
           <li>Add “[Status] Backlog”</li>
           <li>Add Type[s]</li>
-          <li>Add Category/ies</li>
+          <li>Add Skills</li>
         </ul>
       </td>
     </tr>
