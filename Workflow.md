@@ -17,28 +17,13 @@ The table below outlines the steps and processes the core team takes when review
   </thead>
   <tbody>
     <tr>
-      <th scope="row" align="left">Inbox</th>
-      <td>Catch all for everything that is new. Next step is moving into the Backlog.</td>
-    </tr>
-    <tr>
       <th scope="row" align="left">Backlog</th>
       <td>
         <ul>
-          <li>Add “[Status] Backlog”</li>
+          <li>Add Status</li>
           <li>Add Type[s]</li>
-          <li>Add Skills</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Ready</th>
-      <td>
-        <ul>
-          <li>Add “[Status] Accepted”</li>
-          <li>Remove “[Status] Backlog”</li>
-          <li>Add “[Status] Help wanted”</li>
-          <li>Add Priority/ies</li>
-          <li>Add any relevant milestones, relating back to user stories</li>
+          <li>Add Skill[s]</li>
+          <li>Add Priority</li>
         </ul>
       </td>
     </tr>
@@ -46,9 +31,9 @@ The table below outlines the steps and processes the core team takes when review
       <th scope="row" align="left">In Progress</th>
       <td>
         <ul>
+          <li>Add to a Milestone </li>
           <li>Add assignee; whomever is working on a solve for this issue. This could easily be a contributor who has submitted a pull request that solves to the issue.</li>
-          <li>Add “[Status] In Progress”</li>
-          <li>Remove “[Status] Accepted” and “[Status] Help wanted”</li>
+          <li>Move to “In progress” in ZenHub</li>
         </ul>
       </td>
     </tr>
@@ -57,8 +42,7 @@ The table below outlines the steps and processes the core team takes when review
       <td>
         <li>Pull request has been merged</li>
         <li>Test on staging site</li>
-        <li>Add “[Status] Review needed”</li>
-        <li>Remove “[Status] In progress”</li>
+        <li>Move to “Done” in Zenhub</li>
       </td>
     </tr>
     <tr>
@@ -70,63 +54,4 @@ The table below outlines the steps and processes the core team takes when review
 </table>
 
 ## Pull requests
-The table below outlines the steps and processes the core team takes when reviewing pull requests that have been submitted to the repo.
-
-<table>
-  <thead>
-    <tr>
-      <th scope="col" align="left">Phase</th>
-      <th scope="col" align="left">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row" align="left">Inbox</th>
-      <td>Catch all for everything that is new. Next step is moving into the Backlog.</td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Backlog</th>
-      <td>
-        <ul>
-          <li>Add “[Status] Backlog”</li>
-          <li>Add Type[s]</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Ready</th>
-      <td>
-        <ul>
-          <li>Add “[Status] Accepted”</li>
-          <li>Add “[Status] Review needed”</li>
-          <li>Remove “[Status] Backlog”</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">In Progress</th>
-      <td>
-        <ul>
-          <li>Add assignee; person who is reviewing pull request</li>
-          <li>Add “[Status] In Progress”*</li>
-          <li>Remove “[Status] Accepted”</li>
-          <li>Remove “[Status] Review needed”</li>
-        </ul>
-        * If the pull request is a “Work in Progress” (WIP) it will move into this column. Otherwise, skip this column and move directly to Review/QA.
-      </td>
-    </tr>
-     <tr>
-      <th scope="row" align="left">Review/QA</th>
-      <td>
-        <ul>
-          <li>Add assignee; person who is reviewing pull request</li>
-          <li>Add “[Status] Review needed”</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Done</th>
-      <td>Code has passed all automated tests, manual checks and content reviews from core team members. It has also been merged in to the staging branch.</td>
-    </tr>
-  </tbody>
-</table>
+We use the new "review" feature in Github to track the workflow of Pull Requests now. [For more information about our process, please read the contributing guidelines.](https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md)
