@@ -1,12 +1,12 @@
-#Draft Web Design Standards Research Strategy
+#Web Design Standards Research Strategy
 
 ##Overview
-User research will be a core aspect of the Draft Web Design Standards project and each form of research should occur at a different frequency. Below are the recommended activities that the design team should regularly be performing.
+User research will be a core aspect of the U.S. Web Design Standards project and each form of research should occur at a different frequency. Below are the recommended activities that the design team should regularly be performing.
 
 ##Analytics Reporting
 _Frequency - Weekly_
 
-Once web analytics are set up, every week a member of the team should provide a read out of the analytics that are tracking user activity on Draft Web Design Standards. This read out should attempt to point out areas of concern and pain points that are being communicated by metrics like form abandonment and the time it takes a user to complete specific form fields.
+Once web analytics are set up, every week a member of the team should provide a read out of the analytics that are tracking user activity on U.S. Web Design Standards. This read out should attempt to point out areas of concern and pain points that are being communicated by metrics like form abandonment and the time it takes a user to complete specific form fields.
 
 _Dependencies_
 * The team has defined the metrics and funnels they want to track and report out on
