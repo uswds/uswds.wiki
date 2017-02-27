@@ -4,7 +4,7 @@ Welcome! We’re glad you’re interested in contributing to the Standards. Befo
 
 The Standards team is dedicated to maintaining a consistent, top-quality product; accordingly, we conduct a design review for every proposed design change we receive. (We don’t, however, review changes that affect only the underlying code — [the dev team does that](https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md).)
 
-Our design contribution and review process has six stages. As a contributor to the Draft U.S. Web Design Standards, **you’ll only need to participate in the first two stages** — our team will handle the rest.
+Our design contribution and review process has six stages. As a contributor to the U.S. Web Design Standards, **you’ll only need to participate in the first two stages** — our team will handle the rest.
 
 This document covers the six stages of the contribution process, what you can expect during each, and our definitions of done — that is, criteria that need to be met for a pattern to move to the next stage. If you have questions, let us know — we’re always happy to chat.
 
@@ -26,7 +26,7 @@ Here are some resources you can use as you make your contribution:
 
 ### 1. Submission
 
-The first step in contributing to the  Draft U.S. Web Design Standards is submitting your suggestion to the core team. We’ll review all proposed changes as quickly as we can, and we’ll also respond to every suggestion we receive. 
+The first step in contributing to the U.S. Web Design Standards is submitting your suggestion to the core team. We’ll review all proposed changes as quickly as we can, and we’ll also respond to every suggestion we receive. 
 To submit your proposed contribution, either [email us](http://uswebdesignstandards@gsa.gov) or open a GitHub issue in [our repo](https://github.com/18F/web-design-standards). (If you’re not familiar with GitHub, here’s a [tutorial blog post](https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/) that may be helpful.) A member of our team will respond to your email within 24 hours. If you submit code, someone will respond to you within 48 hours.
 
 After reviewing your submission, one of our team members will mark it as **proposed**.
@@ -80,7 +80,7 @@ The definitions of done for this stage Include everything in the **proposed** an
 * Be accompanied by a first draft of documentation (written by us)
 * (For content) Be suitable for all identified audiences, be readable on multiple devices, and follow 18F’s plain-language guidelines
 
-If your pattern meets the above criteria, it will be available in **beta** as part of the Draft U.S. Web Design Standards.
+If your pattern meets the above criteria, it will be available in **beta** as part of the U.S. Web Design Standards.
 
 ### 4. Accessibility usability testing & beta testing (Standards team only)
 
@@ -100,7 +100,7 @@ The definitions of done for this stage include everything in the  **proposed**, 
  
 ### 5. Recommended (Standards team only)
 
-In this stage, your pattern is considered **recommended** and a stable part of the Draft U.S. Web Design Standards. The core team will conduct ongoing maintenance of your pattern (bug fixes, minor enhancements, and so on), and your pattern will be included in all available design stencils.
+In this stage, your pattern is considered **recommended** and a stable part of the U.S. Web Design Standards. The core team will conduct ongoing maintenance of your pattern (bug fixes, minor enhancements, and so on), and your pattern will be included in all available design stencils.
 
 **Definitions of done**
 
