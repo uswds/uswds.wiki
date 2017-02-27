@@ -7,7 +7,7 @@ Welcome to the U.S. Web Design Standards wiki!
 * [[Contribution Guidelines|https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md]]
 
 ### Current initiatives
-The U.S. Web Design Standards team is working toward releasing a V1.0 of the components. This includes the design and development files for each component, as well as documentation to help teams adopt the Draft U.S. Web Design Standards for their projects.
+The U.S. Web Design Standards team is working toward releasing a V1.0 of the components. This includes the design and development files for each component, as well as documentation to help teams adopt the U.S. Web Design Standards for their projects.
 
 In addition, our team is doing research to learn how project teams are using the pre-release versions of the components and what teams have learned while using them.
 
@@ -25,7 +25,7 @@ Interested in contributing a new design to the U.S. Web Design Standards? Find o
 Official releases for the U.S. Web Design Standards.
 
 ### [Distribution methods](https://github.com/18F/web-design-standards/wiki/Distribution-methods)
-A table of various distribution implementations of the Draft Standards.
+A table of various distribution implementations of the Standards.
 
 ### [Workflow](https://github.com/18F/web-design-standards/wiki/Workflow)
 The workflow process the core team uses for incoming issues and pull requests.
