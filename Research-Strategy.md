@@ -1,6 +1,6 @@
-#Web Design Standards Research Strategy
+# Web Design Standards Research Strategy
 
-##Overview
+## Overview
 User research will be a core aspect of the U.S. Web Design Standards project and each form of research should occur at a different frequency. Below are the recommended activities that the design team should regularly be performing.
 
 ##Analytics Reporting
