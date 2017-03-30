@@ -74,19 +74,26 @@ The point of contact for all recruitment is Brad Nunnally - brad.nunnally@gsa.go
 
 The goals of the design team during this research phase will be to investigate the following:
 
-* <RESEARCH GOAL>
-* <RESEARCH GOAL>
-* <RESEARCH GOAL>
+* Learn the current uses of the U.S. Web Design Standards by observing federal digital service teams.
+* Seek advice and lessons learned from other teams building and maintaining design systems.
+* Inventory future needs of the U.S. Web Design Standards
+* Investigate future needs of the U.S. Web Design Standards with teams exploring emerging technologies.
 
 
 ## What methods will we use?
 
-The methods to be used during this research phase will be <RESEARCH METHOD> with individual users at <LOCATION>.
+The methods to be used during this research phase will be user interviews and contextual observation with individual users in Washington D.C and remotely around the U.S..
 
-**<RESEARCH METHOD**
+User Interview
 
-* <METHOD DESCRIPTION>
-* <METHOD DESCRIPTION>
+* Facilitate a guided conversation focused on the research target areas and goals
+* Each interview would last between 60-90 minutes
+* Notes and relevant images will be taken during the interview for team inspiration
+
+Contextual Observation
+
+* Meet with teams and observe how they use the U.S. Web Design Standards, or other design systems
+* Inquire in depth about how folks use, build, and maintain design systems
 
 ## Recruitment needs
 
