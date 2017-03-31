@@ -85,16 +85,11 @@ The goals of the design team during this research phase will be to investigate t
 
 The methods to be used during this research phase will be user interviews and contextual observation with individual users in Washington D.C and remotely around the U.S..
 
-User Interview
+### 60 Minute Team Interview  
+Research team will meet with members of the project team using the U.S Web Design Standards. The research team will attempt to elicit stories from the project team about considering or adopting the standards and how well the standards have supported their development efforts and what might be missing.  
 
-* Facilitate a guided conversation focused on the research target areas and goals
-* Each interview would last between 60-90 minutes
-* Notes and relevant images will be taken during the interview for team inspiration
-
-Contextual Observation
-
-* Meet with teams and observe how they use the U.S. Web Design Standards, or other design systems
-* Inquire in depth about how folks use, build, and maintain design systems
+### 30-45 Minute Observation
+Members of the research team will pair up with members of the project team using the draft web design standards to observe them working or getting a demo of the product that is using the standards. The hope is to learn from both designers and developers and observe first-hand how they’ve implemented the standards.
 
 ## Recruitment needs
 
@@ -207,30 +202,41 @@ Take a few minutes to read over the consent form and sign the consent form. Feel
 Do you have any questions for me before you get started? You can also ask questions at any point during the interview.
 
 
-### <RESEARCH METHOD> <FOCUS OF RESEARCH>
+### User Interviews
 
-**Description script**
+#### Warm up
+* Can you tell me a little bit about your role and how you are using the standards?
+* How long have you been working on this project? Where is this project in terms of development cycle (is it just starting, or has it been in production for a while)?
 
-<DESCRIBE THE METHOD IN HUMAN FRIENDLY TERMS>
+#### Demo and Observations
 
-[INTERNAL ONLY] **Goals:** <GOAL(S) of RESEARCH>
+#### Growing the Pattern Library
+* <stuff>
+*
 
-* <GOAL>
-* <GOAL>
-* <GOAL>
-* <GOAL>
-* <GOAL>
+#### Advanced Users
+* <stuff>
+*
 
-[INTERNAL ONLY] [Link to Test](LINK)
+#### Agency partnerships
+* <stuff>
+*
 
-#### Task #: <TASK TITLE>
+#### Branding
+* <stuff>
+*
 
-*Starting Point - <STARTING POINT>*
+#### Metrics and analytics
+* <stuff>
+*
 
-Pre-task Question
+#### Future of WDS (if applicable)
+* <stuff>
+*
 
-* <PRE TASK QUESTION>
+#### Wrap up
+Thanks again for taking the time to share with us how you are working with the standards. This is really helpful for us in deciding on where we should go in the next phase of development. We hope that future improvements will help make it even easier for you to use the standards in your projects!
 
-<TASK>
+Do you have any questions for us?
 
 -----
