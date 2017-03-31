@@ -98,9 +98,8 @@ Contextual Observation
 
 ## Recruitment needs
 
-<DESCRIPTION>
+For the purposes of this research, we will need to recruit 7-10 digital service teams in and around the Washington D.C. area, and 3-4 design systems teams within and external to the federal government to be interview either in person or remotely.
 
-* <DEMOGRAPHIC QUOTAS>
 
 ## Logistics checklist
 
@@ -110,16 +109,15 @@ For each location, the team will need to have the following items on hand:
     * PC mouse
     * table, chairs
 * Wi-Fi hotspot
-* Recording device - Quicktime on the Macbooks
-* <LOGISTICS NEED>
+
 
 ## Day of testing protocol
 
 1.  (If in person) Research team should wear their government-issued badge and have it visible to the participant at all times.
 2.  Research team should be dressed in business casual attire.
-3.  Participants will need to sign a consent form (see attached). Scan and forward the signed ones to <FINAL STORAGE LOCATOIN>.
+3.  Participants will need to sign a consent form (see attached). Scan and forward the signed ones to <FINAL STORAGE LOCATION>.
 4.  Research team should ensure that no PII data is captured. Participants should input fake data if needed.
-5. <ADDITIONAL PROTOCOL NEEDS>
+5. ????
 
 ## What will we do when?
 
@@ -127,43 +125,43 @@ Below is the proposed schedule for sessions. Each session will last between 30 a
 
 **Location (Arrive at Field Office by X:XX)**
 
-* NAME (Lead moderator)
-    * email: first.last@xxx.gov
-    * mobile: (xxx) xxx-xxx
-* NAME
-* NAME
-* NAME
+* Brad Nunnally (Lead moderator)
+    * email: brad.nunnally@gsa.gov
+* Shawn Allen
+* John Donmoyer
+* Will Sullivan
 
 
 **Schedule by day:**
 
 DAY DATE
 
+* Travel
 * Pilot tests and logistics check
 
 DAY DATE
 
-* <TIME SLOT>
-* <TIME SLOT>
+* 9:00 - 10:30
+* 11:00 - 12:30
 * BREAK
-* <TIME SLOT>
-* <TIME SLOT>
+* 2:00 - 3:30
+* 4:00 - 5:30
 
 DAY DATE
 
-* <TIME SLOT>
-* <TIME SLOT>
+* 9:00 - 10:30
+* 11:00 - 12:30
 * BREAK
-* <TIME SLOT>
-* <TIME SLOT>
+* 2:00 - 3:30
+* 4:00 - 5:30
 
 DAY DATE
 
-* <TIME SLOT>
-* <TIME SLOT>
+* 9:00 - 10:30
+* 11:00 - 12:30
 * BREAK
-* <TIME SLOT>
-* <TIME SLOT>
+* 2:00 - 3:30
+* 4:00 - 5:30
 
 **LOCATION Field Office**
 
@@ -178,9 +176,9 @@ NOTE: SPECIAL LOCATION NOTE
 
 ## Opening script (EDIT BASED ON PROJECT)
 
-My name is [your name] and I'm working with <CLIENT> on making improvements to the naturalization application.
+My name is [your name] and I'm working with U.S Web Design Standards on making improvements product itself and how we can better service our users.
 
-We were hoping to grab between 30 and 45 minutes of your time to get your feedback on <FOCUS OF RESEARCH>. If you have the time, we’d like to ask you to complete an activity that will show us where these improvements are working and where they are failing.  
+We were hoping to grab between 60 and 90 minutes of your time to get your feedback on U.S Web Design Standards. If you have the time, we’d like to ask you to participate in a team interview so the U.S. Web Design Standards team can learn about your current experience with the Standards.  
 
 Your participation in this activity is completely voluntary, and we will not ask for more than 45 minutes of your time. If at any time you'd like to end our session, that is your right and we will gladly wrap things up.
 
@@ -192,8 +190,6 @@ Are you interested in participating?
 * If **No** - Thank them for their time and excuse yourself.
 
 Thank you again for agreeing to participate. I will be moderating this session and you will notice others joining the session, as well. They are observing the session and taking notes to ensure we don’t miss anything.
-
-With your permission, we will be audio taping these sessions. The information that is captured will only be used for evaluation, research and training purposes and will not be shared outside of the project team. Is it OK for me to begin recording now?
 
 We will take the following precautions to keep your responses anonymous:
 
