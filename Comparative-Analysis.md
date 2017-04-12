@@ -1,4 +1,4 @@
-# Draft Web Design Standards Comparative Analysis
+# Web Design Standards Comparative Analysis
 
 ## Overview
 In order to gain a better understanding of what’s currently out there regarding pattern libraries, style guides, and front-end framework documentation, a [comparative analysis](https://methods.18f.gov/decide/comparative-analysis/) was performed. This analysis targeted 8 “competitors” including a few of the most widely-used, well-established frameworks. In addition to the most popular, some guides were included in the list that are not as well known, but are quickly gaining momentum in the category and should have something to teach us.
