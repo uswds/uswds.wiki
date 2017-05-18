@@ -8,7 +8,7 @@ Here are all the different distribution implementations of the Draft Standards.
 | Django  | @paultag (USDS)  | https://github.com/department-of-veterans-affairs/django-designstandards |
 | NuGet package  | [Abdul Ahad Monty](https://www.nuget.org/profiles/montyaahad)  | https://www.nuget.org/packages/web-design-standards/ |
 | WordPress theme  | [Broadcasting Board of Governors (BBG)](https://github.com/BBGInnovate) | https://github.com/BBGInnovate/bbgRedesign |
-| Drupal theme | Brock Fanning | https://www.drupal.org/project/uswds
+| Drupal theme | @brockfanning | https://www.drupal.org/project/uswds
 | webjars  | @vjkapur | http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22uswds%22  |
 :warning: **Some of the above are not affiliated with and have not been tested by the core team so use at your own discretion.**
 
