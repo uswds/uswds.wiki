@@ -14,6 +14,7 @@
 
 **Development**
 * [[Release Process]]
+* [[Publishing Workflow]]
 * [[Distribution Methods]]
 * [[Workflow]]
 * [[Label Glossary]]
