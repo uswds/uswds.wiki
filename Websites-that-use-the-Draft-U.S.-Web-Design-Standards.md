@@ -1,1 +1,1 @@
-This list has [moved here](https://github.com/18F/web-design-standards/blob/staging/WHO_IS_USING_USWDS.md).
+This list has [moved here](https://github.com/18F/web-design-standards/blob/develop/WHO_IS_USING_USWDS.md).
