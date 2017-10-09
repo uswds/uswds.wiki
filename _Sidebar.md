@@ -19,7 +19,7 @@
 * [[Workflow]]
 * [[Issue label glossary]]
 
-**Project Planning**
+**Strategy and roadmap**
 * [[Product Roadmap|https://standards.usa.gov/about-our-work/product-roadmap/]]
   * [[Analytics Strategy]]
 * [[Prioritization|Component Prioritization]]
