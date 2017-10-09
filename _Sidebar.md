@@ -17,7 +17,7 @@
 * [[Publishing Workflow]]
 * [[Distribution Methods]]
 * [[Workflow]]
-* [[Label Glossary]]
+* [[Issue label glossary]]
 
 **Project Planning**
 * [[Product Roadmap|https://standards.usa.gov/about-our-work/product-roadmap/]]
