@@ -1,5 +1,3 @@
-Welcome to the U.S. Web Design Standards wiki!
-
 ### Key documents
 * [[Design Principles|https://standards.usa.gov/design-principles/]]
 * [[Research Strategy]]
