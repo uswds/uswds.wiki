@@ -1,18 +1,18 @@
-A glossary of the labels used on the Draft U.S. Web Design Standards to help you get a better understanding on what they mean and how we use them.
+We use labels to understand, categorize, and sort our Github issues. Use this as a reference for understanding the labels we use, but please leave issue labeling to the USWDS Core team — it's a important part of our intake process. Thanks!
 
-## Skill:
-* Accessibility
-* Content
-* DevOps
-* Front end
-* User Experience
-* Visual Design
+## Skill
+* **Accessibility**
+* **Content**
+* **DevOps**
+* **Front end**
+* **User Experience**
+* **Visual Design**
 
-## Release Number:
+## Release number
 * 1.0
 * 1.etc. as we grow and update
 
-## Work Status
+## Status
 * **Backlog:** A build up of work that’s been initially reviewed and correlating labels applied. It needs to be reviewed before moving to “Accepted”.
 * **Blocked:** Not able to move forward with work due to conflict.
 * **Help wanted:** Contributors open to claiming and tackling. Description and acceptance criteria have been written.
