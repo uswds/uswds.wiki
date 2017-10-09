@@ -2,7 +2,7 @@
 * [[General Information|https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md]]
 * [[Design|Contribution Guidelines: Design]]
 
-**User Research**
+**Research**
 * [[Strategy|Research Strategy]]
 * Templates
   * [[Research Plan|Research Plan Template]]
