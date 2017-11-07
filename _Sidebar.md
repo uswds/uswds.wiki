@@ -32,5 +32,4 @@
 
 **References**
 * [[Component Maturity Scale]]
-* [[Sites Using Draft Standards|Websites that use the Draft U.S. Web Design Standards]]
 * [[Troubleshooting]]
