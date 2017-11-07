@@ -39,9 +39,6 @@ The factors that guide our UI component prioritization process.
 
 ## References
 
-### [Component Maturity Scale](https://github.com/18F/web-design-standards/wiki/Component-Maturity-Scale)
-~~The defined maturity scale all components of the U.S. Web Design Standards will progress though.~~ Deprecated
-
 ### [Websites using the Standards](https://github.com/18F/web-design-standards/wiki/Websites-that-use-the-Draft-U.S.-Web-Design-Standards)
 
 ### [Troubleshooting](https://github.com/18F/web-design-standards/wiki/Troubleshooting)
