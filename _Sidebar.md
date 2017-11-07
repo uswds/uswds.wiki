@@ -30,6 +30,5 @@
 * [[Web Design Standards Wins]]
 
 **References**
-* [[Component Maturity Scale]]
-* [[Troubleshooting]]
 * [[Websites using the Standards|https://github.com/18F/web-design-standards/blob/develop/WHO_IS_USING_USWDS.md]]
+* [[Troubleshooting]]
