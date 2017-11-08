@@ -27,6 +27,7 @@
 **Documentation**
 * [[Release notes guidelines and checklist]]
 * [[Style sheet (content)|https://github.com/18F/web-design-standards/wiki/Style-sheet]]
+* [[Style Guide]]
 * [[Web Design Standards Wins]]
 
 **References**
