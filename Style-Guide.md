@@ -11,4 +11,4 @@ When referring to it as a set of standards people should follow, it's plural: "t
 Abbreviating
 
 ***
-[language coming]
+"U.S. Web Design Standards" (full name) and "the Standards" (abbreviated), but not the "Web Design Standards."
