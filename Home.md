@@ -34,7 +34,7 @@ A glossary of the labels used on the issues in our repos, and a guide to how our
 ### [Product roadmap](https://github.com/18F/web-design-standards/wiki/Product-Roadmap)
 Our roadmap features work we intend to start in the short- and medium-terms.
 
-### [Component prioritization](https://github.com/18F/web-design-standards/wiki/Component-prioritization:-The-factors-that-guide-our-prioritization-process)
+### [Component prioritization](https://github.com/18F/web-design-standards/wiki/Component-prioritization)
 The factors that guide our UI component prioritization process.
 
 ## References
