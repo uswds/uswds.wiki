@@ -23,6 +23,7 @@
 * [[Product Roadmap|https://standards.usa.gov/about-our-work/product-roadmap/]]
   * [[Analytics Strategy]]
 * [[Prioritization|Component Prioritization]]
+* [[Recap: Ideation session 1]]
 
 **Documentation**
 * [[Release notes guidelines and checklist]]
