@@ -1,4 +1,4 @@
-✏️ _Discuss this page and make suggestions [here]()._
+✏️ _Discuss this page and make suggestions [here](https://github.com/18F/web-design-standards/issues/2239)._
 
 ## 1. Ways to rate/evaluate new components
 
