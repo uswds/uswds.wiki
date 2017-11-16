@@ -35,7 +35,7 @@ On Monday, November 13, 2017, the US Web Design Standards Core team met for abou
 
 ### Next steps
 - Develop research goals and a research plan for this increment. ([#2230](https://github.com/18F/web-design-standards/issues/2230))
-- Answer the questions posed in this 18F Setting the Product Vision deck. ([#2231](https://github.com/18F/web-design-standards/issues/2231))
+- Answer the questions posed in this 18F [Setting the Product Vision](https://docs.google.com/presentation/d/15l1GZ1-Z3cVksZ2_QRWAqRXUKoYmhS9TMptxeAEoikY/edit#slide=id.g20348b8a4d_0_14) deck. ([#2231](https://github.com/18F/web-design-standards/issues/2231))
 - Create some questions we want to ask (or assumptions we want to validate) at the Clarity design systems conference at the end of November. ([#2232](https://github.com/18F/web-design-standards/issues/2232))
 - Meet to develop a draft vision statement. ([#2233](https://github.com/18F/web-design-standards/issues/2233))
 - Develop a regular cadence by which we can develop and present proposals to the Core group for new work, outside the issue workflow. ([#2234](https://github.com/18F/web-design-standards/issues/2234))
