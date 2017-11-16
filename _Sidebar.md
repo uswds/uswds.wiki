@@ -11,6 +11,7 @@
   * [[User Profiles|WDS User Archetypes.pdf]]
 * [[Comparative Analysis]]
 * [[August Listening Tour Findings]]
+* [[Techniques for evaluating and developing components]]
 
 **Development**
 * [[Release Process]]
