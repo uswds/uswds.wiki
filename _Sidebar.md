@@ -25,6 +25,7 @@
   * [[Analytics Strategy]]
 * [[Prioritization|Component Prioritization]]
 * [[Recap: Ideation session 1]]
+* [[Recap: Component workflow session]]
 
 **Documentation**
 * [[Release notes guidelines and checklist]]
