@@ -13,7 +13,6 @@ We use labels to understand, categorize, and sort our Github issues. Use this as
 * 1.etc. as we grow and update
 
 ## Status
-* **Backlog:** A build up of work that’s been initially reviewed and correlating labels applied. It needs to be reviewed before moving to “Accepted”.
 * **Blocked:** Not able to move forward with work due to conflict.
 * **Help wanted:** Contributors open to claiming and tackling. Description and acceptance criteria have been written.
 * **Idea:** New idea or request, team has yet to evaluate. 
