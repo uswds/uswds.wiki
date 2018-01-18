@@ -1,6 +1,6 @@
 ## Analytics Strategy for Draft U.S. Web Design Standards
 
-###Table of Contents
+### Table of Contents
 * Summary
 * Minimum Viable Product
 * Long Term Objectives & Goals
