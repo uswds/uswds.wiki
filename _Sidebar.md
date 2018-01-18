@@ -1,5 +1,5 @@
 **How to Contribute**
-* [[General Information|https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md]]
+* [[General Information|https://github.com/18F/web-design-standards/blob/develop/CONTRIBUTING.md]]
 * [[Design|Contribution Guidelines: Design]]
 
 **Research**
