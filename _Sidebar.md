@@ -21,7 +21,7 @@
 * [[Issue label glossary]]
 
 **Strategy and roadmap**
-* [[Product Roadmap|https://designsystem.digital.gov/about-our-work/product-roadmap/]]
+* [[Product Roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
   * [[Analytics Strategy]]
 * [[Prioritization|Component Prioritization]]
 * [[Recap: Ideation session 1]]
