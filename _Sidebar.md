@@ -34,5 +34,5 @@
 * [[Web Design System Wins]]
 
 **References**
-* [[Websites using the System|https://github.com/uswds/uswds/blob/develop/WHO_IS_USING_USWDS.md]]
+* [[Websites using the Design System|https://github.com/uswds/uswds/blob/develop/WHO_IS_USING_USWDS.md]]
 * [[Troubleshooting]]
