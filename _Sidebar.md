@@ -31,7 +31,7 @@
 * [[Release notes guidelines and checklist]]
 * [[Style sheet (content)|https://github.com/uswds/uswds/wiki/Style-sheet]]
 * [[Style Guide]]
-* [[Web Design System Wins]]
+* [[U.S. Web Design System Wins]]
 
 **References**
 * [[Websites using the Design System|https://github.com/uswds/uswds/blob/develop/WHO_IS_USING_USWDS.md]]
