@@ -53,7 +53,7 @@ _References_
 * http://www.amazon.com/Handbook-Usability-Testing-Conduct-Effective/dp/0470185481
 * http://www.usability.gov/how-to-and-tools/methods/usability-testing.html
 
-##Focused User Research
+## Focused User Research
 _Frequency - Every six months_
 
 While people's end goals hardly ever change, the ways people go about accomplishing their goals do. Twice a year, a subset of the design team should spend a few weeks meeting with potential users and exploring their world and mindset as they apply to voter registration. The participant pool should be a mix of people that represent the [user profiles](https://github.com/18F/vote-gov-ux/blob/master/Background%20and%20Process/User%20Profiles/Votingarchetypes.md).
