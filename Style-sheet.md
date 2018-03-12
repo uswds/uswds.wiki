@@ -14,8 +14,7 @@ If you feel a certain word ought to be included here, add it! You should also fe
 - CSS
 
 **D**
-- Draft U.S. Web Design Standards (each word is capitalized)
-- Do not use “Draft Standards”
+- Design System (shorthand for U.S. Web Design System)
 
 **E**
 
@@ -61,7 +60,7 @@ If you feel a certain word ought to be included here, add it! You should also fe
 **T**
 
 **U**
-- Do not use “U.S. Web Design Standards” — if you’re using the full name, always precede U.S. with Draft. 
+- USWDS (abbreviation of U.S. Web Design System)
 
 **V**
 
