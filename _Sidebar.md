@@ -22,14 +22,14 @@
 
 **Strategy and roadmap**
 * [[Product roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
-  * [[Analytics Strategy]]
+  * [[Analytics strategy]]
 * [[Prioritization|Component prioritization]]
 * [[Recap: Ideation session 1]]
 * [[Recap: Component workflow session]]
 
 **Documentation**
 * [[Style sheet (content)|https://github.com/uswds/uswds/wiki/Style-sheet]]
-* [[Style Guide]]
+* [[Style guide]]
 * [[U.S. Web Design System Wins]]
 
 **References**
