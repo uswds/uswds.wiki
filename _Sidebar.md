@@ -19,6 +19,7 @@
 * [[Distribution methods]]
 * [[Workflow]]
 * [[Issue label glossary]]
+* [[Migration guide]]
 
 **Strategy and roadmap**
 * [[Product roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
