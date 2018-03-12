@@ -157,8 +157,8 @@ Otherwise, proceed with the next versioned release!
 - [ ] Close all running USWDS processes in the terminal
 - [ ] In the `master` branch run `npm run prepublish` to build the assets zip file. It will be created at `dist/uswds-{{ version }}.zip`.
 - [ ] In [Github releases](https://github.com/uswds/uswds/releases) select `Draft a new release`
-- [ ] `tag`: `v{{ version }}`
-- [ ] `target`: `master`
+- [ ] Add the `tag`: `v{{ version }}`
+- [ ] Use `target`: `master`
 - [ ] Add release notes to the body
 - [ ] Have at least one team member review the release notes
 - [ ] Attach the `zip` binary you just created
