@@ -28,7 +28,6 @@
 * [[Recap: Component workflow session]]
 
 **Documentation**
-* [[Release notes guidelines and checklist]]
 * [[Style sheet (content)|https://github.com/uswds/uswds/wiki/Style-sheet]]
 * [[Style Guide]]
 * [[U.S. Web Design System Wins]]
