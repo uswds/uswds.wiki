@@ -131,7 +131,7 @@ Otherwise, proceed with the next versioned release!
 
 #### Merge the release into `master`
 
-- [ ] Push the version branch up to Github
+- [ ] Push the version branch up to GitHub
 - [ ] Open a pull request from your release branch into `master`.
 - [ ] List the key changes in the release in the pull request description. [See the v1.0.0 pull request](https://github.com/uswds/uswds/pull/1726) for an example.
 - [ ] Wait for all tests to complete successfully.
@@ -147,7 +147,7 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Create the binary, tag, and create the release in Github
+#### Create the zip binary, tag, and create the release in Github
 
 - [ ] Close all running USWDS processes in the terminal
 - [ ] In the `master` branch run `npm run prepublish` to build the assets zip file. It will be created at `dist/uswds-{{ version }}.zip`.
@@ -155,7 +155,7 @@ Otherwise, proceed with the next versioned release!
 - [ ] `tag`: `v{{ version }}`
 - [ ] `target`: `master`
 - [ ] Add release notes to the body
-- [ ] Have at least one team member review the release notes.
+- [ ] Have at least one team member review the release notes
 - [ ] Attach the `zip` binary you just created
 - [ ] Select `Publish release`
 
