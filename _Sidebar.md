@@ -1,29 +1,29 @@
 **How to Contribute**
-* [[General Information|https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md]]
-* [[Design|Contribution Guidelines: Design]]
+* [[General information|https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md]]
+* [[Design|Contribution guidelines: Design]]
 
 **Research**
-* [[Strategy|Research Strategy]]
+* [[Strategy|Research strategy]]
 * Templates
-  * [[Research Plan|Research Plan Template]]
-* [[Chicago June Observations]]
+  * [[Research plan|Research plan template]]
+* [[Chicago June observations]]
 * Artifacts
-  * [[User Profiles|WDS User Archetypes.pdf]]
-* [[Comparative Analysis]]
-* [[August Listening Tour Findings]]
+  * [[User profiles|WDS user archetypes.pdf]]
+* [[Comparative analysis]]
+* [[August listening tour findings]]
 * [[Techniques for evaluating and developing components]]
 
 **Development**
-* [[Release Process]]
-* [[Publishing Workflow]]
-* [[Distribution Methods]]
+* [[Release process]]
+* [[Publishing workflow]]
+* [[Distribution methods]]
 * [[Workflow]]
 * [[Issue label glossary]]
 
 **Strategy and roadmap**
-* [[Product Roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
+* [[Product roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
   * [[Analytics Strategy]]
-* [[Prioritization|Component Prioritization]]
+* [[Prioritization|Component prioritization]]
 * [[Recap: Ideation session 1]]
 * [[Recap: Component workflow session]]
 
