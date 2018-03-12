@@ -1,5 +1,3 @@
-# Migration guide
-
 ## v1.2.0
 [Version 1.2.0](https://github.com/uswds/uswds/releases/tag/v1.2.0)
 includes a complete refactor of our JavaScript to modernize our code, and provides
