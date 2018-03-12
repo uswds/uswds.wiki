@@ -1,16 +1,15 @@
-##WDS style sheet 
-**Last updated**: 9/26/16
+## WDS style sheet 
 
 **Note**: This guide contains both project-specific capitalizations and more widely used capitalizations. Mainly, it’s intended to serve as a cheat sheet for folks working on Standards documentation. 
 
-If you feel a certain word ought to be included here, add it! You should also feel free to add more broadly applicable style recommendations, if you have them. Whenever you update this guide, please also update the *Last updated* line at the top of the page. 
+If you feel a certain word ought to be included here, add it! You should also feel free to add more broadly applicable style recommendations if you have them. Whenever you update this guide, please also update the *Last updated* line at the top of the page. 
 
 **A**
 
 **B**
 
 **C**
-- CONTRIBUTING.md
+- CONTRIBUTING
 - CSS
 
 **D**
@@ -35,7 +34,7 @@ If you feel a certain word ought to be included here, add it! You should also fe
 **K**
 
 **L**
-- LICENSE.md
+- LICENSE
 
 **M**
 - minified (opposite: un-minified)
@@ -55,7 +54,6 @@ If you feel a certain word ought to be included here, add it! You should also fe
 
 **S**
 - Sass
-- Standards (shortened form of Draft U.S. Web Design Standards)
 
 **T**
 
@@ -65,6 +63,6 @@ If you feel a certain word ought to be included here, add it! You should also fe
 **V**
 
 **W**
-- wiki (or Standards wiki)
+- wiki (or Design System wiki)
 
 **X/Y/Z**
