@@ -147,6 +147,11 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
+#### Merge `master` back into `develop`
+- [ ] Ensure that the `develop` branch is using the latest version
+
+- - -
+
 #### Create the zip binary, tag, and create the release in Github
 
 - [ ] Close all running USWDS processes in the terminal
