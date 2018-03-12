@@ -156,7 +156,7 @@ Otherwise, proceed with the next versioned release!
 
 - [ ] Close all running USWDS processes in the terminal
 - [ ] In the `master` branch run `npm run prepublish` to build the assets zip file. It will be created at `dist/uswds-{{ version }}.zip`.
-- [ ] In [Github releases](https://github.com/uswds/uswds/releases) select `Draft a new release`
+- [ ] In [GitHub releases](https://github.com/uswds/uswds/releases) select `Draft a new release`
 - [ ] Add the `tag`: `v{{ version }}`
 - [ ] Use `target`: `master`
 - [ ] Add release notes to the body
@@ -187,7 +187,7 @@ npm install --save-exact uswds@{{ version }}
 
 #### Merge docs changes into the docs repo's `master` branch
 
-- [ ] Push the release branch to Github
+- [ ] Push the release branch to GitHub
 - [ ] Open a pull request from your release branch into `master`.
 - [ ] List the key changes in the release in the pull request description.
 - [ ] Have at least one team member approve the pull request
