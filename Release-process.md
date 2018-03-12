@@ -1,7 +1,7 @@
 This is our official process for releasing new versions of the [U.S. Web Design
 System](https://designsystem.digital.gov).
 
-**Note: Running these steps while in a Google Hangout can degrade performance enough to cause test failure. If you find tests timing out, try to shut down any concurrent intensive processes.**
+**Note: Running these steps while in a Google Hangout can degrade performance enough to cause a test failure. If you find tests timing out, try to shut down any concurrent intensive processes.**
 
 
 ## Table of contents
@@ -34,7 +34,7 @@ form `major.minor.patch`, where:
   `major` version and reset `minor` and `patch` (e.g. `1.1.2` to `2.0.0`)
 
 ### What is a release?
-Technically, release of the Web Design System core code "lives" in two
+Technically, the release of the Web Design System core code "lives" in two
 different places:
 
 1. On GitHub as a [tag][git tag] and corresponding [release][releases]
@@ -43,7 +43,7 @@ different places:
 ### The public API
 In most software projects, the "public API" corresponds to a single set of
 programming constructs, such as public classes or functions.  Because the
-Standards consist of tightly-bound HTML, CSS, and JavaScript, we must consider
+USWDS consists of tightly-bound HTML, CSS, and JavaScript, we must consider
 any "breaking" change to _any_ of these as a change to the public API. For
 example, any of the following should trigger a major version increment:
 
@@ -112,7 +112,7 @@ npm publish --tag dev
 ``
 npm install --save uswds@dev
 ``
-- [ ] Directly notify users who may be impacted by the proposed changes, and encourage them to alert us of any new issues within the prescribed testing period.
+- [ ] Directly notify users who may be impacted by the proposed changes, and encourage them to alert us to any new issues within the prescribed testing period.
 
 If you receive reports of any regressions (specifically, new issues introduced in the release), you can decide whether to address them in another pre-release or file them for the next official release. If you decide to move proceed with the release, it's good practice to alert users of the issue in your release notes, preferably with a :warning: emoji or similar.
 
@@ -136,7 +136,7 @@ Otherwise, proceed with the next versioned release!
 - [ ] List the key changes in the release in the pull request description. [See the v1.0.0 pull request](https://github.com/uswds/uswds/pull/1726) for an example.
 - [ ] Wait for all tests to complete successfully.
 - [ ] Have at least one team member approve the pull request
-- [ ] Once the pull request is approved, merge it into `master`. This will trigger a two actions:
+- [ ] Once the pull request is approved, merge it into `master`. This will trigger two actions:
 - CircleCI will publish the new release to [npm](https://www.npmjs.com/package/uswds).
 - Federalist will deploy the new release's fractal site to [components.standards.usa.gov](https://components.standards.usa.gov).
 
@@ -187,7 +187,7 @@ npm install --save-exact uswds@{{ version }}
 - [ ] Push the release branch to Github
 - [ ] Open a pull request from your release branch into `master`.
 - [ ] List the key changes in the release in the pull request description.
-- [ ] Have at least one team member to approved the pull request
+- [ ] Have at least one team member approve the pull request
 - [ ] Once the pull request is approved, merge it into `master`. This will trigger Federalist to rebuild and redeploy the production site.
 
 - - -
