@@ -17,7 +17,7 @@ Interested in contributing new work to the U.S. Web Design System? Find out how 
 
 ## Project planning
 
-### [Release process](https://github.com/uswds/uswds/wiki/Release-Process)
+### [Release process](https://github.com/uswds/uswds/wiki/Release-process)
 How we cut new releases, step by step.
 
 ### [Distribution methods](https://github.com/uswds/uswds/wiki/Distribution-methods)
