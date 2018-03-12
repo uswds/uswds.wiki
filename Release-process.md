@@ -152,7 +152,7 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Create the zip binary, tag, and create the release in Github
+#### Create the release in Github
 
 - [ ] Close all running USWDS processes in the terminal
 - [ ] In the `master` branch run `npm run prepublish` to build the assets zip file. It will be created at `dist/uswds-{{ version }}.zip`.
