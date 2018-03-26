@@ -179,7 +179,7 @@ git checkout -b use-{{ version }} origin/master
 ```
 - [ ] Change the uswds dependency in `package.json` to the new version from `npm`
 ```
-npm install --save-exact uswds@{{ version }}
+npm install --save-exact uswds@latest
 ```
 - [ ] Commit this change to the release branch
 
