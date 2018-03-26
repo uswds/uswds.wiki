@@ -147,11 +147,6 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Merge `master` back into `develop`
-- [ ] Ensure that the `develop` branch is using the latest version
-
-- - -
-
 #### Create the release in GitHub
 
 - [ ] Close all running USWDS processes in the terminal
@@ -163,6 +158,11 @@ Otherwise, proceed with the next versioned release!
 - [ ] Have at least one team member review the release notes
 - [ ] Attach the `zip` binary you just created
 - [ ] Select `Publish release`
+
+- - -
+
+#### Merge `master` back into `develop`
+- [ ] Ensure that the `develop` branch is using the latest version
 
 - - -
 
