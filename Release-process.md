@@ -132,7 +132,7 @@ Otherwise, proceed with the next versioned release!
 #### Merge the release into `master`
 
 - [ ] Push the version branch up to GitHub
-- [ ] Open a pull request from your release branch into `master`.
+- [ ] Open a pull request from your release branch into `master` with the title "Release {{ version }}."
 - [ ] List the key changes in the release in the pull request description. [See the v1.0.0 pull request](https://github.com/uswds/uswds/pull/1726) for an example.
 - [ ] Wait for all tests to complete successfully.
 - [ ] Have at least one team member approve the pull request
