@@ -141,7 +141,7 @@ Otherwise, proceed with the next versioned release!
 - - -
 
 #### Check that the release was successful
-- [ ] Check that the [CircleCI process](https://circleci.com/gh/18f/web-design-standards) completes
+- [ ] Check that the [CircleCI process](https://circleci.com/gh/uswds/uswds) completes
 - [ ] Check that the new release was [published to npm](https://www.npmjs.com/package/uswds)
 - [ ] Check that Federalist deployed the new release's fractal site: [components.designsystem.digital.gov](https://components.designsystem.digital.gov)
 
