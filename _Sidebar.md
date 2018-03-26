@@ -32,6 +32,9 @@
 * [[Style sheet (content)|https://github.com/uswds/uswds/wiki/Style-sheet]]
 * [[U.S. Web Design System wins]]
 
+**Core Team**
+* [[Pull Request Workflow]]
+
 **References**
 * [[Websites using the Design System|https://github.com/uswds/uswds/blob/develop/docs/WHO_IS_USING_USWDS.md]]
 * [[Troubleshooting]]
