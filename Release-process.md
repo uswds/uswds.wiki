@@ -168,11 +168,7 @@ Otherwise, proceed with the next versioned release!
 
 #### Update the docs repo with the new version number on a new branch
 
-- [ ] Open the`uswds-site` repo
-```
-cd path/to/uswds-site
-```
-- [ ] Create a branch off `master`
+- [ ] In the`uswds-site` repo, create a branch off `master`
 ```
 git fetch origin
 git checkout -b use-{{ version }} origin/master
