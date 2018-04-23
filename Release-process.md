@@ -198,7 +198,7 @@ npm install --save-exact uswds@latest
 - - -
 
 #### Publicize the release
-- [ ] Post a message in the `#uswds-public` Slack channel linking to the release.
+- [ ] Post a message in the `#uswds-public` Slack channel linking to the release. Pin the message to the channel.
 
 [draft release]: https://github.com/uswds/uswds/releases/new
 [git tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
