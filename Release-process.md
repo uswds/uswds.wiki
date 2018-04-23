@@ -200,6 +200,13 @@ npm install --save-exact uswds@latest
 #### Publicize the release
 - [ ] Post a message in the `#uswds-public` Slack channel linking to the release. Pin the message to the channel.
 
+- - -
+#### Setup the next draft release notes
+- [ ] Click "Draft a new release" from the Releases page
+- [ ] Set the target to master
+- [ ] Add the title [unreleased]
+- [ ] Save draft
+
 [draft release]: https://github.com/uswds/uswds/releases/new
 [git tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
 [new release]: https://github.com/uswds/uswds/releases/new
