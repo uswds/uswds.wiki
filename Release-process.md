@@ -82,6 +82,9 @@ example, any of the following should trigger a major version increment:
 
 ⚠️ In these docs, `{{ version }}` should always be replaced with the semantic version number, i.e. `1.2.1` ⚠️
 
+#### Pre-step
+Close all running USWDS processes in the terminal.
+
 #### Create the release branch
 
 - [ ] Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
