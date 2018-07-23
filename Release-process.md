@@ -163,9 +163,10 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Merge `master` back into `develop`
+#### Merge `master` back into `develop` and `release-2.0`
 - [ ] Ensure that the `develop` branch is using the latest version
   - Note: if squashing commits, merge `release-{{ version }` into `develop`
+- [ ] Merge `master` into `release-2.0`
 - - -
 
 #### Update the docs repo with the new version number on a new branch
