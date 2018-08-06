@@ -212,7 +212,7 @@ npm install --save-exact uswds@latest
 
 - - -
 
-#### Bonus: Merge `master` or `develop` back into `release-2.0` [2.0]
+#### Bonus 2.0: Merge `master` or `develop` back into `release-2.0`
 - [ ] Branch off of `release-2.0` to create a branch `release-2.0-use-{{ version }}`
 - [ ] Pull `master` or `develop` into `release-2.0-use-{{ version }}`
 - [ ] Fix any merge conflicts
