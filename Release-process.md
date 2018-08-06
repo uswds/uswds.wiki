@@ -169,16 +169,6 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Merge `master` or `develop` back into `release-2.0`
-- [ ] Branch off of `release-2.0` to create a branch `release-2.0-use-{{ version }}`
-- [ ] Pull `master` or `develop` into `release-2.0-use-{{ version }}`
-- [ ] Fix any merge conflicts
-- [ ] Open a PR pointing `release-2.0-use-{{ version }}` to `release-2.0`
-- [ ] Wait for all tests to complete successfully
-- [ ] Have at least one team member approve the pull request
-- [ ] Once the pull request is approved, merge it into `release-2.0`
-- - -
-
 #### Update the docs repo with the new version number on a new branch
 
 - [ ] In the`uswds-site` repo, create a branch off `master`
@@ -219,6 +209,17 @@ npm install --save-exact uswds@latest
 - [ ] Set the target to master
 - [ ] Add the title [unreleased]
 - [ ] Save draft
+
+- - -
+
+#### Bonus: Merge `master` or `develop` back into `release-2.0` [2.0]
+- [ ] Branch off of `release-2.0` to create a branch `release-2.0-use-{{ version }}`
+- [ ] Pull `master` or `develop` into `release-2.0-use-{{ version }}`
+- [ ] Fix any merge conflicts
+- [ ] Open a PR pointing `release-2.0-use-{{ version }}` to `release-2.0`
+- [ ] Wait for all tests to complete successfully
+- [ ] Have at least one team member approve the pull request
+- [ ] Once the pull request is approved, merge it into `release-2.0`
 
 [draft release]: https://github.com/uswds/uswds/releases/new
 [git tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
