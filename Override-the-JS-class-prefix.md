@@ -1,4 +1,4 @@
-Via https://github.com/uswds/uswds/issues/1950
+via https://github.com/uswds/uswds/issues/1950
 
 There's an undocumented (and untested!) way to change the `usa-` class prefix that the v1.2 JS pays attention to, and you have to do it with a bundling tool:
 
