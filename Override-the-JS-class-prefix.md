@@ -46,6 +46,8 @@ domready(() => {
 module.exports = uswds;
 ```
 
+## Override the CSS prefix
+
 Of course, what's still missing is the ability to override the `usa-` prefix in the CSS class names, so this might be jumping the gun. That would require a big search-and-replace, for instance:
 
 ```scss
