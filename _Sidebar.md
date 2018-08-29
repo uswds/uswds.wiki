@@ -20,7 +20,6 @@
 * [[Workflow]]
 * [[Issue label glossary]]
 * [[Migration guide]]
-* [[Override the JS class prefix]]
 
 **Strategy and roadmap**
 * [[Product roadmap|https://designsystem.digital.gov/whats-new/product-roadmap/]]
