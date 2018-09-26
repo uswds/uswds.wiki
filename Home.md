@@ -1,8 +1,8 @@
 ### Key documents
-* [[Design Principles|https://designsystem.digital.gov/design-principles/]]
+* [[Design Principles|https://designsystem.digital.gov/about/design-principles/]]
 * [[Research Strategy]]
-* [[Product Roadmap|https://designsystem.digital.gov/about-our-work/product-roadmap/]]
-* [[Contribution Guidelines|https://github.com/uswds/uswds/blob/staging/CONTRIBUTING.md]]
+* [[Product Roadmap|https://designsystem.digital.gov/about/product-roadmap/]]
+* [[Contribution Guidelines|https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md]]
 
 ### Current initiatives
 The U.S. Web Design System team has released a v1.0 of the components! :tada: This included the design and development files for each component, as well as documentation to help teams adopt the U.S. Web Design System for their projects.
