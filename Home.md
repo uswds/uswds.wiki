@@ -1,4 +1,3 @@
-### Key documents
 * [[Design Principles|https://designsystem.digital.gov/about/design-principles/]]
 * [[Research Strategy]]
 * [[Product Roadmap|https://designsystem.digital.gov/about/product-roadmap/]]
