@@ -54,4 +54,4 @@ The table below outlines the steps and processes the core team takes when review
 </table>
 
 ## Pull requests
-We use the new "review" feature in Github to track the workflow of Pull Requests now. [For more information about our process, please read the contributing guidelines.](https://github.com/18F/web-design-standards/blob/staging/CONTRIBUTING.md)
+We use the new "review" feature in Github to track the workflow of Pull Requests now. [For more information about our process, please read the contributing guidelines.](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md)
