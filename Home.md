@@ -44,4 +44,4 @@ The factors that guide our UI component prioritization process.
 ### [Websites using the Design System](https://github.com/uswds/uswds/blob/develop/docs/WHO_IS_USING_USWDS.md)
 
 ### [Troubleshooting](https://github.com/uswds/uswds/wiki/Troubleshooting)
-Troubleshooting guidance for known issues with the U.S. Web Design System.
+Troubleshooting guidance for known issues with the U.S. Web Design System
