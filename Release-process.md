@@ -137,7 +137,7 @@ Otherwise, proceed with the next versioned release!
 - [ ] Push the version branch up to GitHub
 - [ ] Open a pull request from your release branch into `master` with the title "Release {{ version }}."
 - [ ] List the key changes in the release in the pull request description. [See the v1.0.0 pull request](https://github.com/uswds/uswds/pull/1726) for an example.
-- [ ] Wait for all tests to complete successfully.
+- [ ] Wait for all tests to complete successfully. (Note: CodeClimate and Circle will not run on this branch, they will only run once merged.)
 - [ ] Have at least one team member approve the pull request
 - [ ] Once the pull request is approved, merge it into `master`.
 
