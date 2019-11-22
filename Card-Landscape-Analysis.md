@@ -47,6 +47,14 @@ Cards are used to group similar concepts and tasks together to make Shopify easi
 - [US Patent & Trade](https://uspto.github.io/designpatterns/1.x/docs/patterns/cards.html)
 - [SBA](https://ussba.github.io/certify-design-system-documentation/patterns/card-patterns.html)
 
+The cards above use divs rather than `<article>` or `<section>`. If they're *truly* standalone they could benefit from markup like:
+```
+article.card
+  header.card__header
+  div.card__body
+  footer.card__footer
+```
+
 # Design and code 
 
 - TK
