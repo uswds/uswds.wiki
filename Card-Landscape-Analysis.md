@@ -14,6 +14,11 @@ Cards contain content and actions about a single subject.
 * Independent: A card can stand alone, without relying on surrounding elements for context.
 * Individual: A card cannot merge with another card, or divide into multiple cards.
 
+## [Boostrap](https://getbootstrap.com/docs/4.3/components/card/)
+A card is a flexible and extensible content container. It includes options for headers and footers, a wide variety of content, contextual background colors, and powerful display options.
+
+[[/images/Cards_·_Bootstrap.png|Example of card from Bootstrap|width=326px]]
+
 # Design and code 
 
 - TK
