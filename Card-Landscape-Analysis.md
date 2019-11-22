@@ -19,6 +19,14 @@ A card is a flexible and extensible content container. It includes options for h
 
 [[/images/Cards_·_Bootstrap.png|Example of card from Bootstrap|width=326px]]
 
+## [Salesforce Lightning](https://lightningdesignsystem.com/components/cards/)
+Cards are used to apply a container around a related grouping of information.
+
+### Accessibility
+Cards should use an underlying `<article>` element to maintain usability for some screen reader users.
+
+[[/images/Cards_-_Lightning_Design_System.png|Example of card from Salesforce Lightning|width=600px]]
+
 # Design and code 
 
 - TK
