@@ -3,7 +3,7 @@
 ## [Material Design](https://material.io/components/cards/)
 Cards contain content and actions about a single subject.
 
-[[/images/Cards_-_Material_Design.png|Example of card from Material Design]]
+[[/images/Cards_-_Material_Design.png|Example of card from Material Design|width="400px"]]
 
 ### Usage
 * Cards are surfaces that display content and actions on a single topic.
