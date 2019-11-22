@@ -42,6 +42,11 @@ Cards are used to group similar concepts and tasks together to make Shopify easi
 ### Notes
 * They include content guidance, but there is not much about it specific to cards.
 
+
+# Other Gov Sites
+- [US Patent & Trade](https://uspto.github.io/designpatterns/1.x/docs/patterns/cards.html)
+- [SBA](https://ussba.github.io/certify-design-system-documentation/patterns/card-patterns.html)
+
 # Design and code 
 
 - TK
