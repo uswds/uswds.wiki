@@ -27,6 +27,21 @@ Cards should use an underlying `<article>` element to maintain usability for som
 
 [[/images/Cards_-_Lightning_Design_System.png|Example of card from Salesforce Lightning|width=600px]]
 
+## [Shopify Polaris](https://polaris.shopify.com/components/structure/card)
+Cards are used to group similar concepts and tasks together to make Shopify easier for merchants to scan, read, and get things done.
+
+[[/images/Cards_-_Lightning_Design_System.png|Example of card from Shopify Polaris|width=600px]]
+
+### Usage
+* Use headings that set clear expectations about the card’s purpose
+* Prioritize information so the content merchants most need to know comes first
+* Stick to single user flows or break more complicated flows into multiple sections
+* Avoid too many call-to-action buttons or links and only one primary call to action per card
+* Use calls to action on the bottom of the card for next steps and use the space in the upper right corner of the card for persistent, optional actions (such as an Edit link)
+
+### Notes
+* They include content guidance, but there is not much about it specific to cards.
+
 # Design and code 
 
 - TK
