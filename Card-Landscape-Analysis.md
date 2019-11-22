@@ -30,7 +30,7 @@ Cards should use an underlying `<article>` element to maintain usability for som
 ## [Shopify Polaris](https://polaris.shopify.com/components/structure/card)
 Cards are used to group similar concepts and tasks together to make Shopify easier for merchants to scan, read, and get things done.
 
-[[/images/Cards_-_Lightning_Design_System.png|Example of card from Shopify Polaris|width=600px]]
+[[/images/Card_-_Shopify_Polaris.png|Example of card from Shopify Polaris|width=600px]]
 
 ### Usage
 * Use headings that set clear expectations about the card’s purpose
