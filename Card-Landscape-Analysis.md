@@ -17,7 +17,7 @@ Cards contain content and actions about a single subject.
 ## [Boostrap](https://getbootstrap.com/docs/4.3/components/card/)
 A card is a flexible and extensible content container. It includes options for headers and footers, a wide variety of content, contextual background colors, and powerful display options.
 
-[[/images/Cards_·_Bootstrap.png|Example of card from Bootstrap|width=326px]]
+[[/images/Cards_-_Bootstrap.png|Example of card from Bootstrap|width=326px]]
 
 ## [Salesforce Lightning](https://lightningdesignsystem.com/components/cards/)
 Cards are used to apply a container around a related grouping of information.
