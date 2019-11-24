@@ -42,9 +42,28 @@ Cards are used to group similar concepts and tasks together to make Shopify easi
 ### Notes
 * They include content guidance, but there is not much about it specific to cards.
 
+## [SBA](https://ussba.github.io/certify-design-system-documentation/patterns/card-patterns.html)
+Cards can be used in a variety of ways. To start, they can be used to represent a variety of content types, such as documents and individual cases.
+
+Because cards may vary greatly, it is recommended to use utility and layout classes to structure content within them.
+
+[[/images/cards_sba_expandable.png|Example of a expandable card from SBA|width=600px]]
+
+[[/images/Card_-_Shopify_Polaris.png|Example of a document card from SBA|width=600px]]
+
+### Usage
+* Expandable: Some cards may require some content to be initially hidden from view if that information is not pertinent to the user’s ability to scan the page for the right card to follow through or open.
+* Document: Document card provides a pattern for displaying a list of documents with a way to view expanded information
+
+
+## Inclusive Components
 Interesting perspective on accessible card components [here](https://inclusive-components.design/cards/).
 
-# Other Gov Sites
+
+
+# Design and code 
+
+## Gov Sites
 - [US Patent & Trade](https://uspto.github.io/designpatterns/1.x/docs/patterns/cards.html)
 - [SBA](https://ussba.github.io/certify-design-system-documentation/patterns/card-patterns.html)
 
@@ -55,8 +74,3 @@ article.card
   div.card__body
   footer.card__footer
 ```
-
-# Design and code 
-
-- TK
-- TK
