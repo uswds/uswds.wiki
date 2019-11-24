@@ -55,7 +55,39 @@ Because cards may vary greatly, it is recommended to use utility and layout clas
 * Expandable: Some cards may require some content to be initially hidden from view if that information is not pertinent to the user’s ability to scan the page for the right card to follow through or open.
 * Document: Document card provides a pattern for displaying a list of documents with a way to view expanded information
 
+## [IBM Carbon](https://www.carbondesignsystem.com/experimental/cards/usage/)
+A card is a flexible container that groups related blocks of content and information into a single unit.
 
+### General guidance
+Cards display a snapshot of information intended to encourage users to interact with or click to view more details or actions. 
+According to the [Nielsen Norman group](https://www.nngroup.com/articles/cards-component/), cards have four key properties:
+
+1. Cards are used for grouping information and content.
+2. Cards present a summary and link to additional details.
+3. Cards resemble physical cards.
+4. Cards allow for a flexible layout.
+
+[[/images/Cards_–_Carbon_Design_System.png|Example of a document card from SBA|width=600px]]
+
+#### Variations
+
+Editable cards group information that represents an object, object groupings, or a specific aspect of an object that the user can manage. Their primary purpose is for viewing and modifying content that is contained entirely in the card.
+
+Content cards are intended for grouping and organizing related static content. Their primary purpose is for displaying a summary of information and do not contain an editable state.
+
+### Best practices
+#### Do
+* Intentionally organize cards within the page layout by grouping related cards in sections
+* Consider adding page filters if you have a large collection of cards (e.g. Catalog page)
+* Use structured lists instead of tables
+* Use editable cards to show areas of the page the user can edit
+
+#### Don’t
+* Nest a card within another element such as a table
+* Do not use editable cards for complex multi-step flows. Consider using a side panel instead.
+* Do not use cards in modals
+* Avoid using tables. Use a structured list instead.
+* Avoid scrolling
 
 
 # Design and code 
