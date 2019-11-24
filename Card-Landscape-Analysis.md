@@ -49,15 +49,12 @@ Because cards may vary greatly, it is recommended to use utility and layout clas
 
 [[/images/cards_sba_expandable.png|Example of a expandable card from SBA|width=600px]]
 
-[[/images/Card_-_Shopify_Polaris.png|Example of a document card from SBA|width=600px]]
+[[/images/cards_sba_document.png|Example of a document card from SBA|width=600px]]
 
 ### Usage
 * Expandable: Some cards may require some content to be initially hidden from view if that information is not pertinent to the user’s ability to scan the page for the right card to follow through or open.
 * Document: Document card provides a pattern for displaying a list of documents with a way to view expanded information
 
-
-## Inclusive Components
-Interesting perspective on accessible card components [here](https://inclusive-components.design/cards/).
 
 
 
@@ -74,3 +71,12 @@ article.card
   div.card__body
   footer.card__footer
 ```
+
+## [Inclusive Components](https://inclusive-components.design/cards/)
+In this article, I'll be looking into a few permutations of a simple card component, emphasizing a balance between sound HTML structure and ergonomic interaction.
+
+* Use list markup to group your cards
+* Make sure your cards don't break when lines of content wrap or images don't meet specific aspect ratio requirements
+* Avoid too much functionality and reduce tab stops. Cards shouldn't be miniature web pages.
+* Remember that headings should begin sections. Most everything that belongs to the section should follow the heading in the source.
+
