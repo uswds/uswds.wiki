@@ -68,6 +68,7 @@ According to the [Nielsen Norman group](https://www.nngroup.com/articles/cards-c
 4. Cards allow for a flexible layout.
 
 [[/images/Cards_–_Carbon_Design_System.png|Example of a document card from IBM Carbon|width=600px]]
+[[/images/Cards_–_Carbon_Design_System.png|Example of a document card from IBM Carbon|width=600px]]
 
 #### Variations
 
