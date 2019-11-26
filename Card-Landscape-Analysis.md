@@ -1,5 +1,48 @@
 # Guidance and Principles
 
+## Draft
+[Visual reference of usage across some government sites](https://bixal.invisionapp.com/freehand/document/xqLZnFMTR)
+
+Definition: Cards are containers for representing a collection of similar or related objects.
+
+Cards are:
+* Singular: They are visually separate from each other and stand alone as independent items.
+* Variable: They may contain a variety of content types and lengths for each object within a collection.
+* Browseable: They contain a summary of information about the object.
+* Interactive: They include options for getting more details about the object or taking action.
+
+Cards are not:
+* Lists: For scannable, dense collections of uniform content, use a list.
+* Buttons: For calls-to-action, use a button.
+* Tables: For grids of numeric content (or a mix of numeric and text content), use a table.
+* Grids/Image Grids: For uniform collections of primarily visual content, use a grid.
+* Controls: For collections of controls, such as filters or navigation, use `nav` or `aside`.
+* Articles: For long-form body content, use `article`.
+* Accordions: For primarily text title/detail content, use an accordion.
+
+## [Norman Neilsen](https://www.nngroup.com/articles/cards-component/)
+Summary: A “card” is a UI design pattern that groups related information in a flexible-size container visually resembling a playing card.
+
+Conclusion: Cards are a useful UI component for grouping several related pieces of information together for providing a linked entry point to further details on that content. Cards work especially well in contexts where they provide summaries of many different kinds of content, rather than when simply used as a modern-looking replacement for a list of content.
+
+[[/images/card_nngroup.png|Example of card according to NN Group]]
+
+Cards have 4 key properties:
+
+1. **Cards are used for grouping information**.
+A card chunks several different (but related) pieces of information into one digestible unit — be it an article on a news website, a product on an ecommerce site, or a post on a social app. A single card will typically include a few different types of media, such as an image, a title, a synopsis, sharing icons, or a call-to-action button — all associated with the same concept.
+
+2. **Cards present a summary and link to additional details**.
+A card is usually short and offers a linked entry point to further details, rather than the full details themselves. It is intended as a high–information-scent outline used to entice users to click through to further details contained on a separate page.
+
+3. **Cards resemble physical cards**.
+Cards use a border around the grouped content, and the background color within the card that differs from background color of the underlying canvas. These visual-design elements create a strong sense that the different bits of information contained within the border are grouped together.
+
+	Quite often, cards use a slight drop shadow to show depth, which is a clickability signifier. For most implementations, clicking or tapping anywhere on the card link to a details page (though some cards, like the one in our previous example, also include some secondary call-to-action buttons or links in addition to the main link available). This larger touch zone substantially improves usability on both touchscreen devices and mouse-based devices (due to Fitts’ Law).
+
+4. **Cards allow for flexible layouts**.
+When multiple cards are used together in a layout, they often do not all have the same type of information — some cards might include a text summary, hashtags, or an image whereas other cards on the same page may include totally different details. Cards allow for varying height to accommodate differing amounts or types of content, but typically the width is fixed from one card to the next.
+
 ## [Material Design](https://material.io/components/cards/)
 Cards contain content and actions about a single subject.
 
