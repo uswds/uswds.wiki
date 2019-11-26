@@ -20,7 +20,7 @@ Cards are not:
 * Articles: For long-form body content, use `article`.
 * Accordions: For primarily text title/detail content, use an accordion.
 
-## [Norman Neilsen](https://www.nngroup.com/articles/cards-component/)
+## [NN Group](https://www.nngroup.com/articles/cards-component/)
 Summary: A “card” is a UI design pattern that groups related information in a flexible-size container visually resembling a playing card.
 
 Conclusion: Cards are a useful UI component for grouping several related pieces of information together for providing a linked entry point to further details on that content. Cards work especially well in contexts where they provide summaries of many different kinds of content, rather than when simply used as a modern-looking replacement for a list of content.
