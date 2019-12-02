@@ -1,3 +1,5 @@
+Inspired by the [Landscape Analysis](https://github.com/uswds/uswds/wiki/Card-Landscape-Analysis)
+
 # Questions
 * Do we want to mention visual separateness? If so, how separate?
 * How important is it for them to be "what you see is what you get"? (i.e., variable height vs. scrolling)
