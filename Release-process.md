@@ -125,6 +125,9 @@ Otherwise, proceed with the next versioned release!
 
 #### Version the release with `npm`
 `npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch.
+
+**NOTE: If releasing a v1 branch, be sure to give it an explicit `v1` tag — otherwise it'll get the `latest` tag when released.**
+
 - [ ] **For prerelease releases:** Run `npm version prerelease --no-tag`.
 - [ ] **For patch releases:** Run `npm version patch --no-tag`.
 - [ ] **For minor releases:** Run `npm version minor --no-tag`.
