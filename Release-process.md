@@ -84,6 +84,7 @@ example, any of the following should trigger a major version increment:
 #### Before you get started
 - [ ] Close all running USWDS processes in the terminal.
 - [ ] Assure all references in the README and in the settings are for the proper version
+- [ ] Make sure to update the notifications file 
 
 #### Create the release branch
 
