@@ -1,6 +1,8 @@
 ## Usage Reference
 [Visual reference of usage across government sites](https://bixal.invisionapp.com/freehand/document/tSS644yrC)
 
+[Examples of usage on small screens (commercial)](https://blog.prototypr.io/the-importance-of-breadcrumbs-even-on-mobile-dcbd08cc1e01)
+
 ## Identify
 A breadcrumb component includes the following basic elements:
 * Links to pages that reflect the location of the current page in the site hierarchy
@@ -26,12 +28,12 @@ A breadcrumb component may also include some additional elements and features:
 * Supplement, not replace, other navigational components like main nav and section nav.
 * Based on site hierarchy, not session history.
 * For polyhierarchical sites, show single pathway.
-* Include current page as last item (unlinked)
-* Only include site pages, not category containers
+* Include current page as last item (unlinked).
+* Only include site pages, not category containers.
 * Not need for 1-2 levels of hierarchy.
 * Start with home.
-* Handle gracefully on small screens (don't wrap, only show last level)
-* Maintain accessible tap target size (not too small)
+* Handle gracefully on small screens (don't wrap, only show last level).
+* Maintain accessible tap target size (not too small).
 
 ### [GDS Design System](https://design-system.service.gov.uk/components/breadcrumbs/)
 >If you’re using other navigational elements on the page, such as a sidebar, consider whether your users need the additional support of breadcrumbs.
