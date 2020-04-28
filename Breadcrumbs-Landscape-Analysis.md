@@ -1,26 +1,9 @@
-## Usage Reference
+## Comparative Analysis
 [Visual reference of usage across government sites](https://bixal.invisionapp.com/freehand/document/tSS644yrC)
 
 [Examples of usage on small screens (commercial)](https://blog.prototypr.io/the-importance-of-breadcrumbs-even-on-mobile-dcbd08cc1e01)
 
-## Identify
-A breadcrumb component includes the following basic elements:
-* Links to pages that reflect the location of the current page in the site hierarchy
-* Separator between links
-
-A breadcrumb component may also include some additional elements and features:
-* Repetition of the current page title (unlinked)
-* Truncation to reduce the overall footprint of the component (for small screen)
-* Iconography in place of or in addition to page names (like home)
-
-## Classify
-
-
-## Evaluate
-
-* From the latest [WebAIM Screenreader Survey](https://webaim.org/projects/screenreadersurvey5/#breadcrumb) that includes data on breadcrumbs, participants preferred the typical ordered/unordered list markup over next and plain-text options for a total of 38%. Between ordered and unordered, ordered had 27% while unordered had 11%.
-
-## Guidance
+## Heuristic Analysis
 
 ### [NN Group](https://www.nngroup.com/articles/breadcrumbs/)
 >Breadcrumbs are an important navigational element that supports wayfinding — making users aware of their current location within the hierarchical structure of a website. Breadcrumbs are a list of links representing the current page and its “ancestors” (parent page, grandparent page, and so on), typically going all the way back to the site homepage. NN/g has been recommending breadcrumbs since 1995, as they provide many benefits to users at almost no cost to the UI.
@@ -30,7 +13,7 @@ A breadcrumb component may also include some additional elements and features:
 * For polyhierarchical sites, show single pathway.
 * Include current page as last item (unlinked).
 * Only include site pages, not category containers.
-* Not need for 1-2 levels of hierarchy.
+* Not needed for 1-2 levels of hierarchy.
 * Start with home.
 * Handle gracefully on small screens (don't wrap, only show last level).
 * Maintain accessible tap target size (not too small).
@@ -58,3 +41,23 @@ They have some advice that is contrary to most of the others I've seen: linking 
 
 >Variations,
 Path-based,	These show the actual steps the user took to get to the current page, rather than reflecting the site’s information architecture. Path-based breadcrumbs are always dynamically generated.
+
+### [WebAIM Screenreader Survey](https://webaim.org/projects/screenreadersurvey5/#breadcrumb)
+From the latest survey that includes data on breadcrumbs, participants preferred the typical ordered/unordered list markup over next and plain-text options for a total of 38%. Between ordered and unordered, ordered had 27% while unordered had 11%.
+
+## Summary
+
+### Identify
+A breadcrumb component includes the following basic elements:
+* Links to pages that reflect the location of the current page in the site hierarchy
+* Separator between links
+
+A breadcrumb component may also include some additional elements and features:
+* Repetition of the current page title (unlinked)
+* Truncation to reduce the overall footprint of the component (for small screen)
+* Iconography in place of or in addition to page names (like home)
+
+### Classify
+
+
+### Evaluate
