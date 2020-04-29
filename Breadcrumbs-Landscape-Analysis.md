@@ -35,7 +35,7 @@
 * The link to the current page has aria-current set to page. If the element representing the current page is not a link, aria-current is optional.
 
 ### [IBM Carbon](https://www.carbondesignsystem.com/components/breadcrumb/usage)
-They have some advice that is contrary to most of the others I've seen: linking current page and allowing for "path-based" breadcrumbs (how you got there), not just location-based (where you are).
+They have some advice that is contrary to most of the others: linking current page and allowing for "path-based" breadcrumbs (how you got there), not just location-based (where you are).
 
 >The breadcrumb component (aka, breadcrumb trail) is a secondary navigation pattern that shows hierarchy among content or traces a user’s path. Breadcrumbs enable users to move quickly up to a parent level or previous step. All links in a breadcrumb should be clickable.
 
