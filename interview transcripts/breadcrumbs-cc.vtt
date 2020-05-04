@@ -1,0 +1,3129 @@
+WEBVTT
+
+NOTE duration:"00:29:53.1540000"
+
+NOTE language:en-us
+
+NOTE Confidence: 0.875143647193909
+
+b29a1055-a5f8-4718-bc2d-28727204fe78
+00:00:02.340 --> 00:00:06.864
+OK, looks like we're rolling
+here. So yeah, I mean, I think
+
+NOTE Confidence: 0.875143647193909
+
+c0e18605-9959-4548-8ec8-5419290aaa0d
+00:00:06.864 --> 00:00:11.388
+you know we already chatted a
+little bit in team so you
+
+NOTE Confidence: 0.875143647193909
+
+07fc22f9-185b-4400-8fcd-7b270da93b69
+00:00:11.388 --> 00:00:15.158
+probably have some context. But
+you know we're working with.
+
+NOTE Confidence: 0.903475761413574
+
+f32d8f4a-babb-4e24-a943-7975f01a820c
+00:00:15.680 --> 00:00:19.892
+Dan, an uh, sort of the core
+team over there, building out
+
+NOTE Confidence: 0.903475761413574
+
+278b129c-1e7c-4efb-b6c1-935cfd45baa2
+00:00:19.892 --> 00:00:21.647
+some new components and also
+
+NOTE Confidence: 0.880094289779663
+
+74130fdf-52aa-45b6-8026-b70b7d685d98
+00:00:21.647 --> 00:00:28.368
+trying to. Uhm, you know sort
+of solidify like a repeatable
+
+NOTE Confidence: 0.880094289779663
+
+c7a972e4-487c-4909-bed7-4abc6661398f
+00:00:28.368 --> 00:00:34.488
+process for kind of ongoing
+additions and things like that
+
+NOTE Confidence: 0.920404195785522
+
+bbac5027-959b-47b2-b001-1da6b40c2d7c
+00:00:34.488 --> 00:00:39.093
+so. As part of that process, you
+know just doing some research,
+
+NOTE Confidence: 0.920404195785522
+
+c4bac012-6010-4d22-be8f-da096b5ec3b3
+00:00:39.093 --> 00:00:42.360
+particularly around the bread
+crumbs component. In this case,
+
+NOTE Confidence: 0.920404195785522
+
+fe2a07de-d7cf-460d-85a8-e6a7412599f5
+00:00:42.360 --> 00:00:47.079
+and so as part of that, you know
+I'm just talking with some
+
+NOTE Confidence: 0.920404195785522
+
+45a7e124-8156-47d8-8aa7-825d3cb6ddab
+00:00:47.079 --> 00:00:50.346
+designers. Developers will talk
+with content people as well,
+
+NOTE Confidence: 0.920404195785522
+
+dcb331e1-aeab-48c8-8ff6-9fde7ba9800f
+00:00:50.346 --> 00:00:54.339
+just to sort of get different
+perspectives on you know what
+
+NOTE Confidence: 0.920404195785522
+
+03e35447-c9e3-4f95-8ff0-2c4b72a035f6
+00:00:54.339 --> 00:00:58.695
+they're doing today and what
+some of the issues are. So what
+
+NOTE Confidence: 0.920404195785522
+
+36d8907c-d1f9-46ff-8b8d-7c60540273d3
+00:00:58.695 --> 00:00:59.784
+would be helpful?
+
+NOTE Confidence: 0.929153084754944
+
+090a2c24-0070-4d37-bc4e-14dc09de5f94
+00:01:00.810 --> 00:01:04.698
+From your perspective, if if you
+could, maybe, um?
+
+NOTE Confidence: 0.928760945796967
+
+2b7d0de7-25d5-45e1-b745-8f4b53e3b782
+00:01:05.460 --> 00:01:09.464
+If it's easy enough to pull
+something up and and share
+
+NOTE Confidence: 0.928760945796967
+
+e34d3bbd-2053-4d9d-9575-677002d420a8
+00:01:09.464 --> 00:01:13.104
+your screen to maybe talk
+about how how you're using
+
+NOTE Confidence: 0.928760945796967
+
+89055f90-db52-47dc-9c8d-8ad6a906e6f1
+00:01:13.104 --> 00:01:17.472
+bread crumbs on on a current
+project, I know you guys are.
+
+NOTE Confidence: 0.905949354171753
+
+f64a1263-8573-47a7-8383-c710bf34cf6e
+00:01:18.580 --> 00:01:21.858
+You know you're involved with
+FSISI don't know if you're sort
+
+NOTE Confidence: 0.905949354171753
+
+bacdf564-3056-44be-a6eb-afed104520c8
+00:01:21.858 --> 00:01:25.136
+of at that point yet, but if
+there's if there's something
+
+NOTE Confidence: 0.905949354171753
+
+c2abed76-91d9-43f4-940d-da5ff7f30e90
+00:01:25.136 --> 00:01:28.414
+that's project related that
+would be super to just kind of
+
+NOTE Confidence: 0.905949354171753
+
+b9e492c9-5970-4c25-adfd-58f47ad4b4d9
+00:01:28.414 --> 00:01:31.990
+talk me through. And In addition
+to that, maybe just kind of
+
+NOTE Confidence: 0.905949354171753
+
+302f2c88-5828-4d24-89fd-b8e87132c7bd
+00:01:31.990 --> 00:01:35.268
+talking through. I know you had
+built out the component in
+
+NOTE Confidence: 0.905949354171753
+
+7a8daae8-0007-4178-9b30-93a1035ca52a
+00:01:35.268 --> 00:01:38.844
+pattern lab, so maybe just kind
+of sharing your thoughts on what
+
+NOTE Confidence: 0.905949354171753
+
+2293353d-0209-42ee-a70e-0f8da95c843e
+00:01:38.844 --> 00:01:40.334
+went into that as well.
+
+NOTE Confidence: 0.771829843521118
+
+5dd3a645-aeab-403f-9ed9-46eefa8c7f61
+00:01:40.950 --> 00:01:43.269
+Yeah, definitely, UM.
+
+NOTE Confidence: 0.776383519172668
+
+c5716023-9557-46da-b594-32b58f040d73
+00:01:44.780 --> 00:01:51.020
+Let's see if I can find
+something with sugar here so 3.
+
+NOTE Confidence: 0.256569772958755
+
+35e783c2-6df7-490f-8298-c6ddb212da24
+00:01:51.020 --> 00:01:51.410
+Hum.
+
+NOTE Confidence: 0.890022695064545
+
+035e5f5d-dc71-4bfc-b669-cf0d77c2cb50
+00:01:52.470 --> 00:01:55.635
+So this is Natural History
+
+NOTE Confidence: 0.737923681735992
+
+e2444a8e-55d5-45e0-92b7-a7cfc603b7e0
+00:01:55.635 --> 00:01:58.320
+Museum. But I built for coming
+
+NOTE Confidence: 0.714291989803314
+
+ededcd36-ad6d-4a37-8194-dd0f60e2dff2
+00:01:58.320 --> 00:02:03.899
+over. The the the project that
+wants on scarlet is going to
+
+NOTE Confidence: 0.773162066936493
+
+24efee98-5757-42b1-8c61-9571eb058667
+00:02:03.899 --> 00:02:11.285
+crap about. Uh, so um, this a
+good example of. Well, let me
+
+NOTE Confidence: 0.773162066936493
+
+1f2eb90f-0cbe-4432-a8a2-68d85667741b
+00:02:11.285 --> 00:02:14.855
+rephrase, it's a good and bad
+
+NOTE Confidence: 0.912400245666504
+
+f11a43e2-2d9f-45ab-99d6-ef107ac86cf2
+00:02:14.855 --> 00:02:18.709
+example. Example of where of
+where the content really needs
+
+NOTE Confidence: 0.912400245666504
+
+55d6444e-88be-4ef3-b7a2-b050e6687256
+00:02:18.709 --> 00:02:22.680
+to have bread crumbs because the
+content is so deep at.
+
+NOTE Confidence: 0.788465678691864
+
+d7fd8052-449b-44d4-bb6a-5d31be406772
+00:02:23.200 --> 00:02:28.060
+Um, Natural History so friends
+like I'm. I'm on the
+
+NOTE Confidence: 0.788465678691864
+
+efed75b7-5945-45f0-aa2b-4d66f090b350
+00:02:28.060 --> 00:02:31.948
+anthropology research and
+there's assignment here. I don't
+
+NOTE Confidence: 0.788465678691864
+
+20f7b8c0-523c-42c0-b213-3a5b153c9ab9
+00:02:31.948 --> 00:02:36.322
+think there's any children yet,
+so that's one, uhm?
+
+NOTE Confidence: 0.79015725851059
+
+0bc8769d-5e5a-4761-af87-2b19744404ff
+00:02:36.330 --> 00:02:41.314
+College are typical bread
+crumb structure the.
+
+NOTE Confidence: 0.889662861824036
+
+32305065-e67e-42f4-b3d6-75d8e0804c16
+00:02:42.460 --> 00:02:46.924
+My chest is a good example this
+going to because they're they're
+
+NOTE Confidence: 0.889662861824036
+
+cdf7c830-79f5-4305-91d2-9c50975da5ab
+00:02:46.924 --> 00:02:51.388
+content actually followed a true
+site map, and so I think bread
+
+NOTE Confidence: 0.889662861824036
+
+2a9adf9f-7155-458d-af1d-e159406364ec
+00:02:51.388 --> 00:02:55.108
+crumbs are only beneficial when
+you have a true sitemap
+
+NOTE Confidence: 0.889662861824036
+
+74fa5d3f-0365-4361-a3d2-ca73fdd17b89
+00:02:55.108 --> 00:02:58.084
+structure that your content
+follows. Now, if anthropology
+
+NOTE Confidence: 0.889662861824036
+
+70819e1e-5046-4a33-8175-eac025ddbf23
+00:02:58.084 --> 00:03:01.432
+research showed up in two
+different places, then bread
+
+NOTE Confidence: 0.869609832763672
+
+c1e91d6a-d7d5-486a-b260-a9d1fe0103a7
+00:03:01.432 --> 00:03:06.337
+crumbs. Kind of become obsolete,
+sore, or are not really the way
+
+NOTE Confidence: 0.869609832763672
+
+aac07b63-8365-46f4-9879-f1d03b32ab75
+00:03:06.337 --> 00:03:11.542
+to be able to get the user to
+get back and forth to wear. This
+
+NOTE Confidence: 0.869609832763672
+
+2f07883e-5ae4-4f92-86c2-c5b8697ee850
+00:03:11.542 --> 00:03:15.359
+particular page would be, but in
+this case as a child.
+
+NOTE Confidence: 0.838121354579926
+
+c0d920c2-7c64-45d4-a600-ffcc5d1a660c
+00:03:15.390 --> 00:03:18.222
+You can actually get back down
+topology, but if you don't see
+
+NOTE Confidence: 0.838121354579926
+
+59336f53-f5ed-4f60-a213-ff2bc3e77b29
+00:03:18.222 --> 00:03:21.290
+This is why I said it's a bad
+example because you saw that
+
+NOTE Confidence: 0.838121354579926
+
+a6bb993f-05de-43f2-9399-d42ab446e8c5
+00:03:21.290 --> 00:03:24.122
+there was other parts of the
+brain crowd that in this case
+
+NOTE Confidence: 0.838121354579926
+
+63016b22-7d50-4a49-b92d-c27932867148
+00:03:24.122 --> 00:03:27.190
+the design they decided to take
+the bread come out. They kind of
+
+NOTE Confidence: 0.838121354579926
+
+51b25da9-a1f8-44cc-859d-8f39499d37b6
+00:03:27.190 --> 00:03:28.606
+remedy down by the fact that
+
+NOTE Confidence: 0.81154853105545
+
+b3fcd7e9-6c4d-4ec1-8b84-48b6d02e7435
+00:03:28.606 --> 00:03:34.130
+they have this. Side menu and so
+I think whenever you have his
+
+NOTE Confidence: 0.81154853105545
+
+ca5f4895-51c7-4849-8ea6-6625c7b9f8a4
+00:03:34.130 --> 00:03:38.816
+side menu and Anna bread come
+together that they don't make
+
+NOTE Confidence: 0.81154853105545
+
+5a767741-80e6-48cd-9cfd-6ce27ec73886
+00:03:38.816 --> 00:03:40.520
+sense to have both.
+
+NOTE Confidence: 0.46278789639473
+
+c6dde2e7-38d7-4135-a732-3cb38592f257
+00:03:40.540 --> 00:03:43.330
+So on FSIS.
+
+NOTE Confidence: 0.774251103401184
+
+7f6aa5f8-9495-43fc-897b-c8f6ed0ed65e
+00:03:43.890 --> 00:03:45.948
+Let me pull it up real quick.
+
+NOTE Confidence: 0.799775004386902
+
+99f3017e-ccb5-4d04-a96d-d3f716ff7d56
+00:03:46.470 --> 00:03:51.546
+Brianna had originally unlikable
+food safety page, had a.
+
+NOTE Confidence: 0.777983963489532
+
+14c3ef46-c71b-4e23-964d-45df0b3a92ca
+00:03:52.130 --> 00:03:57.686
+We have a side navigation but
+also had a, um, a breadcrumb.
+
+NOTE Confidence: 0.777983963489532
+
+1cabe738-3b82-4232-9e7c-f32968e01c50
+00:03:57.686 --> 00:04:03.242
+Uhm, that was across the top.
+But with FSI, yes their their
+
+NOTE Confidence: 0.777983963489532
+
+8f9dfc6e-d6f9-4e7c-bd4e-9177ff6c8f03
+00:04:03.242 --> 00:04:05.094
+contents like for instance
+
+NOTE Confidence: 0.849991381168365
+
+d23d939f-e5d6-4126-a0c3-354adf0ebb6a
+00:04:05.094 --> 00:04:08.790
+recalls. Can share a couple
+different places, um, and not
+
+NOTE Confidence: 0.849991381168365
+
+2c2c297d-2108-4b46-9c01-395fa3948a27
+00:04:08.790 --> 00:04:12.190
+really follow the hierarchy. So
+after some discussion we decided
+
+NOTE Confidence: 0.849991381168365
+
+61a194fd-98a6-4a37-83f2-bc487997395a
+00:04:12.190 --> 00:04:16.270
+to remove the bread crumbs from
+in favor of this. The side
+
+NOTE Confidence: 0.849991381168365
+
+74f0a854-c275-4b0a-a39f-302f3fd00433
+00:04:16.270 --> 00:04:21.030
+navigation that we have here. So
+I just want to pause on that for
+
+NOTE Confidence: 0.849991381168365
+
+34c63490-8957-47ca-b590-9a7de61bfc65
+00:04:21.030 --> 00:04:23.070
+a second and I kind of.
+
+NOTE Confidence: 0.92403906583786
+
+7d2d23f6-64a4-4560-8a41-65ac1191b93c
+00:04:23.800 --> 00:04:27.460
+I think I understand what you're
+saying now. In the other example
+
+NOTE Confidence: 0.92403906583786
+
+6580b400-549b-41a2-87ee-37acd3a34094
+00:04:27.460 --> 00:04:31.120
+you referred to like a true
+sitemap. So what does it mean
+
+NOTE Confidence: 0.92403906583786
+
+e5f2b877-dfca-47e7-b5f8-ac90bc064216
+00:04:31.120 --> 00:04:34.780
+that like you said recalls can
+show up in a couple different
+
+NOTE Confidence: 0.92403906583786
+
+b43e7329-08ed-4ab9-b670-c101daabe0c0
+00:04:34.780 --> 00:04:38.745
+places, so is that is that not
+its own are you are talking
+
+NOTE Confidence: 0.92403906583786
+
+cf8d610b-1b76-4a05-be42-fce2be2cc47c
+00:04:38.745 --> 00:04:40.270
+about sort of like a?
+
+NOTE Confidence: 0.86881285905838
+
+48767d76-4dfd-40ee-9514-af41494b7a7c
+00:04:41.140 --> 00:04:44.396
+They could have picked it out
+multiple, they could. They could
+
+NOTE Confidence: 0.86881285905838
+
+8fe1fd70-6787-4579-a4d7-e039d1818f24
+00:04:44.396 --> 00:04:47.948
+have multiple parents in a true
+site site hierarchy and so in
+
+NOTE Confidence: 0.86881285905838
+
+37c27feb-b8e4-4144-912a-80709dcf9669
+00:04:47.948 --> 00:04:50.908
+that case bread crumbs fall
+short because the breadcrumb in
+
+NOTE Confidence: 0.86881285905838
+
+e5764554-fc1e-4d67-818f-65f9b68c1973
+00:04:50.908 --> 00:04:54.460
+order for it to work properly
+needs to file some sort of
+
+NOTE Confidence: 0.86881285905838
+
+055bcc03-42ac-40ac-a14f-c57b068671d1
+00:04:54.460 --> 00:04:58.308
+Sitemap. And so if you were to
+take the whole every single page
+
+NOTE Confidence: 0.86881285905838
+
+e0680d89-60bb-4eaf-ac14-cdff817d2eef
+00:04:58.308 --> 00:05:02.156
+on a site and to create a
+sitemap based off of it, you
+
+NOTE Confidence: 0.86881285905838
+
+7e14bb3b-2f61-49e7-bb2f-6c2c28464721
+00:05:02.156 --> 00:05:03.636
+should only see parent child
+
+NOTE Confidence: 0.812813401222229
+
+f331e410-d01f-487a-b1db-850f942d2f59
+00:05:03.636 --> 00:05:08.626
+sibling. Fashion you shouldn't.
+Yeah friends. I shouldn't have
+
+NOTE Confidence: 0.812813401222229
+
+7c8c072a-805b-4fa8-986b-3b464fd80e2e
+00:05:08.626 --> 00:05:13.282
+two grandparents right? Or two
+father's actually probably
+
+NOTE Confidence: 0.802896797657013
+
+4817dd3f-3525-4fff-9aac-b61d8cc880a1
+00:05:13.282 --> 00:05:19.224
+better. Because it's very
+confusing to the end user
+
+NOTE Confidence: 0.843197166919708
+
+f2ca5180-cb4d-4b75-830a-139dc211a093
+00:05:19.224 --> 00:05:23.030
+of. Yeah, what is the hierarchy
+of this particular piece of
+
+NOTE Confidence: 0.843197166919708
+
+5834a7db-e0f9-4888-894d-7162a0862c71
+00:05:23.030 --> 00:05:26.160
+content, you know? And some
+users? Obviously I can think
+
+NOTE Confidence: 0.843197166919708
+
+044eb449-bc9a-495c-b08e-6db5816648d4
+00:05:26.160 --> 00:05:30.229
+that deep it there are users
+that are true power users of the
+
+NOTE Confidence: 0.900562763214111
+
+45635e36-658f-4f93-967b-ead2a2dd232d
+00:05:30.229 --> 00:05:35.026
+content. But I mean. But how
+are you 'cause? It's been? You
+
+NOTE Confidence: 0.900562763214111
+
+bca43ead-6e87-4113-abf4-1faf3dd15a82
+00:05:35.026 --> 00:05:38.590
+know, a reccurring issue? I
+mean particularly trying to
+
+NOTE Confidence: 0.900562763214111
+
+a57d1764-100f-4169-b8ec-4111e788ab48
+00:05:38.590 --> 00:05:42.154
+get you know clients to
+understand that you have.
+
+NOTE Confidence: 0.930471897125244
+
+b3f676ab-6bf3-444a-9315-3067f7ae618e
+00:05:43.190 --> 00:05:48.272
+Like you have a site map, there
+is a structure in place for the
+
+NOTE Confidence: 0.930471897125244
+
+81695500-3ea0-4995-8fd9-b291b0ef824d
+00:05:48.272 --> 00:05:51.902
+content. That doesn't mean
+that's the only place you will
+
+NOTE Confidence: 0.930471897125244
+
+71abd8c1-2f9b-4da6-9336-7d348af152c0
+00:05:51.902 --> 00:05:56.621
+see that content, right? Or that
+the only place you'll be able to
+
+NOTE Confidence: 0.930471897125244
+
+38839534-c19f-4a15-a6c7-f6b257971b81
+00:05:56.621 --> 00:06:00.977
+get to it because content can be
+linked together an elements can
+
+NOTE Confidence: 0.930471897125244
+
+6ca7d855-1019-4f70-a0b2-70a9e64c5ae5
+00:06:00.977 --> 00:06:05.333
+be reused. But are you saying
+that a particular page like the
+
+NOTE Confidence: 0.930471897125244
+
+c3ef7fd3-d14b-41e7-bac8-638c6566f70d
+00:06:05.333 --> 00:06:09.689
+recalls page it like actually
+lives in two places in the site?
+
+NOTE Confidence: 0.850499868392944
+
+b1ae9c53-be99-47d4-be26-82a7f2679635
+00:06:10.810 --> 00:06:15.502
+So right? So it's it's something
+of a listing page for for
+
+NOTE Confidence: 0.850499868392944
+
+b6136ce0-0b08-403e-b131-fcc52b10cbad
+00:06:15.502 --> 00:06:19.021
+recalls like, for instance.
+Recalls actually are under food
+
+NOTE Confidence: 0.850499868392944
+
+7ad45871-d193-4dbd-88e0-96cf7f80b34c
+00:06:19.021 --> 00:06:23.322
+safety, and, um, can't I don't
+have the document pulled up
+
+NOTE Confidence: 0.850499868392944
+
+5cc6cbcf-9c33-4c11-a4b8-b91245547030
+00:06:23.322 --> 00:06:26.841
+here, but it follows another
+hierarchy structure, whereas you
+
+NOTE Confidence: 0.850499868392944
+
+b56316b5-e4e8-4d49-89b1-dd4ba6ba79ef
+00:06:26.841 --> 00:06:31.142
+can get to recalls directly from
+the recalls landing page with
+
+NOTE Confidence: 0.850499868392944
+
+503d187c-e6b3-48a0-8525-e3d57effd00c
+00:06:31.142 --> 00:06:35.443
+the recalls. Landing page isn't
+doesn't have a parent of food
+
+NOTE Confidence: 0.850499868392944
+
+7a2c11bd-f461-4c8c-abf8-f9b09d3980b4
+00:06:35.443 --> 00:06:39.744
+safety in that case, and so you
+break that that hierarchical
+
+NOTE Confidence: 0.850499868392944
+
+f71f796b-5ae4-45f0-b00b-4b308aada614
+00:06:39.744 --> 00:06:41.308
+structure where bread crumbs
+
+NOTE Confidence: 0.81193208694458
+
+b0af666d-e253-4db8-a003-f1d6074e9709
+00:06:41.308 --> 00:06:46.072
+make sense. To be in. So if you
+if you dealing with like a
+
+NOTE Confidence: 0.81193208694458
+
+819e9f99-e7e8-4745-acb9-c53dcf976c3b
+00:06:46.072 --> 00:06:49.051
+listing pager, another better
+example probably like this is
+
+NOTE Confidence: 0.81193208694458
+
+7d87401e-3e51-451a-a435-694923110242
+00:06:49.051 --> 00:06:53.023
+where we see the world. Almost
+almost all sites like news and
+
+NOTE Confidence: 0.821472942829132
+
+0dea377e-688a-49f3-b4fa-006faa92d376
+00:06:53.023 --> 00:06:55.444
+events. And events might fall
+
+NOTE Confidence: 0.862619161605835
+
+b5bb491a-426e-4c6d-98bd-537c6eaa35f5
+00:06:55.444 --> 00:07:00.165
+under. Media or they might
+follow under, you know resources
+
+NOTE Confidence: 0.862619161605835
+
+a984ce2e-577b-4fce-a512-51c84858a810
+00:07:00.165 --> 00:07:05.430
+or in in some places. Um is, but
+they don't actually follows as
+
+NOTE Confidence: 0.862619161605835
+
+a7bccb63-ee1e-4b09-9a76-843c379c5cc4
+00:07:05.430 --> 00:07:09.480
+far as the hierarchy. They could
+have that could be.
+
+NOTE Confidence: 0.851783096790314
+
+685ef1bf-699f-41ef-8b6f-8ddc7a129f13
+00:07:09.990 --> 00:07:13.734
+Events because users group
+together it's events slash the
+
+NOTE Confidence: 0.851783096790314
+
+17354772-a65d-4ac1-81d7-a8cb76bce5bc
+00:07:13.734 --> 00:07:17.894
+events detail page, but it
+doesn't necessarily roll up in
+
+NOTE Confidence: 0.851783096790314
+
+5e370de5-abb7-4902-8a21-01cea5194e3e
+00:07:17.894 --> 00:07:22.054
+the URL structure. Back up to
+news and events. There's
+
+NOTE Confidence: 0.851783096790314
+
+7c1e657f-69a7-4c70-bac5-4dd499725ce9
+00:07:22.054 --> 00:07:26.630
+adventures in most cases just
+landing page or food safety is
+
+NOTE Confidence: 0.851783096790314
+
+0f13209b-334b-4d86-9fb1-19955ff28ed4
+00:07:26.630 --> 00:07:31.206
+just a landing page to get to
+the content, whereas with,
+
+NOTE Confidence: 0.851783096790314
+
+07cfd553-6b42-434a-8988-2c3cef258ed7
+00:07:31.206 --> 00:07:35.782
+whereas with why they didn't
+show it on this particular page,
+
+NOTE Confidence: 0.851783096790314
+
+d0dbedd6-d3c9-4f72-96c9-e1c4b4c378f2
+00:07:35.782 --> 00:07:39.942
+it follows a true site map menu
+structure and so.
+
+NOTE Confidence: 0.854232609272003
+
+4a1a3e4b-b298-46e1-acb8-e2defb468c53
+00:07:39.960 --> 00:07:42.445
+Yeah, and you can see it here
+
+NOTE Confidence: 0.858989655971527
+
+a880312a-6048-45ff-aa16-95bd46ef4723
+00:07:42.445 --> 00:07:46.732
+that. Your home, our research as
+palazhi opportunities up there
+
+NOTE Confidence: 0.858989655971527
+
+49713b6e-e426-432f-9a84-882245bb909e
+00:07:46.732 --> 00:07:50.134
+could be multiple pages called
+opportunities, but they always
+
+NOTE Confidence: 0.858989655971527
+
+0e0792d3-ea71-4184-ad1c-1fcda5d08006
+00:07:50.134 --> 00:07:55.048
+roll up to a particular parents
+in that pair, then rolls up to
+
+NOTE Confidence: 0.858989655971527
+
+82c0d6cd-149f-4bcf-a29d-92e4537f472f
+00:07:55.048 --> 00:07:59.206
+our research. In this case,
+where you can see there's you
+
+NOTE Confidence: 0.858989655971527
+
+7a0234d9-0910-4df2-801e-7224aedb6935
+00:07:59.206 --> 00:08:00.340
+know the difference.
+
+NOTE Confidence: 0.91407722234726
+
+fab430c9-90fe-4d1d-92bb-8134b882416c
+00:08:00.350 --> 00:08:04.900
+OK, but I I just want to maybe
+like tease out a couple
+
+NOTE Confidence: 0.91407722234726
+
+2f902cb2-3c44-4543-a10d-811d414630a5
+00:08:04.900 --> 00:08:08.750
+different issues here. So like
+one thing that I've come across
+
+NOTE Confidence: 0.91407722234726
+
+a0f864cb-3874-4b68-9f63-eaae2561b535
+00:08:08.750 --> 00:08:13.300
+just in looking at some of the
+guidance is like I. I guess
+
+NOTE Confidence: 0.91407722234726
+
+991dbbd5-5adc-48d2-ab8d-7d36cfe4eae9
+00:08:13.300 --> 00:08:18.200
+there is. There is a view that
+you know bread crumbs on the one
+
+NOTE Confidence: 0.91407722234726
+
+a810d2c2-2be3-43b4-a866-5c03b5e91293
+00:08:18.200 --> 00:08:21.350
+hand they should represent
+actual site hierarchy, which is
+
+NOTE Confidence: 0.91407722234726
+
+abc0451c-0d41-48ba-9ff1-f41f51ff748b
+00:08:21.350 --> 00:08:24.850
+what you're talking about. With
+the Sitemap there's another view
+
+NOTE Confidence: 0.91407722234726
+
+3f7a5c9e-ea26-47d9-bda9-c8ae9ba976e9
+00:08:24.850 --> 00:08:28.700
+that bread crumbs can represent,
+like actually the path you took
+
+NOTE Confidence: 0.91407722234726
+
+4661df63-f249-469a-a393-ddc64654770d
+00:08:28.700 --> 00:08:32.900
+to get somewhere. And so in that
+sense they are kind of.
+
+NOTE Confidence: 0.918517470359802
+
+b989c71f-bd10-49e5-9b3b-87b2e3fc2290
+00:08:32.930 --> 00:08:37.190
+Even more like the metaphorical
+breadcrumbs where you could use
+
+NOTE Confidence: 0.918517470359802
+
+b092fca7-3d87-4283-9da6-cc2e67b76419
+00:08:37.190 --> 00:08:42.728
+it to kind of follow your way
+back the way you came, not
+
+NOTE Confidence: 0.918517470359802
+
+63d5452f-7e9d-458c-83da-e885cdff62ea
+00:08:42.728 --> 00:08:46.136
+necessarily back up the
+hierarchy of the site.
+
+NOTE Confidence: 0.890211045742035
+
+b21dd2b3-3651-4132-9172-d3cfd5ce19c4
+00:08:46.160 --> 00:08:50.336
+And I think you find out it's
+a more common use case
+
+NOTE Confidence: 0.890211045742035
+
+a48452b4-e79b-4d5b-862b-240d79fbed76
+00:08:50.336 --> 00:08:54.164
+nowadays. Is it follows the
+the URL structure? So we go
+
+NOTE Confidence: 0.890211045742035
+
+8d56a60e-6753-4f76-b9ee-caa8ef35f806
+00:08:54.164 --> 00:08:57.296
+back to anthropology. Here is
+an example of collections.
+
+NOTE Confidence: 0.719202220439911
+
+ff24cd73-987a-4ab5-8e7f-830566398ca1
+00:08:58.800 --> 00:09:01.716
+Please look at the top like.
+
+NOTE Confidence: 0.878682613372803
+
+b10926ae-c9c1-4df4-a80a-eb1dba5cbdac
+00:09:02.340 --> 00:09:06.076
+Let's imagine that does
+collections overview page over
+
+NOTE Confidence: 0.836362242698669
+
+68cf2921-207b-4538-8dc2-20743077031b
+00:09:06.076 --> 00:09:10.162
+on. Didn't fall under
+anthropology this case. Yeah,
+
+NOTE Confidence: 0.836362242698669
+
+6997b367-6ae1-4e7a-b964-dec4e31bf352
+00:09:10.162 --> 00:09:14.914
+you those are really only two
+options are going to choose to
+
+NOTE Confidence: 0.836362242698669
+
+26f32155-0f8b-472f-8851-58d6aa65c878
+00:09:14.914 --> 00:09:19.666
+use breadcrumbs as far as a UX
+and design portion is, it's
+
+NOTE Confidence: 0.836362242698669
+
+d299da80-9138-47e9-ad43-9c9dc7c002c6
+00:09:19.666 --> 00:09:24.022
+either needs to follow a URL
+structure which in this case
+
+NOTE Confidence: 0.836362242698669
+
+4ca82578-487c-4d8b-841c-5f9087ecdcb3
+00:09:24.022 --> 00:09:28.774
+it's always 100% accurate or it
+needs to follow a true sitemap
+
+NOTE Confidence: 0.836362242698669
+
+5ac95b91-0c08-48b0-a722-7a52e9f22fea
+00:09:28.774 --> 00:09:33.130
+structure and it's far and few
+between where these two things
+
+NOTE Confidence: 0.836362242698669
+
+dbcd53ec-8d8c-40d8-a5bb-b0b725b396cd
+00:09:33.130 --> 00:09:36.298
+the Sitemap and the URL
+structure map up.
+
+NOTE Confidence: 0.865010917186737
+
+00f20ab5-f907-493e-8c2f-52dc8cd86aba
+00:09:36.340 --> 00:09:37.870
+If the clients.
+
+NOTE Confidence: 0.8697789311409
+
+81b61922-ced9-4f73-b269-dae3a235e88d
+00:09:38.410 --> 00:09:42.876
+Manage their contents properly,
+then you find that, or if we're
+
+NOTE Confidence: 0.8697789311409
+
+87ca8e3b-2993-48cc-bc44-50bffa33bcba
+00:09:42.876 --> 00:09:47.342
+doing like a really complete
+rewrites of the sites and were
+
+NOTE Confidence: 0.8697789311409
+
+18f09ac2-9ee1-4f5a-a8f9-7da3b0f474ad
+00:09:47.342 --> 00:09:51.402
+redoing the content, then a
+content strategist in most cases
+
+NOTE Confidence: 0.8697789311409
+
+fe836553-96a8-4e2f-acf9-ceea58df7a88
+00:09:51.402 --> 00:09:55.462
+will tend to put content back
+into an organizational structure
+
+NOTE Confidence: 0.8697789311409
+
+2dc79575-4f31-45c8-b558-dc60d38c28bf
+00:09:55.462 --> 00:10:00.334
+to where it fits both the URL
+structure in an assignment. But
+
+NOTE Confidence: 0.8697789311409
+
+e1ffd0a2-bcd7-4e31-ae34-12243ee815e6
+00:10:00.334 --> 00:10:03.176
+in cases where you just have URL
+
+NOTE Confidence: 0.793148100376129
+
+6542181b-6be6-42e9-9872-891f59e1bc6f
+00:10:03.176 --> 00:10:06.845
+structure itself. Out of the
+
+NOTE Confidence: 0.832877159118652
+
+dbd4982b-a9f8-49fb-a80d-84af1c6aa811
+00:10:06.845 --> 00:10:11.930
+box. Bread crumbs and with a
+friend over to technology, the
+
+NOTE Confidence: 0.832877159118652
+
+af6f0281-ca4a-469a-844d-6f4ac841730f
+00:10:11.930 --> 00:10:15.206
+standpoint dribble out of the
+box, follows a Sitemap
+
+NOTE Confidence: 0.832877159118652
+
+42d84003-add0-4e41-9113-1bfe2f78aa42
+00:10:15.206 --> 00:10:18.846
+Structure. It doesn't solve a
+URL structures modules to waste
+
+NOTE Confidence: 0.832877159118652
+
+99209334-d233-42b6-91be-709d427bd7aa
+00:10:18.846 --> 00:10:22.850
+extended to follow the URL
+structure, but it's one of those
+
+NOTE Confidence: 0.857868432998657
+
+545c4e42-a369-41e6-b4be-ab6355c02563
+00:10:22.850 --> 00:10:27.205
+things that. You know when we
+think about this holistic Lee
+
+NOTE Confidence: 0.857868432998657
+
+512c4436-ce3e-4ef0-a6b1-8acb22fcc8e8
+00:10:27.205 --> 00:10:31.560
+from a project or something that
+we need to make sure you were
+
+NOTE Confidence: 0.857868432998657
+
+98c660c1-c33d-4954-ab48-b4e73180908f
+00:10:31.560 --> 00:10:33.570
+asking that question at a time.
+
+NOTE Confidence: 0.901728570461273
+
+e4ac3fca-7c16-48ef-97ca-a01ef78fbe7b
+00:10:33.590 --> 00:10:38.558
+So if you could because I I'm
+still not sure I'm following
+
+NOTE Confidence: 0.901728570461273
+
+401fdf96-814e-42a2-854f-6ab5b3522365
+00:10:38.558 --> 00:10:44.768
+what the issue is on FSIS. So if
+if you could dig back into that.
+
+NOTE Confidence: 0.901728570461273
+
+7e4e7c09-a77e-423e-9b94-2c4e492bd055
+00:10:44.768 --> 00:10:50.150
+Uhm I want to like putting aside
+the question of say, you know
+
+NOTE Confidence: 0.901728570461273
+
+9f5b16d7-1f36-4a01-bc91-8b7b6b7d5b3e
+00:10:50.150 --> 00:10:54.290
+redundancy when you've got you
+know section navigation or side
+
+NOTE Confidence: 0.901728570461273
+
+2c1f7c2b-55a7-4549-ba2f-2481993b93e9
+00:10:54.290 --> 00:10:58.430
+navigation but it sounds like
+there's another. There's a more
+
+NOTE Confidence: 0.886118471622467
+
+0e021361-3968-4e6b-b216-cfeeb9ed9aad
+00:10:58.430 --> 00:11:04.950
+of A. Technical issue as to
+why you guys decided that bread
+
+NOTE Confidence: 0.886118471622467
+
+14c938e2-1196-466a-9b0c-24047c280d6e
+00:11:04.950 --> 00:11:09.870
+crumbs didn't make sense. So
+how? I'm just trying to
+
+NOTE Confidence: 0.886118471622467
+
+4a53ee60-4bb2-439a-b41b-8a6fb27b5b4d
+00:11:09.870 --> 00:11:11.346
+understand that yeah.
+
+NOTE Confidence: 0.873365342617035
+
+4f491cd1-82ce-4c78-b75b-c05be23a65bf
+00:11:11.360 --> 00:11:14.638
+Set aside not Anna Breadcrumb
+sitting right next to each other
+
+NOTE Confidence: 0.873365342617035
+
+bbd93819-0c9e-496e-ac15-20155d4b830c
+00:11:14.638 --> 00:11:18.214
+so it was like, how many
+different ways. Do you want to
+
+NOTE Confidence: 0.873365342617035
+
+428ede69-402e-4ef1-8654-41f40b6fba95
+00:11:18.214 --> 00:11:22.386
+give the user to be able to get
+back to the place where they
+
+NOTE Confidence: 0.873365342617035
+
+3fa14bbf-c726-48d0-a9da-dae261122ff9
+00:11:22.386 --> 00:11:26.260
+work as looking in from the main
+menu. They can get there from
+
+NOTE Confidence: 0.873365342617035
+
+972b10aa-c762-4d5c-bde5-9aeab5b11dc4
+00:11:26.260 --> 00:11:29.538
+this full menu, which likely
+will ship which looks more like
+
+NOTE Confidence: 0.873365342617035
+
+181c6886-d44d-448b-95fc-677ab757dab9
+00:11:29.538 --> 00:11:33.412
+real quick that's not wired up
+yet, but I can show you example,
+
+NOTE Confidence: 0.873365342617035
+
+5436db33-89c6-478e-b803-b09925ab8f98
+00:11:33.412 --> 00:11:36.690
+which is more exist structure,
+where you can see everything and
+
+NOTE Confidence: 0.873365342617035
+
+0f6a6dd5-8f2f-4873-8b5c-d13a76cf0a5d
+00:11:36.690 --> 00:11:40.266
+you can keep going down. One
+meeting in which kind of has
+
+NOTE Confidence: 0.873365342617035
+
+066549a7-0526-4b73-8dde-8a84ceab6acb
+00:11:40.266 --> 00:11:43.246
+this breadcrumb structure built
+into it at the top here.
+
+NOTE Confidence: 0.814688324928284
+
+fd12cbf2-f040-46c0-897e-6119d877ef16
+00:11:43.290 --> 00:11:49.128
+So that is what this is going to
+be when you're internally on a
+
+NOTE Confidence: 0.826593160629272
+
+04fda844-6b7c-4bac-b65a-013f5f1dd1d4
+00:11:49.128 --> 00:11:52.490
+page. Ask them really come In
+conclusion that we're going to
+
+NOTE Confidence: 0.826593160629272
+
+4320a15e-c3ca-4aa0-83a2-0162e26a4a27
+00:11:52.490 --> 00:11:56.018
+make this a sticky header or
+not, but this is not sticky
+
+NOTE Confidence: 0.826593160629272
+
+b8348b42-00df-4e0e-aa51-78efb8f81730
+00:11:56.018 --> 00:11:59.252
+header than you have the sidebar
+an and in the design.
+
+NOTE Confidence: 0.881238102912903
+
+85453000-859e-46e7-bc76-94efb0837f55
+00:11:59.890 --> 00:12:03.346
+The program was sitting right
+here next to the side menu, so
+
+NOTE Confidence: 0.881238102912903
+
+1e5a58f5-512e-4d52-a3ae-ba1de2252df4
+00:12:03.346 --> 00:12:07.378
+in this case we just said hey,
+do we work with the user really
+
+NOTE Confidence: 0.881238102912903
+
+68d6160f-7909-4b23-9e08-8d36e1567a34
+00:12:07.378 --> 00:12:11.410
+need both of these, and so it
+wasn't much so much a hey will
+
+NOTE Confidence: 0.881238102912903
+
+202af9c3-0337-41f8-b0a7-e45d4631271d
+00:12:11.410 --> 00:12:14.290
+implement the URL structure for
+breadcrumbs versus the same map
+
+NOTE Confidence: 0.881238102912903
+
+95293c7e-7aa3-438b-9405-99a4ca7774b7
+00:12:14.290 --> 00:12:17.746
+structure. Type of scenario was
+we have too much going on here
+
+NOTE Confidence: 0.881238102912903
+
+a5e30804-1fda-4313-9292-3d9664ec638e
+00:12:17.746 --> 00:12:22.066
+for the end user to be able to
+navigate and so to me less is
+
+NOTE Confidence: 0.926961958408356
+
+115c3c98-2f58-405a-a1c3-67a12c8a76f5
+00:12:22.066 --> 00:12:26.822
+more. Yeah, OK, I mean, I
+understand that that argument,
+
+NOTE Confidence: 0.926961958408356
+
+539945ae-b6c5-4caf-8915-07666bc188cd
+00:12:26.822 --> 00:12:32.386
+but I I'm still not sure I've
+wrapped my head around like this
+
+NOTE Confidence: 0.926961958408356
+
+a791e579-f2a5-4393-aa2e-82b5439c39eb
+00:12:32.386 --> 00:12:37.522
+issue of how you're saying the
+site is like structured and that
+
+NOTE Confidence: 0.926961958408356
+
+37e923a6-bec7-4805-b17f-d16c7049a70d
+00:12:37.522 --> 00:12:42.230
+recalls can be in two places.
+And what that means for
+
+NOTE Confidence: 0.926961958408356
+
+ed32a6f1-effa-44b5-98e3-e4d7b20f0abd
+00:12:42.230 --> 00:12:43.514
+implementing bread crumbs.
+
+NOTE Confidence: 0.746267259120941
+
+5126039f-0544-40ef-9e46-f932f7b15a50
+00:12:43.560 --> 00:12:47.454
+Here this is so out of reach out
+recall detail page.
+
+NOTE Confidence: 0.774673759937286
+
+2fe6b344-2122-4408-b524-12faacc01598
+00:12:47.460 --> 00:12:53.433
+Mystery calls there's no recalls
+page and recalls. Once we create
+
+NOTE Confidence: 0.774673759937286
+
+329a93f8-5df9-44ce-927e-031f7fcf0fab
+00:12:53.433 --> 00:12:56.148
+this lady a listing page.
+
+NOTE Confidence: 0.894633710384369
+
+25c71a16-439b-4cc0-a0ba-e2a433a734fa
+00:12:56.160 --> 00:12:58.987
+Really fall under food safety,
+but it doesn't fall under food
+
+NOTE Confidence: 0.902611017227173
+
+9d52a891-b2b4-4548-af66-91121d31bc1c
+00:12:58.987 --> 00:13:03.190
+safety. So that's what I'm
+saying and so, but sorry when
+
+NOTE Confidence: 0.902611017227173
+
+2db48a4b-7712-4aaa-b726-08301cc06f87
+00:13:03.190 --> 00:13:07.306
+you when you when you say it
+should fall under food safety.
+
+NOTE Confidence: 0.902611017227173
+
+19d06ae1-b168-47cf-8877-47963d0194d9
+00:13:07.306 --> 00:13:11.422
+But it doesn't followers food
+safety so in what way should it
+
+NOTE Confidence: 0.902611017227173
+
+46774769-67c3-4078-a99c-533b8c36a895
+00:13:11.422 --> 00:13:16.224
+and in what way is it not like
+I'm just I'm not following like
+
+NOTE Confidence: 0.902611017227173
+
+79e40362-7311-426b-b3ef-f39084ffe1af
+00:13:16.224 --> 00:13:19.997
+are you, saying it should
+according to the site map. But
+
+NOTE Confidence: 0.902611017227173
+
+df780848-57b3-4856-b808-e58f914dc607
+00:13:19.997 --> 00:13:24.799
+it's not because of the way it's
+entered in the see Ms or like
+
+NOTE Confidence: 0.902611017227173
+
+e135e203-d409-4851-9072-f854dd9d1979
+00:13:24.799 --> 00:13:26.171
+where is that disconnect?
+
+NOTE Confidence: 0.747263073921204
+
+7ea992a7-1d61-4ba7-9df8-06a33b4eccd8
+00:13:26.700 --> 00:13:31.212
+The disconnect is in the way.
+The FSI S currently have this
+
+NOTE Confidence: 0.9062140583992
+
+d6ba86f2-d2d1-4756-9a43-d4a5e9ffb486
+00:13:31.212 --> 00:13:37.620
+content. And and also I mean if
+if we could I I want to make
+
+NOTE Confidence: 0.9062140583992
+
+a32e463b-be5c-4fa4-a809-c2f198b2fbcc
+00:13:37.620 --> 00:13:42.780
+sure or just I guess for the
+purpose of this conversation if
+
+NOTE Confidence: 0.9062140583992
+
+ca395b1b-df40-4290-93d7-8ed48a462270
+00:13:42.780 --> 00:13:47.080
+we could separate out the
+question of the URL structure
+
+NOTE Confidence: 0.9062140583992
+
+bd8c4009-be03-485f-97ef-ba776de0650b
+00:13:47.080 --> 00:13:52.670
+because like in thinking about
+like I get that is one aspect of
+
+NOTE Confidence: 0.9062140583992
+
+65d1fa0e-5ba2-43b4-81ef-5a17861e857e
+00:13:52.670 --> 00:13:57.830
+the, you know the implementation
+and it's good to have this match
+
+NOTE Confidence: 0.9062140583992
+
+3598e649-5b7a-48ad-8f16-510c89da51d2
+00:13:57.830 --> 00:14:02.560
+up but also from the user
+perspective and sort of that
+
+NOTE Confidence: 0.925070405006409
+
+b2a02239-356e-4341-8c08-3c43ba409b0b
+00:14:02.560 --> 00:14:06.936
+functionality. I think we can
+look at bread crumbs separate
+
+NOTE Confidence: 0.925070405006409
+
+33eb73de-a410-4849-90a1-a7788b61a7ec
+00:14:06.936 --> 00:14:12.578
+from the URL structure in terms
+of them being. You know how they
+
+NOTE Confidence: 0.860529959201813
+
+ee6d0fbd-a7d4-46d9-bc8a-523b9c88c810
+00:14:12.578 --> 00:14:16.960
+are used. Uhm, I don't know how
+you can because of bread crumbs.
+
+NOTE Confidence: 0.860529959201813
+
+ab7d83d3-337f-420d-88a7-94777a0e0df9
+00:14:16.960 --> 00:14:19.930
+Have to follow one or two
+structures. We gotta follow the
+
+NOTE Confidence: 0.860529959201813
+
+15dd1028-6e5d-4787-b576-f8a907cabdb7
+00:14:19.930 --> 00:14:22.900
+URL structure or we have to
+follow the sitemap structure. I
+
+NOTE Confidence: 0.860529959201813
+
+a3baf1e6-26ba-4957-8908-fc7e9a569967
+00:14:22.900 --> 00:14:23.980
+understand. But but from.
+
+NOTE Confidence: 0.913029491901398
+
+4a687500-3f12-421d-b5ca-2c78b1a42480
+00:14:25.140 --> 00:14:28.488
+In thinking about the experience
+perspective that the bread
+
+NOTE Confidence: 0.913029491901398
+
+a59fb94e-4a31-4eab-ba11-67512e344736
+00:14:28.488 --> 00:14:32.952
+crumbs, it doesn't matter to the
+user. Most users are not looking
+
+NOTE Confidence: 0.913029491901398
+
+1b265d1a-9361-49bc-86ad-313a17778b47
+00:14:32.952 --> 00:14:37.044
+at the URL. They don't care what
+the URL structure is.
+
+NOTE Confidence: 0.907643854618073
+
+6193b1c1-4cce-4d48-8458-d20219ceb1e1
+00:14:37.060 --> 00:14:41.030
+So I just want to knock it
+not totally intertwined.
+
+NOTE Confidence: 0.907643854618073
+
+31be8b80-af57-463e-8059-2cc05b35d5e8
+00:14:41.030 --> 00:14:44.206
+Those things from the like
+user experience perspective.
+
+NOTE Confidence: 0.862346708774567
+
+a1327627-a041-4b08-b491-51cf9839d5d0
+00:14:45.280 --> 00:14:50.432
+OK, but I'm saying from it from
+if you were to say, hey this
+
+NOTE Confidence: 0.862346708774567
+
+0959bc78-c6d4-4f29-a26e-98fcd968dec8
+00:14:50.432 --> 00:14:53.744
+project has breadcrumbs 'cause
+we designed the bread crumbs.
+
+NOTE Confidence: 0.862346708774567
+
+58940c19-7b0c-4291-a71b-7ad7dfe8f031
+00:14:53.744 --> 00:14:57.056
+All I'm saying is from an
+implementation standpoint, those
+
+NOTE Confidence: 0.862346708774567
+
+fdff5f3a-9c03-4e51-8938-8541fd048fbd
+00:14:57.056 --> 00:15:01.840
+going to ways to implement it.
+So do the break. So my question
+
+NOTE Confidence: 0.862346708774567
+
+24e418a3-8803-4655-b00c-af4daa97ef59
+00:15:01.840 --> 00:15:06.992
+I have join my see bread crumbs
+as I asked us to questions is
+
+NOTE Confidence: 0.862346708774567
+
+5c0c7aa7-8505-49af-b46e-8a4f188c63e0
+00:15:06.992 --> 00:15:11.040
+this is the site content going
+to follow this structure fire
+
+NOTE Confidence: 0.862346708774567
+
+145a34fc-f567-4d90-8be7-01fbbc8ea24a
+00:15:11.040 --> 00:15:15.456
+code or is it going to follow a
+URL structure because the
+
+NOTE Confidence: 0.862346708774567
+
+f28d649f-6b8f-4b4d-92ed-8bf1024c6275
+00:15:15.456 --> 00:15:17.296
+content that came from the
+
+NOTE Confidence: 0.86269599199295
+
+f565a029-77c0-4049-9a16-14c106878569
+00:15:17.296 --> 00:15:21.566
+client? Depending on out in the
+age of the site, we don't. We
+
+NOTE Confidence: 0.86269599199295
+
+d09cc1d2-c376-4c8d-a5c8-e9f780f92b1d
+00:15:21.566 --> 00:15:25.119
+want to make sure that people
+that have had concept bookmark
+
+NOTE Confidence: 0.86269599199295
+
+5bdd3460-6e9b-4fee-a5fd-ee75ffff73b4
+00:15:25.119 --> 00:15:29.318
+can still get to it by going to,
+you know, slash recalls slash,
+
+NOTE Confidence: 0.86269599199295
+
+7adc13a6-bd59-440d-9e06-145bb1ea7786
+00:15:29.318 --> 00:15:32.871
+whatever the recall detail is,
+even though and then way we've
+
+NOTE Confidence: 0.86269599199295
+
+5245f8de-45d6-433d-8587-61c6bbdb5348
+00:15:32.871 --> 00:15:36.747
+massage the content to make it
+more sensor to take content that
+
+NOTE Confidence: 0.86269599199295
+
+3ce027ba-a9c2-4196-8ea3-d1c99a69c25e
+00:15:36.747 --> 00:15:41.269
+was very deep and the bubble it
+up so people can get to it
+
+NOTE Confidence: 0.86269599199295
+
+d9b75d00-12dd-4a5b-96a0-d1bc7c9e788d
+00:15:41.269 --> 00:15:44.499
+quicker, maybe and now follows
+food dash safety recalls the
+
+NOTE Confidence: 0.86269599199295
+
+ffff18f8-5bd5-45f5-8283-0a0cef6e27b9
+00:15:44.499 --> 00:15:48.052
+recall detail or food safety is
+what replaces the word recalls
+
+NOTE Confidence: 0.85089111328125
+
+03c27873-fd77-4deb-8c5d-4b5c462148ba
+00:15:48.052 --> 00:15:52.358
+in this case. Because of how the
+content is looked at by the user
+
+NOTE Confidence: 0.85089111328125
+
+0f64ba29-0954-4717-9293-eb240a89f288
+00:15:52.358 --> 00:15:55.636
+over the historical purpose of
+the site, so those are, those
+
+NOTE Confidence: 0.85089111328125
+
+a78764bf-c62b-4b84-8b1e-95a125f9b557
+00:15:55.636 --> 00:15:58.914
+are the questions that are
+coming to mind when I start
+
+NOTE Confidence: 0.85089111328125
+
+16d960f8-7af0-476b-9b37-6c0572acbb29
+00:15:58.914 --> 00:16:00.702
+thinking about, you know for me
+
+NOTE Confidence: 0.648102462291718
+
+4de76924-c2ab-40ed-ac52-08b3cb4e8fdd
+00:16:00.702 --> 00:16:04.030
+UX standpoint. So yeah.
+
+NOTE Confidence: 0.869066715240479
+
+ed8200b4-168d-45dd-9d47-7068a01322c8
+00:16:04.030 --> 00:16:10.666
+Yeah, no that that that helps so
+so you were going to talk about
+
+NOTE Confidence: 0.869066715240479
+
+2efaed35-6edb-4e8f-a7f8-4fad991c7f45
+00:16:10.666 --> 00:16:16.354
+the the issue in the case of
+their their content with FSIS.
+
+NOTE Confidence: 0.801491558551788
+
+fce76771-95fa-422e-8e65-1e0c2b4c1c59
+00:16:16.410 --> 00:16:22.440
+So I'm not a huge user
+of the old sites.
+
+NOTE Confidence: 0.744671761989594
+
+4d7af0c0-e590-48f3-924c-23f0f2c7207a
+00:16:22.720 --> 00:16:25.516
+You so bear with me here.
+
+NOTE Confidence: 0.382629752159119
+
+bbd739c9-f647-46d5-a755-818a09e0572b
+00:16:25.800 --> 00:16:27.040
+And.
+
+NOTE Confidence: 0.674485445022583
+
+782c705f-7a27-456b-a0f8-716bd812431c
+00:16:29.250 --> 00:16:36.630
+So
+current
+
+NOTE Confidence: 0.674485445022583
+
+16272a44-f48d-426b-8083-f38bd32ac531
+00:16:36.630 --> 00:16:40.320
+recalls
+
+NOTE Confidence: 0.79199880361557
+
+fa742171-de7b-4ca9-94a8-a463509fe789
+00:16:40.320 --> 00:16:46.002
+something.
+One level deep in never gonna.
+
+NOTE Confidence: 0.79199880361557
+
+d3557e64-f764-491c-8d5d-2435ca570b07
+00:16:46.002 --> 00:16:47.330
+Current recalls and alerts.
+
+NOTE Confidence: 0.833427369594574
+
+9fb52283-7b74-45d4-b885-f8366304e58b
+00:16:48.370 --> 00:16:52.605
+And then here's the actual
+recalls, so this was even kinda
+
+NOTE Confidence: 0.833427369594574
+
+ba8c0d81-f367-44fa-84fd-46dc68e8bde2
+00:16:52.605 --> 00:16:56.840
+worse, because it's actually
+goes off to a portal site. But
+
+NOTE Confidence: 0.833427369594574
+
+35f70b0d-ec1f-4d76-9934-66e334ad0995
+00:16:56.840 --> 00:16:59.150
+if you were to take the
+
+NOTE Confidence: 0.689383983612061
+
+904f5d31-4a42-499b-93bf-d2f7abf45df9
+00:16:59.150 --> 00:17:02.150
+structure. Topics here.
+
+NOTE Confidence: 0.825285494327545
+
+77fad4d5-6711-4008-b1f6-a387f04e35e9
+00:17:02.150 --> 00:17:06.715
+For complete changes to be
+recalls, uhm and in this case,
+
+NOTE Confidence: 0.825285494327545
+
+297942b5-55fb-4ed7-b71f-351d7c79497c
+00:17:06.715 --> 00:17:11.280
+recall should better topics, but
+we've we've gotten rid of topics
+
+NOTE Confidence: 0.825285494327545
+
+a22cff2a-2bbb-46fa-9ef6-843ab71c91ab
+00:17:11.280 --> 00:17:15.845
+because we've bubbled up food.
+You know, foods, food safety and
+
+NOTE Confidence: 0.825285494327545
+
+08096216-662c-4af9-9d56-2a297793a270
+00:17:15.845 --> 00:17:20.410
+science and data policy. We've
+kind of groupies in the more
+
+NOTE Confidence: 0.825285494327545
+
+d85a0687-401a-451c-90a4-1a64809de275
+00:17:20.410 --> 00:17:22.485
+task oriented type of of
+
+NOTE Confidence: 0.884286344051361
+
+88f5cfc5-f1b4-4481-a5f5-7d28fea33984
+00:17:22.485 --> 00:17:27.024
+content. So I mean, I should. I
+should use an example like so,
+
+NOTE Confidence: 0.884286344051361
+
+a6225e9b-1193-437c-a838-94be9c30cd35
+00:17:27.024 --> 00:17:31.812
+so I'm taking that that example
+on the old site in that case, to
+
+NOTE Confidence: 0.884286344051361
+
+046b2fee-0337-45dd-bf33-eb7bdb1639c4
+00:17:31.812 --> 00:17:35.574
+me, just again make sure I'm
+following you. So this looks
+
+NOTE Confidence: 0.884286344051361
+
+3e4d076e-e3f7-4a7d-b215-eaf1637f0d84
+00:17:35.574 --> 00:17:38.994
+like it is following the bread
+crumbs. Follow the site
+
+NOTE Confidence: 0.884286344051361
+
+f7788bac-8155-4f02-ba0f-47b1ccf23236
+00:17:38.994 --> 00:17:43.098
+structure and it follows the URL
+structure. Those are the same in
+
+NOTE Confidence: 0.884286344051361
+
+30470538-d847-47c3-baaf-1c7a32658da9
+00:17:43.098 --> 00:17:44.124
+this case, right?
+
+NOTE Confidence: 0.88537335395813
+
+a689b454-26e2-40cd-b286-d1fb8b41d961
+00:17:44.150 --> 00:17:51.049
+Yeah. So. Which approach,
+if you were gonna do it on
+
+NOTE Confidence: 0.88537335395813
+
+494a0f86-3804-45e9-8785-b590ed8f8dbb
+00:17:51.049 --> 00:17:54.206
+FSIS? Again, putting aside
+the redundancy question
+
+NOTE Confidence: 0.88537335395813
+
+b3d190d9-a230-49e6-9254-3014beb0c246
+00:17:54.206 --> 00:17:58.716
+what which approach would
+you take on FSIS and why?
+
+NOTE Confidence: 0.857965648174286
+
+7ef25141-9328-4076-9be1-f51aa309b581
+00:18:00.170 --> 00:18:04.471
+I think I would follow the the
+hierarchal structure of how
+
+NOTE Confidence: 0.857965648174286
+
+287b6b36-3b7e-431c-8ba0-1920b31492a1
+00:18:04.471 --> 00:18:08.381
+users clicking through to get to
+it versus you know.
+
+NOTE Confidence: 0.814262270927429
+
+a1b98dd4-c52c-4878-8d5c-020ab3fc2e35
+00:18:10.030 --> 00:18:13.990
+Following more of a in this
+case, the Sitemap and all your
+
+NOTE Confidence: 0.814262270927429
+
+f46cf4da-1831-4eb1-ac29-1f086f7e4dbd
+00:18:13.990 --> 00:18:16.630
+URL structure would be
+identical. I just think
+
+NOTE Confidence: 0.814262270927429
+
+54629d4d-b0a3-4346-86fb-753f9b3d46c3
+00:18:16.630 --> 00:18:20.260
+personally from all sides I've
+done. Then it makes more sense
+
+NOTE Confidence: 0.814262270927429
+
+628602fa-40e7-4940-bb94-80ee4d55a4bf
+00:18:20.260 --> 00:18:24.220
+to reuse in user because bread
+crumbs are really was a real
+
+NOTE Confidence: 0.814262270927429
+
+0ec47201-5757-49fc-80f4-4edfe49809f1
+00:18:24.220 --> 00:18:27.850
+purpose, real purposes friendly.
+Be able to hit the back button,
+
+NOTE Confidence: 0.814262270927429
+
+9b3e2f4c-5d98-4892-9c7a-4eca82023376
+00:18:27.850 --> 00:18:31.480
+but no where they're going for
+the hit the back button.
+
+NOTE Confidence: 0.866888046264648
+
+e1be8bca-e859-4008-98fb-7965a163067e
+00:18:31.540 --> 00:18:35.116
+Uhm you know in that case,
+making sure that it follows the
+
+NOTE Confidence: 0.866888046264648
+
+27f0dab0-7806-4e63-8b08-605649a919ec
+00:18:35.116 --> 00:18:38.692
+way that they clicked to get to
+it. Even though they're not
+
+NOTE Confidence: 0.866888046264648
+
+e62d6ce8-9f23-499e-8bb0-4102f7cbecc6
+00:18:38.692 --> 00:18:42.566
+going to follow that path the
+joy of the time enjoy the time
+
+NOTE Confidence: 0.866888046264648
+
+d1ba4ff8-9cc7-4cae-ae18-32c3d3ab3e3d
+00:18:42.566 --> 00:18:45.248
+we're probably coming through
+this from Google or search
+
+NOTE Confidence: 0.866888046264648
+
+fb78445a-6e78-45a4-a8d3-21d2d406d12a
+00:18:45.248 --> 00:18:48.228
+change insider landing on the
+detail page, which is obviously
+
+NOTE Confidence: 0.866888046264648
+
+41aed42d-138d-4a3d-9c7c-8d474f768d06
+00:18:48.228 --> 00:18:51.506
+the other reason for having
+bread crumbs just so that the
+
+NOTE Confidence: 0.866888046264648
+
+511a3a1c-34bf-404a-8e1f-e39aa6fb04ee
+00:18:51.506 --> 00:18:55.082
+user can see is their parent
+level of this content that maybe
+
+NOTE Confidence: 0.866888046264648
+
+407895a2-9fd9-4092-9fec-068a79ef6480
+00:18:55.082 --> 00:18:56.572
+I should be interested in
+
+NOTE Confidence: 0.872966527938843
+
+078a10b2-5407-4803-872f-1baf181065cb
+00:18:56.572 --> 00:18:59.150
+seeing. Like it's it's it's
+following a true hierarchal
+
+NOTE Confidence: 0.872966527938843
+
+d785b579-4e22-4592-803e-f31bc78a4d44
+00:18:59.150 --> 00:19:02.000
+structure so insane that I
+think that's the best approach
+
+NOTE Confidence: 0.872966527938843
+
+62acb4e6-4c6e-4681-8191-aeb3cda89643
+00:19:02.000 --> 00:19:04.850
+when doing it. Um, together
+challenge you have though and
+
+NOTE Confidence: 0.872966527938843
+
+ce65844e-6440-4667-800b-d3edfd2ea8ef
+00:19:04.850 --> 00:19:08.270
+I know something that you want
+to talk about was when you
+
+NOTE Confidence: 0.872966527938843
+
+c3d292ba-e017-4afe-80b0-f7c85218bbbe
+00:19:08.270 --> 00:19:09.980
+look at some of these recalls.
+
+NOTE Confidence: 0.751264929771423
+
+0ece5053-eb63-450f-a633-4b682aad9a91
+00:19:11.510 --> 00:19:14.606
+Either crazy long
+
+NOTE Confidence: 0.797257840633392
+
+ccc943ea-f123-4bdb-a8ff-c44357fde221
+00:19:14.606 --> 00:19:19.588
+titles. So that would actually
+show in that. So how do you? How
+
+NOTE Confidence: 0.797257840633392
+
+5338eb33-5502-43e6-b8c9-2d6131d0c45b
+00:19:19.588 --> 00:19:24.194
+do you go about it? If I do
+this, there you go like, there's
+
+NOTE Confidence: 0.797257840633392
+
+49776076-fbbc-4a33-8da6-2ace125f4975
+00:19:24.194 --> 00:19:26.168
+look at the bread crumbs this
+
+NOTE Confidence: 0.882176339626312
+
+fcaf38d2-3e85-4a10-b7d7-12445ca500bc
+00:19:26.168 --> 00:19:29.510
+right now. Now, here's a perfect
+example to like we just clicked
+
+NOTE Confidence: 0.850825607776642
+
+b7f5efa3-1583-4211-b20b-c03714aadfec
+00:19:29.510 --> 00:19:33.370
+on. Recall for the extra
+recall detail page, let's
+
+NOTE Confidence: 0.850825607776642
+
+957a947e-5e15-4805-b0db-143a69732634
+00:19:33.370 --> 00:19:36.920
+recall deep web page actually
+belongs in the 2020 archive
+
+NOTE Confidence: 0.850825607776642
+
+7860cc50-8b88-4e28-a37c-da9330d6ff6d
+00:19:36.920 --> 00:19:41.180
+recall case archive and then
+recalls. But so it now and now
+
+NOTE Confidence: 0.850825607776642
+
+79cb4305-d6f7-44c5-80a4-66adeeeb1f22
+00:19:41.180 --> 00:19:43.665
+the bread crumbs completely
+following a different
+
+NOTE Confidence: 0.850825607776642
+
+5b0183e2-c279-4389-801a-a0642e9fe397
+00:19:43.665 --> 00:19:44.020
+structure.
+
+NOTE Confidence: 0.885517835617065
+
+d669c10e-50f7-4fc5-9e3a-9807ea603f3b
+00:19:46.180 --> 00:19:49.955
+OK, um because that's no
+
+NOTE Confidence: 0.81253844499588
+
+8ccf0eb2-8690-4d76-8329-62793aedb085
+00:19:49.955 --> 00:19:55.540
+longer following. Like he answer
+you anywhere in their 2020
+
+NOTE Confidence: 0.81253844499588
+
+5a85c448-875c-4bfe-809b-1d52ecaa3625
+00:19:55.540 --> 00:19:59.885
+archive recall case are cut, it
+goes recalls. Euro structure is
+
+NOTE Confidence: 0.81253844499588
+
+3b30683e-1498-4640-aa5c-7b02d120c7ef
+00:19:59.885 --> 00:20:01.860
+recalls and public house colors.
+
+NOTE Confidence: 0.849855720996857
+
+6df62e91-967c-46a5-82c2-c281f12f98f1
+00:20:03.280 --> 00:20:04.400
+And then the axle.
+
+NOTE Confidence: 0.619317948818207
+
+c8a43867-596a-4328-8e39-022a3a386039
+00:20:05.020 --> 00:20:08.636
+Uh-huh OK I but
+
+NOTE Confidence: 0.860639274120331
+
+5224f838-1a3b-4d2c-8a51-aa7d1c7b18e5
+00:20:08.636 --> 00:20:12.582
+it. Title in the actual title
+here is completely different.
+
+NOTE Confidence: 0.860639274120331
+
+f703476b-7277-45fc-95fc-0914d84c0923
+00:20:12.582 --> 00:20:16.976
+Yeah, so I was going to say that
+the titles are different, but
+
+NOTE Confidence: 0.860639274120331
+
+1c5fc140-de4f-4718-b603-aa5dc23f08cb
+00:20:16.976 --> 00:20:18.328
+there's still a breadcrumb.
+
+NOTE Confidence: 0.594255805015564
+
+c875d3fe-c24e-43f3-a5c1-fc99cb1d07a2
+00:20:19.810 --> 00:20:23.110
+So this,
+
+NOTE Confidence: 0.862572491168976
+
+421aa97f-6a7c-451d-bcb1-896a2ee06c20
+00:20:23.110 --> 00:20:27.800
+uh? Once fear if I remember
+right, with this sites current
+
+NOTE Confidence: 0.862572491168976
+
+b4aed095-e2ba-48ef-956e-3f6f99351758
+00:20:27.800 --> 00:20:31.144
+that all the main sites
+currently built in, and so I
+
+NOTE Confidence: 0.862572491168976
+
+a406916f-e3cc-48a6-9cb9-760215cb5cf3
+00:20:31.144 --> 00:20:34.184
+don't know how their man
+managing their friends. But this
+
+NOTE Confidence: 0.862572491168976
+
+a43867b2-578d-43a7-8cc3-86b8cf218700
+00:20:34.184 --> 00:20:37.224
+is definitely some sort of
+custom structure that is being
+
+NOTE Confidence: 0.862572491168976
+
+9c996bc6-413b-4f36-b8d8-703f19c3d687
+00:20:37.224 --> 00:20:42.088
+built out here to get the user
+to where it is and if I had to
+
+NOTE Confidence: 0.862572491168976
+
+dbd3be27-6106-4ca2-a069-e4e230cc4682
+00:20:42.088 --> 00:20:45.432
+guess, I remember right has been
+quite awhile since I've looked
+
+NOTE Confidence: 0.862572491168976
+
+978dd83f-5be2-4b30-8fa0-a850548d7608
+00:20:45.432 --> 00:20:48.776
+at IBM. Must respect this is
+actually following a true folder
+
+NOTE Confidence: 0.862572491168976
+
+7a60c99d-cc1f-4616-944d-50764a1803ca
+00:20:48.776 --> 00:20:49.992
+structure on the server.
+
+NOTE Confidence: 0.763257384300232
+
+da8aa7a0-4af7-4afd-8f83-69f1e9305875
+00:20:50.870 --> 00:20:53.180
+Of where this document was.
+
+NOTE Confidence: 0.913443863391876
+
+97910987-05cb-434e-a3b6-22ccb0b87b8c
+00:20:53.860 --> 00:20:59.838
+I see. I mean, it's kind of.
+It's to me it seems similar to
+
+NOTE Confidence: 0.913443863391876
+
+995e82dd-7543-4663-b729-80d00c6b97e3
+00:20:59.838 --> 00:21:04.108
+something like, you know, a
+permalink for a blog post,
+
+NOTE Confidence: 0.913443863391876
+
+392b2de0-d207-4a5b-a21b-403bb2e7284c
+00:21:04.108 --> 00:21:05.816
+right? Because you have.
+
+NOTE Confidence: 0.904159069061279
+
+e5feb449-3047-4ccb-a015-f18dc11bd454
+00:21:06.740 --> 00:21:11.108
+Uh, you know a post that comes
+up and it's when it's new. It's
+
+NOTE Confidence: 0.904159069061279
+
+c710441c-67f0-47cc-8985-fb8b458ac7b1
+00:21:11.108 --> 00:21:12.668
+maybe you know in some.
+
+NOTE Confidence: 0.895789384841919
+
+68ebb474-2414-4091-bd70-262b42a2a071
+00:21:13.290 --> 00:21:16.615
+Topic or date based
+hierarchy but then.
+
+NOTE Confidence: 0.889274477958679
+
+16e00c58-7708-4d37-a6b0-abf07b57a054
+00:21:17.910 --> 00:21:21.410
+You're generating a permalink
+that is gonna. You know this
+
+NOTE Confidence: 0.889274477958679
+
+1f00aa5b-797a-4875-98d0-50ffce362af1
+00:21:21.410 --> 00:21:25.610
+sort of like their sort of pre
+filing it in this archive
+
+NOTE Confidence: 0.889274477958679
+
+cb4f3a38-137a-4bb3-a586-d8083ad731fa
+00:21:25.610 --> 00:21:29.110
+structure, which then gets
+reflected in the URL in the
+
+NOTE Confidence: 0.889274477958679
+
+c35bf1a2-da71-422c-817d-b1e78353e95d
+00:21:29.110 --> 00:21:33.310
+bread crumbs once. Once you land
+on this page from wherever you
+
+NOTE Confidence: 0.889274477958679
+
+fb39fb86-6138-4ebe-b5c9-43d806550c50
+00:21:33.310 --> 00:21:34.360
+get to it.
+
+NOTE Confidence: 0.907910108566284
+
+e3b3fed2-2158-40de-b8e0-f209f41a39cb
+00:21:35.020 --> 00:21:38.980
+But uhm, but so in this case,
+putting aside the name
+
+NOTE Confidence: 0.907910108566284
+
+e63e5d6b-2dcb-48e8-ae46-1c7e6c2c7b27
+00:21:38.980 --> 00:21:42.940
+difference of like the actual
+file. But it's still fought like
+
+NOTE Confidence: 0.907910108566284
+
+c0d1a1ca-9a8a-4463-8a53-b225ae1320a0
+00:21:42.940 --> 00:21:44.740
+the bread. Crumbs are still
+
+NOTE Confidence: 0.945926189422607
+
+1693fb3f-e880-4c41-b44c-0869b3eba1bc
+00:21:44.740 --> 00:21:48.444
+following. The URL structure
+and then. But what would
+
+NOTE Confidence: 0.945926189422607
+
+f4aa6b30-d157-411f-8a5b-b6f72c38d11c
+00:21:48.444 --> 00:21:50.009
+happen if you hit 2020?
+
+NOTE Confidence: 0.916064143180847
+
+074b1e4d-217c-4646-b149-88373b9f4bfc
+00:21:57.780 --> 00:22:02.470
+So there is. So I mean you
+could use these to go back up
+
+NOTE Confidence: 0.916064143180847
+
+48d05417-481b-49e3-98ca-86d7e68c9cf4
+00:22:02.470 --> 00:22:05.820
+the hierarchy so all so maybe
+you didn't traverse this
+
+NOTE Confidence: 0.916064143180847
+
+7aebe1da-566a-4bbf-89f8-6fb686b2e1a7
+00:22:05.820 --> 00:22:09.840
+particular path to get to that
+file you linked to it from
+
+NOTE Confidence: 0.916064143180847
+
+75592e17-17bb-4d5a-8fa7-f238c02173f6
+00:22:09.840 --> 00:22:13.190
+somewhere else, but it is
+following the bread. Crumbs are
+
+NOTE Confidence: 0.916064143180847
+
+c4cdc14f-b03f-4689-8f0b-4f2c8f61a909
+00:22:13.190 --> 00:22:16.205
+mirroring the site structure
+like that's where the file
+
+NOTE Confidence: 0.916064143180847
+
+16d94a38-e093-4c18-9b62-d1151aa227e2
+00:22:16.205 --> 00:22:18.215
+actually lives in the system,
+right?
+
+NOTE Confidence: 0.635408759117126
+
+d73ab83f-8220-4b07-a8b5-c6edd7772509
+00:22:20.810 --> 00:22:21.530
+OK.
+
+NOTE Confidence: 0.882993519306183
+
+d8714f23-70fc-4ae3-8a83-c23c29f0155a
+00:22:22.670 --> 00:22:28.466
+OK, so yeah, so you were so we
+were going to kind of shifting
+
+NOTE Confidence: 0.882993519306183
+
+73f5eb0b-140c-4250-a782-f74782d917d0
+00:22:28.466 --> 00:22:32.606
+to some of the challenges
+around. Like you know, content
+
+NOTE Confidence: 0.882993519306183
+
+caa2763e-76ca-4786-96c2-bdee0481a92f
+00:22:32.606 --> 00:22:34.676
+length and like screen real
+
+NOTE Confidence: 0.903348207473755
+
+44a906eb-54ad-43cf-b205-17fc53fd0a58
+00:22:34.676 --> 00:22:39.222
+estate. So I saw you know. So
+in the example that you would
+
+NOTE Confidence: 0.903348207473755
+
+87bf9a56-1264-45f6-9282-a475a617c3e0
+00:22:39.222 --> 00:22:43.194
+put together and I've seen that
+in a couple other places where
+
+NOTE Confidence: 0.903348207473755
+
+a941328a-10ec-4760-89fa-e595040a2722
+00:22:43.194 --> 00:22:47.166
+it's this approach. If you just
+sort of truncate down to just
+
+NOTE Confidence: 0.903348207473755
+
+d3b221a6-1c63-4002-abdc-7496ba4e9c6f
+00:22:47.166 --> 00:22:48.490
+showing the parent link.
+
+NOTE Confidence: 0.834059953689575
+
+8404bd8c-16b2-4a8d-8b6b-039bcd8b390a
+00:22:49.650 --> 00:22:52.998
+Yeah, let me see if I can get to
+
+NOTE Confidence: 0.613556683063507
+
+a0687600-9808-439b-bcb3-038da7fa1a75
+00:22:52.998 --> 00:22:58.968
+it. Or if I need to
+spend at my local.
+
+NOTE Confidence: 0.710504829883575
+
+eaffcf78-d32f-4ab8-83a1-f6064b27b41f
+00:22:59.230 --> 00:23:07.024
+Sorry.
+Yes, I I've the
+
+NOTE Confidence: 0.710504829883575
+
+a71ab6a2-a911-4a6e-85f4-3d5f93c60fa5
+00:23:07.024 --> 00:23:13.646
+challenges with with bread
+crumbs when is.
+
+NOTE Confidence: 0.758994519710541
+
+314b91a8-5124-4a92-82a4-f579be8fb1ab
+00:23:14.170 --> 00:23:17.450
+On their first when originally
+
+NOTE Confidence: 0.865831553936005
+
+05881e3d-8d4e-4107-8f3d-a7503ff97013
+00:23:17.450 --> 00:23:20.446
+designs. We always design, you
+know, chilling with short
+
+NOTE Confidence: 0.865831553936005
+
+efc04064-66d0-4f99-adfe-b60181cc44ac
+00:23:20.446 --> 00:23:21.906
+titles, we don't think about.
+
+NOTE Confidence: 0.809411942958832
+
+edefa776-03de-4b9d-bab3-6dd7055e0528
+00:23:22.430 --> 00:23:27.413
+So long titles and then with
+specially Drupal I don't know
+
+NOTE Confidence: 0.809411942958832
+
+037576b6-1e1a-450e-be01-04be3400d5f3
+00:23:27.413 --> 00:23:31.943
+what WordPress is. Kaplan is
+when the WordPress arms around
+
+NOTE Confidence: 0.809411942958832
+
+fc181013-37f3-40ff-af34-6ebddcc61d69
+00:23:31.943 --> 00:23:36.020
+Ruble, the title is restricted
+to 255 characters, which
+
+NOTE Confidence: 0.809411942958832
+
+9699f2e9-d457-41bc-b644-efee6c2d3fcb
+00:23:36.020 --> 00:23:40.550
+indefinitely give the option to
+have a super long title.
+
+NOTE Confidence: 0.756695210933685
+
+17b2648a-7c21-439e-9f06-49cbbc6d9069
+00:23:40.640 --> 00:23:45.358
+So as we saw like on the old
+site there for FSIS, when you
+
+NOTE Confidence: 0.756695210933685
+
+5ea2ea2e-3e2f-4b8e-94b2-274b97962980
+00:23:45.358 --> 00:23:46.706
+actually go to it.
+
+NOTE Confidence: 0.765466868877411
+
+9469f797-b7ce-43fd-bcd2-64bf72d315af
+00:23:47.390 --> 00:23:50.530
+Yeah, it can become quite.
+
+NOTE Confidence: 0.819396555423737
+
+bf5e802e-baaf-49ff-8347-9a3a67c7105f
+00:23:51.590 --> 00:23:55.780
+Overwhelming I think the users
+that now there saying this
+
+NOTE Confidence: 0.819396555423737
+
+310921cb-11a6-42ca-8e8a-c384163b9758
+00:23:55.780 --> 00:23:59.551
+program with the content
+information there. So let me
+
+NOTE Confidence: 0.790774524211884
+
+c7414b2e-aacd-435e-8891-0d80bef6328e
+00:23:59.551 --> 00:24:05.161
+show you. So we have more impact
+in lab. Now this is what the the
+
+NOTE Confidence: 0.790774524211884
+
+122eb2c9-6479-48ac-94fc-4fd4d79e3898
+00:24:05.161 --> 00:24:08.758
+break room was designed to look
+like. Even though it's we've
+
+NOTE Confidence: 0.790774524211884
+
+d0b3e552-35e5-4c8d-b6e7-9046db075a74
+00:24:08.758 --> 00:24:13.009
+decided to pull it off of the
+group once. But it's still in
+
+NOTE Confidence: 0.790774524211884
+
+603f2647-14aa-45ef-a65e-bee80c3d8a35
+00:24:13.009 --> 00:24:17.260
+the theme as far as panel
+absence. We can drop it back in
+
+NOTE Confidence: 0.790774524211884
+
+dba5d182-f26c-4e6f-b34a-efa35c7ffa9f
+00:24:17.260 --> 00:24:20.203
+whenever we wanted. The
+decisions made after the fact
+
+NOTE Confidence: 0.879680871963501
+
+73ad6edf-a315-41d5-84a0-1a7bea966f46
+00:24:20.203 --> 00:24:23.500
+that. This was a really long
+time. We still have a really
+
+NOTE Confidence: 0.879680871963501
+
+ac29aafd-bdf8-4f37-9d8b-de84238ed354
+00:24:23.500 --> 00:24:27.010
+long title, but the thing that
+we started doing is like as you
+
+NOTE Confidence: 0.879680871963501
+
+f2548a2d-a6dd-4ab4-8e3a-c1d9f3a591ce
+00:24:27.010 --> 00:24:29.980
+start breaking us down and you
+start getting into a tablet
+
+NOTE Confidence: 0.722423434257507
+
+763c0736-c724-4a99-bfe4-5eb315934435
+00:24:29.980 --> 00:24:33.634
+mobile. We said, let's hide
+
+NOTE Confidence: 0.85672914981842
+
+ff65cd1b-cee3-43df-b854-8ddbf893028d
+00:24:33.634 --> 00:24:37.920
+the current. Path that we're on
+and only show the parent, and
+
+NOTE Confidence: 0.85672914981842
+
+13787bd0-3ebe-4f44-8957-609f98ebc3a2
+00:24:37.920 --> 00:24:40.527
+there's no reason to even show
+the previous pantry. We just
+
+NOTE Confidence: 0.839780926704407
+
+02d40971-92a4-424d-8451-19ea83c57bb8
+00:24:40.527 --> 00:24:44.850
+say, hey. Your parents food
+safety and you can go back a
+
+NOTE Confidence: 0.839780926704407
+
+63edde99-aa45-41e4-a23b-5e07b4a8e7d2
+00:24:44.850 --> 00:24:48.618
+little. And if we're on food
+safety that would incite show is
+
+NOTE Confidence: 0.839780926704407
+
+2482fc35-6210-4b75-81b5-8aef2d44f9ab
+00:24:48.618 --> 00:24:52.072
+as home and then you would no
+longer have the previous
+
+NOTE Confidence: 0.839780926704407
+
+4d015196-8837-44b7-8a29-c61adab125a6
+00:24:52.072 --> 00:24:53.642
+installments. The root at that
+
+NOTE Confidence: 0.810443937778473
+
+8c672b15-c0f1-4c6e-812b-af2da81fdea7
+00:24:53.642 --> 00:24:58.152
+point. Ben and I've seen this.
+This came out of so why does
+
+NOTE Confidence: 0.810443937778473
+
+b6b8578a-d641-4b0d-ae74-ed4b5b943e13
+00:24:58.152 --> 00:25:02.304
+stuff you see in in in the
+pattern lab stuff that we've
+
+NOTE Confidence: 0.810443937778473
+
+af671cb1-40fa-4292-a8a2-8884f3632926
+00:25:02.304 --> 00:25:04.726
+done is come out of gosh, I
+
+NOTE Confidence: 0.882285833358765
+
+d59f7234-5c17-40e4-ab33-ad683d8ef6a0
+00:25:04.726 --> 00:25:10.618
+don't know. Six years of
+projects, practices, and
+
+NOTE Confidence: 0.882285833358765
+
+fdee2ed1-9a24-4a31-b680-744285d7f60c
+00:25:10.618 --> 00:25:15.889
+implementations of of responsive
+mobile first accessible.
+
+NOTE Confidence: 0.736516118049622
+
+b765c79c-743f-4c05-9459-9f13a0b95cb1
+00:25:16.500 --> 00:25:22.965
+Um type of patterns we see out
+in the wild. So This is why I
+
+NOTE Confidence: 0.736516118049622
+
+0def5687-08e1-4b54-aa66-30452f43e010
+00:25:22.965 --> 00:25:24.258
+want to originally.
+
+NOTE Confidence: 0.816995203495026
+
+721fe06d-e5c6-4ef0-8fbd-661dab288909
+00:25:24.260 --> 00:25:27.680
+That said, Hey, I've already
+have lies. Components that Dan
+
+NOTE Confidence: 0.816995203495026
+
+0c477552-5198-44d3-ba61-6b8fdac84222
+00:25:27.680 --> 00:25:32.468
+wants to to build out, and I
+told James this as well. As I
+
+NOTE Confidence: 0.816995203495026
+
+6998cb80-e397-4311-a450-3aecd60cf010
+00:25:32.468 --> 00:25:36.572
+said, I've already built out. If
+you want, if you want something
+
+NOTE Confidence: 0.816995203495026
+
+2376cbc6-ce2c-4f0e-b8f4-68e575f0cb9e
+00:25:36.572 --> 00:25:37.598
+to start from.
+
+NOTE Confidence: 0.773431241512299
+
+f63542ba-5b5c-4487-a856-bbf124076847
+00:25:37.630 --> 00:25:40.870
+Especially since we've been
+having the conversation of
+
+NOTE Confidence: 0.773431241512299
+
+e1ef1902-0b54-4641-b253-d66ff28da225
+00:25:40.870 --> 00:25:44.920
+migrating out of fractal into
+pattern lab for USDVDS so.
+
+NOTE Confidence: 0.685091614723206
+
+3b7c90a7-aa99-4874-a333-09f19496626e
+00:25:44.920 --> 00:25:47.808
+Uhm yeah totally so.
+
+NOTE Confidence: 0.90279483795166
+
+d5aafb5d-3394-4a47-8390-64b191c39de5
+00:25:48.520 --> 00:25:52.760
+Just a couple questions on this,
+like like implementation, uhm?
+
+NOTE Confidence: 0.89038223028183
+
+a47f62b8-75d8-4ea9-8ad8-30c4b40f07fd
+00:25:53.470 --> 00:25:58.215
+It looked like it looked like at
+one breakpoint there was like it
+
+NOTE Confidence: 0.89038223028183
+
+c21c5edc-6b81-4d1a-a05c-a88e6230d30c
+00:25:58.215 --> 00:26:02.230
+did rap, so is that? Is that
+intentional? Are you accounting
+
+NOTE Confidence: 0.89038223028183
+
+3b2b6035-663d-4fe3-8cc3-fd27eef1befa
+00:26:02.230 --> 00:26:06.610
+for wrapping initially, but then
+sort of the the hierarchy that I
+
+NOTE Confidence: 0.89038223028183
+
+30e25110-72db-4c62-9998-efb59759a185
+00:26:06.610 --> 00:26:11.720
+got was like, you know, as you
+run out of real estate first you
+
+NOTE Confidence: 0.89038223028183
+
+bda6e7f8-c0ba-4a47-bc7d-3dac3f8338a6
+00:26:11.720 --> 00:26:16.100
+hide the current page, then you
+go to just the parents and
+
+NOTE Confidence: 0.89038223028183
+
+c3f271fe-f04d-4563-86fd-80b0d5b228d0
+00:26:16.100 --> 00:26:19.385
+eventually just a home. But it
+looks like you.
+
+NOTE Confidence: 0.770449340343475
+
+cf0863f2-2d54-4ebf-8913-68b96cc10609
+00:26:19.420 --> 00:26:25.060
+Right now is my set at 4480, so
+we haven't. I haven't got yet to
+
+NOTE Confidence: 0.837706506252289
+
+78bafa0a-e6c7-4936-a36f-48c4aa2b7b10
+00:26:25.060 --> 00:26:29.129
+get a. Tablets or actually even
+a mobile uhm?
+
+NOTE Confidence: 0.739601373672485
+
+af9939e0-4fc9-46f0-8369-cf79123abf4f
+00:26:29.640 --> 00:26:32.850
+Design for this.
+
+NOTE Confidence: 0.834041953086853
+
+cf0e159b-5b9d-4045-8a37-1ea135ee54f6
+00:26:32.850 --> 00:26:35.740
+So rain right now. We said
+things started mentally break
+
+NOTE Confidence: 0.834041953086853
+
+2528e914-6841-42bc-af30-5717090376e1
+00:26:35.740 --> 00:26:39.497
+it. Once it hits 480. As far as
+the mobile stuff. OK, it's
+
+NOTE Confidence: 0.834041953086853
+
+5212ac26-19e2-41eb-9b49-56e260116785
+00:26:39.497 --> 00:26:42.965
+buildings. Generally mobile 1st
+and then we just say Hey we need
+
+NOTE Confidence: 0.834041953086853
+
+89fb8ac3-b4c1-4472-bc5b-9033c62a145b
+00:26:42.965 --> 00:26:46.722
+the desktop version of it. Where
+do you want to take that out?
+
+NOTE Confidence: 0.834041953086853
+
+112c651a-ca4c-470c-8c74-0b8257fdf7ae
+00:26:46.722 --> 00:26:50.190
+That? So since we're not the
+tablet yet right now we're like
+
+NOTE Confidence: 0.834041953086853
+
+9457434c-0384-4ef4-8fbb-4dd3bc9fbc3e
+00:26:50.190 --> 00:26:54.236
+just pick it up and forward it
+so it's a default for all. Good
+
+NOTE Confidence: 0.834041953086853
+
+7a3775ec-a579-4cb6-8a35-1462e5f2d2e4
+00:26:54.236 --> 00:26:57.993
+thing that's in here. OK so it
+would so in terms of that
+
+NOTE Confidence: 0.834041953086853
+
+1371fead-7940-4730-bab6-6bf273532bea
+00:26:57.993 --> 00:27:01.750
+hierarchy of how it adapts. Then
+it would rap first so you would
+
+NOTE Confidence: 0.834041953086853
+
+b98422ca-49b1-4b09-98d6-683923f4762c
+00:27:01.750 --> 00:27:03.484
+wrapping 1st and then you would.
+
+NOTE Confidence: 0.887592852115631
+
+aa393e47-315b-410f-98f9-dc6697e868bd
+00:27:03.490 --> 00:27:05.269
+Hide the current.
+
+NOTE Confidence: 0.871282994747162
+
+97e49859-d7f7-4134-8a1d-9a975302a6c0
+00:27:07.130 --> 00:27:11.600
+It depends. I mean, if you want
+us to kick off at, you know 1100
+
+NOTE Confidence: 0.871282994747162
+
+93639ad5-018c-48e8-b82b-40bc48374f73
+00:27:11.600 --> 00:27:15.176
+or 12150 then it would start
+wrapping. You know, as soon as
+
+NOTE Confidence: 0.871282994747162
+
+833ac708-e607-48b5-87fa-90a11b0b2d7a
+00:27:15.176 --> 00:27:17.262
+you hit right in. This is right
+
+NOTE Confidence: 0.827368319034576
+
+8869c874-0086-499f-b913-c30a3fe59b4b
+00:27:17.262 --> 00:27:20.715
+here. It's not really depends on
+the use case, because I can.
+
+NOTE Confidence: 0.869531512260437
+
+7476c65e-1913-404d-bb5c-28ad489c8a0b
+00:27:21.340 --> 00:27:23.901
+If I know that the sites give
+me give me a long titles.
+
+NOTE Confidence: 0.783081889152527
+
+80c4b4f5-a0c8-49f2-9a33-bdc0833c7423
+00:27:24.920 --> 00:27:31.836
+You might just decide you know
+this is your default. Even at it
+
+NOTE Confidence: 0.897290766239166
+
+1b8efa0b-be48-4dd6-b34f-9018a90e590e
+00:27:31.836 --> 00:27:36.011
+doesn't. This pattern yeah, and
+and I have. I have seen an
+
+NOTE Confidence: 0.897290766239166
+
+c1057d3c-41cf-4ddd-8809-1ed33ba044aa
+00:27:36.011 --> 00:27:40.645
+example of that actually, uhm, I
+sorry I have to jump off and I
+
+NOTE Confidence: 0.897290766239166
+
+ca8ef607-cfe4-401f-a806-02cd717b4635
+00:27:40.645 --> 00:27:45.279
+know it's it's, you know at the
+time that we booked but one last
+
+NOTE Confidence: 0.897290766239166
+
+1a5873e4-14f8-40b8-af74-81a1801b016f
+00:27:45.279 --> 00:27:49.582
+question in terms of you know
+you said that this has been, you
+
+NOTE Confidence: 0.897290766239166
+
+7ecdff81-4fb8-479a-9cad-5d7cfc895c7c
+00:27:49.582 --> 00:27:52.892
+know, evolved over years of
+projects. I'm just wondering if
+
+NOTE Confidence: 0.897290766239166
+
+2b44ad5f-9d34-4fb0-9eaf-3e302f39a894
+00:27:52.892 --> 00:27:57.526
+you had, you know, looked at or
+gone down the path of like I've
+
+NOTE Confidence: 0.897290766239166
+
+dcbe1af0-382c-45e5-ac62-6741d3723fc7
+00:27:57.526 --> 00:28:02.160
+seen some examples where you can
+get more into so this is like a
+
+NOTE Confidence: 0.897290766239166
+
+f3466bba-c147-4ad8-83c6-19b7d28fdd96
+00:28:02.160 --> 00:28:03.815
+type of truncation, you're just.
+
+NOTE Confidence: 0.893887639045715
+
+1a347aa7-95bd-4ba9-9e43-2480732206b1
+00:28:03.830 --> 00:28:07.680
+You're starting to like shorten
+the breadcrumb itself, but um,
+
+NOTE Confidence: 0.893887639045715
+
+91115c1a-7fc1-4f57-874a-99be1d8c62d0
+00:28:07.680 --> 00:28:12.300
+what about examples of say you
+have a really long title for,
+
+NOTE Confidence: 0.893887639045715
+
+3a93598e-fa4b-4cf2-bcb9-3d2e76439884
+00:28:12.300 --> 00:28:16.535
+you know, just a really long
+piece of a breadcrumb, like
+
+NOTE Confidence: 0.893887639045715
+
+b61ad51f-050d-4515-b400-8921f7f1e3b6
+00:28:16.535 --> 00:28:21.155
+doing some kind of truncation of
+the peace? Like? What are your
+
+NOTE Confidence: 0.893887639045715
+
+171c20ed-8194-4f76-b048-152d73e4df89
+00:28:21.155 --> 00:28:22.695
+thoughts on that approach?
+
+NOTE Confidence: 0.830142915248871
+
+faabde11-dff4-4d5b-9c53-f0e5711e2391
+00:28:22.720 --> 00:28:25.980
+That's fine, 'cause it is
+generally must get well. I've
+
+NOTE Confidence: 0.830142915248871
+
+b22e9bdb-a5ee-4dec-bab0-1c6712cda26c
+00:28:25.980 --> 00:28:29.566
+seen both pretty approach this
+I've seen where yeah, I'm fine
+
+NOTE Confidence: 0.830142915248871
+
+7eb8f12d-868f-49cb-acb2-a61036c85e60
+00:28:29.566 --> 00:28:32.174
+with truncating Messenger
+already on that page. The
+
+NOTE Confidence: 0.830142915248871
+
+a87af390-9c5b-47c8-b452-ef5457b95b0a
+00:28:32.174 --> 00:28:36.412
+challenges is what a food safety
+is. A really warm title as well.
+
+NOTE Confidence: 0.830142915248871
+
+e0b1919c-aaff-4a59-ba45-78755058508a
+00:28:36.412 --> 00:28:39.998
+Do you translate, truncate and
+then does act this user really
+
+NOTE Confidence: 0.830142915248871
+
+229a29ce-34be-4c9a-b62d-3ebc6aa3fc3a
+00:28:39.998 --> 00:28:43.910
+know where they're going to if
+they go to click on this?
+
+NOTE Confidence: 0.830142915248871
+
+ce2980a9-b22c-4934-a07b-94b692c86e38
+00:28:43.910 --> 00:28:47.822
+Because maybe it said food food,
+soft, inside of food safety I'm
+
+NOTE Confidence: 0.594288110733032
+
+faa01ad2-8bb9-4df7-8de0-3b2638f0240f
+00:28:47.822 --> 00:28:53.456
+making eggs. Erroneous you some
+This is crazy.
+
+NOTE Confidence: 0.846373438835144
+
+5328bda1-df3f-4105-aa6a-d1489aa22bdc
+00:28:53.580 --> 00:28:56.700
+Depends on like how many long
+titles you have in there. I
+
+NOTE Confidence: 0.846373438835144
+
+3c00ff70-162e-4bfd-8710-ed4ce0566870
+00:28:56.700 --> 00:28:58.520
+think it is just a per project
+
+NOTE Confidence: 0.850582838058472
+
+13dc72c5-769c-418b-89da-406ba701ab93
+00:28:58.520 --> 00:29:03.570
+use case of. We know what we
+want to do with long titles
+
+NOTE Confidence: 0.850582838058472
+
+bb0f7171-0998-45b5-be88-9460b72d9eb7
+00:29:03.570 --> 00:29:07.585
+happen and we can truncate those
+easily within the the theming
+
+NOTE Confidence: 0.79674357175827
+
+632494dc-71c7-44da-ba70-d704a953a63c
+00:29:07.585 --> 00:29:10.178
+layer. Should do that approach.
+
+NOTE Confidence: 0.850390493869781
+
+21cf8925-349f-43d3-8a0f-bcab97865881
+00:29:11.250 --> 00:29:15.332
+I also personally say that if we
+have cards that have really long
+
+NOTE Confidence: 0.850390493869781
+
+e7322133-c2c9-418c-8398-55083cbd52d4
+00:29:15.332 --> 00:29:17.844
+titles, that's really worth from
+architectural standpoint, will
+
+NOTE Confidence: 0.850390493869781
+
+55092a99-1bfb-4ccd-a81d-eaa79b922d12
+00:29:17.844 --> 00:29:21.926
+go and say Hey, how about if we
+create a subtitle fill that
+
+NOTE Confidence: 0.850390493869781
+
+e1fa3136-4cea-4731-93bb-3a0f487c1a34
+00:29:21.926 --> 00:29:26.322
+allows you to have that really
+long title in it and you come up
+
+NOTE Confidence: 0.850390493869781
+
+9233fa24-7fef-48b5-9067-b555d2988985
+00:29:26.322 --> 00:29:27.892
+with a shorter title for
+
+NOTE Confidence: 0.832708418369293
+
+6aeb6977-1ed8-4a33-9d94-3fef960e8846
+00:29:27.892 --> 00:29:29.130
+purposes of navigation? That
+
+NOTE Confidence: 0.883302211761475
+
+827c0cfb-d6fa-4f3c-a794-ede3b6097921
+00:29:29.130 --> 00:29:33.790
+approach taken 2. Cool uhm well
+thanks again I I want to, you
+
+NOTE Confidence: 0.883302211761475
+
+63cfa9cd-33f0-40a9-848e-02f7b10872b0
+00:29:33.790 --> 00:29:37.482
+know, stick to our time and I
+have to jump in this other
+
+NOTE Confidence: 0.883302211761475
+
+5ceb9fed-429c-4ab9-910c-80a2f76ea7cf
+00:29:37.482 --> 00:29:40.322
+meeting. But uh, I really
+appreciate you jumping on and
+
+NOTE Confidence: 0.883302211761475
+
+139ffa86-15a2-48d7-8cc2-b3339b5a4633
+00:29:40.322 --> 00:29:43.730
+talking through this with me an
+you know there will probably be
+
+NOTE Confidence: 0.883302211761475
+
+fc4eac0a-ee92-476a-b161-8586ed1d01a0
+00:29:43.730 --> 00:29:47.422
+more like you said you've got
+some of the stuff built out so
+
+NOTE Confidence: 0.883302211761475
+
+45734b37-6e87-4647-9f7c-10b89c4ade15
+00:29:47.422 --> 00:29:50.546
+I'm sure will be reaching out
+again. Yeah no problem anytime
+
+NOTE Confidence: 0.883302211761475
+
+e4a31994-201f-4857-9266-c38e7ae152ff
+00:29:50.546 --> 00:29:53.102
+cool. Thanks jazz. Alright thank
+you bye bye bye.
+

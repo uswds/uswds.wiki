@@ -1,0 +1,2185 @@
+WEBVTT
+
+NOTE duration:"00:23:15.7780000"
+
+NOTE language:en-us
+
+NOTE Confidence: 0.89268571138382
+
+7661ee68-089b-44b2-aa9c-0f8b27c7eac4
+00:00:02.770 --> 00:00:06.766
+Should be a thing that pops up.
+OK, so it's rolling now.
+
+NOTE Confidence: 0.696315050125122
+
+4ea53b2a-f0ff-4a39-a147-241921ed40e3
+00:00:07.410 --> 00:00:10.518
+Uhm, yeah, so we.
+
+NOTE Confidence: 0.928406834602356
+
+844af08d-d080-4ff9-8c7c-748ab2415b3e
+00:00:11.650 --> 00:00:14.770
+Kind of communicated a little
+bit over chat.
+
+NOTE Confidence: 0.919981062412262
+
+bded7803-b17b-4a9a-b0ea-9c82b6b01f10
+00:00:15.360 --> 00:00:19.573
+Previously about bread crumbs,
+but I just kind of wanted to
+
+NOTE Confidence: 0.919981062412262
+
+4774d922-944e-4806-b28e-b5f3161e9079
+00:00:19.573 --> 00:00:23.786
+follow up and just really quick
+context. You know, we're working
+
+NOTE Confidence: 0.919981062412262
+
+a2ebc8de-2a5a-4a8b-9d8d-5d0f090cb8ea
+00:00:23.786 --> 00:00:28.382
+on some components for the US
+web design system and also kind
+
+NOTE Confidence: 0.919981062412262
+
+056dea83-e75a-4a47-b497-49e553c69875
+00:00:28.382 --> 00:00:32.212
+of thinking through the process
+that we go through when
+
+NOTE Confidence: 0.919981062412262
+
+838c33c7-6455-4696-8f04-a03e8ee8c065
+00:00:32.212 --> 00:00:33.361
+considering new components.
+
+NOTE Confidence: 0.92377495765686
+
+c2190d60-09a0-4cb9-83ae-1367a609315c
+00:00:33.890 --> 00:00:37.600
+So right now we're doing some
+exploration around bread crumbs,
+
+NOTE Confidence: 0.92377495765686
+
+00f8eb5f-1d7f-456c-ae28-e4e9d7350b63
+00:00:37.600 --> 00:00:40.197
+and so I just wanted to get.
+
+NOTE Confidence: 0.918734669685364
+
+8b968a47-2cbe-43e2-9f32-aff67a34542f
+00:00:40.730 --> 00:00:44.850
+Some more details around your
+perspective as a designer who's
+
+NOTE Confidence: 0.918734669685364
+
+8c23c115-e470-434e-9f8e-1e4b26adfc95
+00:00:44.850 --> 00:00:49.382
+been working on government sites
+and using the web design system,
+
+NOTE Confidence: 0.918734669685364
+
+5a11271c-83c5-4c49-a177-94a180c2cf8b
+00:00:49.382 --> 00:00:53.914
+just kind of what some of your
+thoughts are around bread
+
+NOTE Confidence: 0.918734669685364
+
+1dc53602-fc38-4a00-97fa-858d85b91a64
+00:00:53.914 --> 00:00:58.446
+crumbs. And so I think what
+would be helpful specifically is
+
+NOTE Confidence: 0.918734669685364
+
+f94eefb0-448b-4565-ada8-23239b149f6b
+00:00:58.446 --> 00:01:03.802
+I don't know if you have handy
+like any of those examples that
+
+NOTE Confidence: 0.918734669685364
+
+40a63d26-8e3d-453b-add1-d996c01ee83d
+00:01:03.802 --> 00:01:08.746
+we either talked about before or
+if there's any other cases of
+
+NOTE Confidence: 0.918734669685364
+
+b31704e6-6f44-413b-bac9-e174c050c5d0
+00:01:08.746 --> 00:01:10.394
+things you've worked on
+
+NOTE Confidence: 0.896863758563995
+
+a213a714-7ff7-419b-a024-2993bb3f16fa
+00:01:10.394 --> 00:01:13.576
+recently. Got involved bread
+crumbs and if you could just
+
+NOTE Confidence: 0.896863758563995
+
+62e24323-094c-4552-80f8-6a4477cbe174
+00:01:13.576 --> 00:01:17.224
+kind of talk me through like
+what some of the thinking was
+
+NOTE Confidence: 0.896863758563995
+
+1b2a0cac-a339-4a78-bbc9-3cd8de62edf4
+00:01:17.224 --> 00:01:21.176
+behind you know when to use
+them, how to use them and what
+
+NOTE Confidence: 0.896863758563995
+
+e62fff1f-53fa-4d5d-8ca9-f1987d855df6
+00:01:21.176 --> 00:01:22.696
+some of the challenges might
+
+NOTE Confidence: 0.870132148265839
+
+235e8532-a1e6-4114-91a5-b04b83892dc1
+00:01:22.696 --> 00:01:28.470
+have been. Um, so it it's OK to
+talk about what I sent you the
+
+NOTE Confidence: 0.870132148265839
+
+8a3df450-1ccc-4519-bd1d-3774963de019
+00:01:28.470 --> 00:01:32.890
+other day. Yeah, I mean we can.
+We can cover that. He ran
+
+NOTE Confidence: 0.870132148265839
+
+79a646a3-94d1-46a0-9f26-5f0f30ca3564
+00:01:32.890 --> 00:01:33.910
+actually yeah, probably.
+
+NOTE Confidence: 0.928068220615387
+
+f234873f-a2c1-4815-8de2-b6ce2c98c5f1
+00:01:34.520 --> 00:01:38.810
+I might even have some follow up
+questions on that. Let me go
+
+NOTE Confidence: 0.814818143844604
+
+2ef7f3bb-2dce-4042-bd95-0d90c0abd1d2
+00:01:38.810 --> 00:01:44.483
+back here. And if you had
+something handy and you could
+
+NOTE Confidence: 0.814818143844604
+
+3c6f8e53-8b20-459f-9319-be0bc93b9178
+00:01:44.483 --> 00:01:49.730
+pull it up and share your
+screen, that would be helpful.
+
+NOTE Confidence: 0.814818143844604
+
+64aa8e5b-8989-4e88-9cdf-13c26c4a5b6f
+00:01:49.730 --> 00:01:53.069
+But yeah, so we did talk about
+
+NOTE Confidence: 0.916694581508636
+
+65fe08be-9fd1-405b-ab69-c766d759cce0
+00:01:53.069 --> 00:01:55.975
+Uiowa. And the resources
+
+NOTE Confidence: 0.887347161769867
+
+4a7f9067-72c2-4354-8dcf-db07b3879b3a
+00:01:55.975 --> 00:02:00.970
+section. Uhm, but yeah, maybe
+just kind of talking me through
+
+NOTE Confidence: 0.887347161769867
+
+47cc5856-bbde-4009-9556-15cf0beb0bef
+00:02:00.970 --> 00:02:04.589
+like what what? Some of the
+thinking was there around. Like
+
+NOTE Confidence: 0.887347161769867
+
+98bd31e5-551c-447b-9992-b5d93a471b55
+00:02:04.589 --> 00:02:09.524
+you know whether to use them or
+not. Or you know if you were to
+
+NOTE Confidence: 0.887347161769867
+
+2c901309-9354-4dae-9a85-be7498718f3e
+00:02:09.524 --> 00:02:13.801
+use them then how? Yeah I think
+we all is probably the main
+
+NOTE Confidence: 0.887347161769867
+
+3c62c85b-f555-4a1a-a9b2-887d24d7d0de
+00:02:13.801 --> 00:02:17.091
+example that I have or that
+comes to mind of.
+
+NOTE Confidence: 0.904583692550659
+
+0758fa01-0e43-4f0f-bcdb-de3e8a2ffdee
+00:02:17.820 --> 00:02:23.832
+Figuring out what to do with
+them? Um, we included them in
+
+NOTE Confidence: 0.904583692550659
+
+3278522d-1e0c-45e3-b1c7-a548b8b09c37
+00:02:23.832 --> 00:02:28.341
+the resources section,
+because, um, like I think I
+
+NOTE Confidence: 0.904583692550659
+
+672bd542-c65c-4ae2-aa36-c5e8a3964ddd
+00:02:28.341 --> 00:02:31.848
+mentioned, it's a very
+shallow architecture, like
+
+NOTE Confidence: 0.904583692550659
+
+b2199a5c-3b7b-474c-8e5d-d5a6159ab1a5
+00:02:31.848 --> 00:02:36.858
+there's 3 pages and there's
+like one level up, but.
+
+NOTE Confidence: 0.92728328704834
+
+89790be7-6407-4c20-be99-e45e4e89fcde
+00:02:38.060 --> 00:02:42.068
+So I didn't wanna design like a
+whole header navigation for it
+
+NOTE Confidence: 0.92728328704834
+
+256f80d0-8f77-4175-afea-428cfb9ec054
+00:02:42.068 --> 00:02:45.408
+or big old buttons or something.
+I wanted something unobtrusive.
+
+NOTE Confidence: 0.864582359790802
+
+4b48d615-eaa2-4d53-9f96-23121615e18d
+00:02:45.920 --> 00:02:47.996
+Um, something we could talk away
+
+NOTE Confidence: 0.88605922460556
+
+f3ef0e1e-3792-4cb0-b09e-cf9bc95c0561
+00:02:47.996 --> 00:02:52.980
+on the. You know, in the
+hierarchy of the page it needed
+
+NOTE Confidence: 0.88605922460556
+
+51f6d02b-0197-41c1-bbe5-4a282a944e7a
+00:02:52.980 --> 00:02:55.311
+to still be very low. Uhm, so
+
+NOTE Confidence: 0.842317938804626
+
+09f966bc-5a87-4450-902a-3ce45e37af21
+00:02:55.311 --> 00:03:00.436
+some text links. Seems like the
+right idea, uhm?
+
+NOTE Confidence: 0.921377539634705
+
+89d1e655-9efb-410c-bdc8-7b4fcb62844b
+00:03:01.100 --> 00:03:05.632
+You still in the resources
+section and then we talked about
+
+NOTE Confidence: 0.921377539634705
+
+c28d4237-8e93-46bf-a1de-3c125a508376
+00:03:05.632 --> 00:03:10.164
+using them on the main plan
+portal pages where you know
+
+NOTE Confidence: 0.921377539634705
+
+321d2060-6553-45df-bc0e-911bcf515133
+00:03:10.164 --> 00:03:11.812
+you're going to like.
+
+NOTE Confidence: 0.849076449871063
+
+a2bf0d81-e148-4e6b-8eee-5a78ecf7ae07
+00:03:12.440 --> 00:03:18.719
+The plan that has 11 sections
+and each one has, uhm, I don't
+
+NOTE Confidence: 0.849076449871063
+
+610139e9-bda3-45f1-b5d6-65127d72789e
+00:03:18.719 --> 00:03:24.998
+know five layers deep, so sorry.
+1 one question. Do you mind if
+
+NOTE Confidence: 0.849076449871063
+
+4fbb3f0e-a202-4bca-8492-344d1c293c17
+00:03:24.998 --> 00:03:27.896
+you know even if it's the.
+
+NOTE Confidence: 0.902052938938141
+
+f931427e-fde4-464b-9eaf-4520b9cf1f01
+00:03:29.300 --> 00:03:32.238
+Wait is I can't remember now?
+Is it on the live site? Is
+
+NOTE Confidence: 0.902052938938141
+
+91fab399-ac08-4237-b2b5-91ed54c9854b
+00:03:32.238 --> 00:03:34.724
+there something on the live
+site that you could bring up?
+
+NOTE Confidence: 0.902052938938141
+
+59729d12-bd3f-4328-af65-acb13636368d
+00:03:34.724 --> 00:03:35.402
+Just for context.
+
+NOTE Confidence: 0.886751234531403
+
+c33cd354-d1af-4491-bff3-f7ff86f548d5
+00:03:38.070 --> 00:03:42.438
+I can show you the invision
+prototype and we can look at,
+
+NOTE Confidence: 0.886751234531403
+
+4444d0aa-1ae6-4bf4-ac2e-2cad42ba2fe2
+00:03:42.438 --> 00:03:46.078
+uh, we can try to find the
+resources section, uhm?
+
+NOTE Confidence: 0.890643358230591
+
+1faef751-0b81-4239-b3b6-db22b4688fb3
+00:03:46.630 --> 00:03:50.698
+Yeah, if you could pull up the
+prototype, um, that'd be great
+
+NOTE Confidence: 0.890643358230591
+
+253873fc-6c77-4505-902e-ab828805ec77
+00:03:50.698 --> 00:03:54.766
+just for some visual context as
+as we're talking and I'm taking
+
+NOTE Confidence: 0.603942155838013
+
+18f7bdff-a48b-496a-83c3-a7d2a3349e04
+00:03:54.766 --> 00:03:58.752
+notes. Yeah. Hope you
+
+NOTE Confidence: 0.849737584590912
+
+0387b917-ad21-432d-9254-86f63e7a40b4
+00:03:58.752 --> 00:04:03.846
+do. That one is hard
+to explain anyway.
+
+NOTE Confidence: 0.887141406536102
+
+ba07124d-4e91-45e5-9c24-c06cfff0c7f6
+00:04:03.850 --> 00:04:10.558
+Right, well where are you here?
+You are an I'll share my screen.
+
+NOTE Confidence: 0.107395946979523
+
+5d8ffdcd-6020-4670-a0a2-e3110f9a9572
+00:04:11.270 --> 00:04:14.390
+Do.
+
+NOTE Confidence: 0.873054146766663
+
+a196627f-98c6-4f97-bc99-f143757de0c7
+00:04:17.600 --> 00:04:19.388
+Let's do this one.
+
+NOTE Confidence: 0.809076428413391
+
+1815b718-6e3d-44cd-9923-b4bc457a0ddb
+00:04:20.250 --> 00:04:26.050
+Uhm, OK, so let me
+go down to.
+
+NOTE Confidence: 0.934332489967346
+
+b51b7512-c758-4cc6-8989-3e426e2f406b
+00:04:26.840 --> 00:04:31.100
+The content pages where you were
+going to enter content.
+
+NOTE Confidence: 0.792585849761963
+
+1040d7ee-7d7b-4b56-ab11-50267dcf70e4
+00:04:33.340 --> 00:04:35.908
+Node pages here we go so.
+
+NOTE Confidence: 0.86322420835495
+
+ffd7e029-43a3-4b0b-8055-a95a19195565
+00:04:37.820 --> 00:04:43.148
+Hello super deep level page so
+kind of a version of bread
+
+NOTE Confidence: 0.86322420835495
+
+d1c18d96-adef-4782-8709-c2ce950ca338
+00:04:43.148 --> 00:04:48.476
+crumbs but uhm, you know if we
+tried to style them normally
+
+NOTE Confidence: 0.86322420835495
+
+cad51f24-cb43-4b1b-ad41-54079dfa0994
+00:04:48.476 --> 00:04:54.692
+weather all in one row it be a
+Super Big Eyesore and um things
+
+NOTE Confidence: 0.86322420835495
+
+1f418341-1ceb-42d5-9e50-eac0afd864b6
+00:04:54.692 --> 00:04:59.576
+would run into each other
+visually so we separated it out
+
+NOTE Confidence: 0.86322420835495
+
+6f4f7edb-b72b-41c4-9951-fe3482d8adb3
+00:04:59.576 --> 00:05:00.908
+and in some.
+
+NOTE Confidence: 0.912011981010437
+
+1f471333-2833-4922-9446-c08fdc52a8cc
+00:05:01.620 --> 00:05:07.337
+Flooding And each one of
+these is, well, it still
+
+NOTE Confidence: 0.912011981010437
+
+0b9fc099-a427-43ae-bdcb-fdd043ce5e2c
+00:05:07.337 --> 00:05:11.367
+functions as bread crumbs like
+you can Click to implementation
+
+NOTE Confidence: 0.912011981010437
+
+f352209b-9c65-406c-b00a-377f005d10ce
+00:05:11.367 --> 00:05:15.800
+of state strategy and then you
+would go to that page.
+
+NOTE Confidence: 0.910351634025574
+
+a2b9b0b4-34db-4082-adf4-6d50a7f9c420
+00:05:15.800 --> 00:05:22.213
+I remember the client pushed
+back a little bit because they
+
+NOTE Confidence: 0.910351634025574
+
+8e93891a-281a-4705-ad5c-e50ae17c2f10
+00:05:22.213 --> 00:05:27.460
+felt it in the developed
+version. It appeared redundant
+
+NOTE Confidence: 0.900170922279358
+
+7692473d-c50c-496e-9a76-16cc714de5cd
+00:05:27.460 --> 00:05:32.520
+like. Here you have the page
+title 3A2A Core program blah
+
+NOTE Confidence: 0.900170922279358
+
+cd41b63f-57f7-44aa-9a96-d1520e12c05f
+00:05:32.520 --> 00:05:37.882
+blah blah and then also have it
+down here in the located in box.
+
+NOTE Confidence: 0.900170922279358
+
+842b662f-fbdc-4e72-8ebf-799664fbe60f
+00:05:37.882 --> 00:05:41.329
+A core program activities to
+implement blah blah blah.
+
+NOTE Confidence: 0.918910503387451
+
+d81a1a5e-d38d-4752-8c59-eef8d176131b
+00:05:41.360 --> 00:05:45.144
+So some people might feel that's
+redundant, but I think that's
+
+NOTE Confidence: 0.918910503387451
+
+416db2f2-d08e-4063-ae09-a23bdf519213
+00:05:45.144 --> 00:05:46.864
+how bread crumbs work anyway.
+
+NOTE Confidence: 0.751537978649139
+
+4ef0549b-0db5-4dac-9a76-030c7dbb50e1
+00:05:47.550 --> 00:05:50.598
+The title of the page so.
+
+NOTE Confidence: 0.892773687839508
+
+bd1d56b2-7832-4add-9ad5-265babf8d091
+00:05:51.820 --> 00:05:56.825
+That is that UM, and
+then I can show you the
+
+NOTE Confidence: 0.892773687839508
+
+79f725f3-690c-4211-bc48-c27894035bbe
+00:05:56.825 --> 00:06:00.465
+resources page since we
+were talking about that.
+
+NOTE Confidence: 0.788401544094086
+
+813a0268-f9bd-4777-9d32-5be984413bad
+00:06:04.450 --> 00:06:09.702
+I do recall while you're pulling
+that up, I mean 'cause This is.
+
+NOTE Confidence: 0.939841270446777
+
+60e6be13-8c17-47bb-950e-c5f4903c2168
+00:06:10.590 --> 00:06:17.113
+You know, it seems like a
+pretty like alternative way of
+
+NOTE Confidence: 0.939841270446777
+
+5244325b-a292-4b6b-8522-aacb9b50d084
+00:06:17.113 --> 00:06:18.892
+rendering bread crumbs.
+
+NOTE Confidence: 0.903615593910217
+
+4c697770-870c-4308-97d9-68aac6870b33
+00:06:19.420 --> 00:06:24.100
+Are there other instances where
+you run into that is like a
+
+NOTE Confidence: 0.903615593910217
+
+31c8cbc1-9629-4cb3-8557-80228b41a5fb
+00:06:24.100 --> 00:06:28.000
+where you gone a similar
+direction? Or maybe not similar
+
+NOTE Confidence: 0.903615593910217
+
+f29d6229-544a-4f05-b566-db214757c6d5
+00:06:28.000 --> 00:06:31.900
+but where you have gone in a
+direction that is.
+
+NOTE Confidence: 0.937559366226196
+
+15b16517-2455-493b-b66b-de2e35130c86
+00:06:32.490 --> 00:06:35.775
+Kind of noticeably different
+from a more like traditional
+
+NOTE Confidence: 0.937559366226196
+
+c1df0588-66f2-4247-8e99-9b2d63faea39
+00:06:35.775 --> 00:06:39.425
+presentation of bread crumbs,
+like what we see here on
+
+NOTE Confidence: 0.937559366226196
+
+1a9ea6a9-ac28-41f1-afe1-29e0affc1ecd
+00:06:39.425 --> 00:06:43.805
+resources. I don't think so. I
+think that was the only time
+
+NOTE Confidence: 0.937559366226196
+
+44fe4ab5-64bb-49b0-82b9-35d1127c3279
+00:06:43.805 --> 00:06:46.725
+where traditional bread crumbs
+or an absolute no.
+
+NOTE Confidence: 0.8802729845047
+
+da8c7060-1e3d-49d3-8740-5a9859fa38cc
+00:06:47.420 --> 00:06:53.062
+Um, in my previous job they were
+all. I mean they were sites with
+
+NOTE Confidence: 0.8802729845047
+
+253ebfc4-da59-4d86-afbd-c0d46af14b7c
+00:06:53.062 --> 00:06:55.883
+I don't know 5 to 6 pages.
+
+NOTE Confidence: 0.907134830951691
+
+072606f0-8cbf-4063-8971-1edca71f688a
+00:06:56.400 --> 00:07:00.848
+And, uh. Bread crumbs or
+appropriate there and they were
+
+NOTE Confidence: 0.907134830951691
+
+209a9512-e8b0-429f-8008-3dde682242de
+00:07:00.848 --> 00:07:04.214
+just they followed the branding
+guideline of the rest of the
+
+NOTE Confidence: 0.912589251995087
+
+4aa16092-a807-4d69-aeec-ba4b7b8fe37f
+00:07:04.214 --> 00:07:10.096
+site. Hum, hum, hum. So OK, we
+have resources. Let's see if I
+
+NOTE Confidence: 0.912589251995087
+
+abd4c346-9f3d-4ce2-bd34-26b4c431e4b5
+00:07:10.096 --> 00:07:14.326
+can remember how I designed
+this. This is the resources
+
+NOTE Confidence: 0.912589251995087
+
+610108ac-c7af-41c0-be78-5db662d330e2
+00:07:14.326 --> 00:07:19.825
+section and if we go into the
+training section we go and see
+
+NOTE Confidence: 0.912589251995087
+
+56d90264-3d5d-4678-b99b-6ce159f6ce21
+00:07:19.825 --> 00:07:24.055
+all the trainings that are
+available and then once you
+
+NOTE Confidence: 0.912589251995087
+
+ad54839f-aef1-486e-93d0-bd543075a99f
+00:07:24.055 --> 00:07:25.324
+click into one.
+
+NOTE Confidence: 0.922282874584198
+
+0ba39744-4279-4c32-b948-360e0fed43da
+00:07:26.460 --> 00:07:29.907
+Then you would see the
+Breadcrumb because you are
+
+NOTE Confidence: 0.922282874584198
+
+10e376af-d098-41f7-a81d-b9117a65ec58
+00:07:29.907 --> 00:07:32.971
+probably either going to
+navigate around within this
+
+NOTE Confidence: 0.922282874584198
+
+3a11ba85-b846-4193-9582-5342a148c7e5
+00:07:32.971 --> 00:07:37.950
+training or one level up you'd
+want to go back to either of
+
+NOTE Confidence: 0.922282874584198
+
+07ff7f15-f73e-467e-a15e-f6d7b4779e0a
+00:07:37.950 --> 00:07:42.163
+these pages back to training and
+jump to a different training.
+
+NOTE Confidence: 0.84159380197525
+
+9bce6a74-6ead-42ae-866f-738c367f2cf9
+00:07:42.830 --> 00:07:46.050
+So we tried that.
+
+NOTE Confidence: 0.882686793804169
+
+e747c49c-2f74-4ffb-891f-7bf164b9596a
+00:07:46.550 --> 00:07:51.659
+I'm sorry, could you go back to
+the OK? Yeah, you're on the
+
+NOTE Confidence: 0.882686793804169
+
+f396e801-00b3-4c13-bb25-d295684b1f98
+00:07:51.659 --> 00:07:52.838
+training page. Uhm?
+
+NOTE Confidence: 0.91335254907608
+
+9c265966-2508-4483-a86f-88982548fd06
+00:07:54.660 --> 00:07:59.160
+Any so how come you don't have
+bread crumbs on this page?
+
+NOTE Confidence: 0.909251809120178
+
+345cb02d-b485-4f92-b8ff-d5ce049728cd
+00:07:59.750 --> 00:08:04.150
+Because they wouldn't go, they
+what would they be? They would
+
+NOTE Confidence: 0.909251809120178
+
+76110720-e5d3-4f93-b752-34c17c1c9720
+00:08:04.150 --> 00:08:08.550
+just be like resources. Carrot
+training to the page I'm already
+
+NOTE Confidence: 0.909251809120178
+
+ec4b5a59-f662-4b85-a86d-7493419c4253
+00:08:08.550 --> 00:08:14.150
+on and I have resources as a
+link already up here. So in that
+
+NOTE Confidence: 0.909251809120178
+
+e4273cde-d07d-478f-99d9-2ea1d17c42d7
+00:08:14.150 --> 00:08:15.750
+case it seemed pretty
+
+NOTE Confidence: 0.903383731842041
+
+739808bf-1d89-436e-91ec-24c616e79d38
+00:08:15.750 --> 00:08:21.340
+repetitive. If it's helpful, I
+made this to kind of maybe
+
+NOTE Confidence: 0.903383731842041
+
+50b0a3a8-41dd-4fd0-82e8-804d6e3b10d6
+00:08:21.340 --> 00:08:23.515
+better illustrate the level of
+
+NOTE Confidence: 0.886674106121063
+
+c39086ff-7c1b-434b-a2ba-350674287dc9
+00:08:23.515 --> 00:08:28.096
+depth. So this is the whole
+section. The training landing
+
+NOTE Confidence: 0.886674106121063
+
+d8a42cdb-9983-4be1-b8fb-bf20d2b70dfc
+00:08:28.096 --> 00:08:32.320
+pages, um lives inside of the
+resources and the training items
+
+NOTE Confidence: 0.886674106121063
+
+d60767bf-7328-4dba-9004-8ec81af5e8fe
+00:08:32.320 --> 00:08:36.544
+live inside each of the training
+trainings. So the bread crumbs
+
+NOTE Confidence: 0.886674106121063
+
+31a05c55-7ecd-40c2-b006-11880aaadb56
+00:08:36.544 --> 00:08:41.152
+just helped us jump back to the
+main landing page where you
+
+NOTE Confidence: 0.886674106121063
+
+6dc4a61e-e28e-4e09-8a41-592196d23881
+00:08:41.152 --> 00:08:43.072
+could jump to a different
+
+NOTE Confidence: 0.907417774200439
+
+d145aba3-a962-49c1-b6b1-d8471c510a34
+00:08:43.072 --> 00:08:48.964
+training. OK, so so in this
+case, though, it only seemed to
+
+NOTE Confidence: 0.907417774200439
+
+e0b0e0d0-58e2-430e-9ad7-df392a02e6d2
+00:08:48.964 --> 00:08:53.932
+really add value to the page
+once you got to that third
+
+NOTE Confidence: 0.781481385231018
+
+6da18480-8d18-4b99-8770-5ac7979c1316
+00:08:53.932 --> 00:08:57.130
+level. Hi. Yeah.
+
+NOTE Confidence: 0.935786068439484
+
+f5f9ee41-2d76-483f-9b3b-17b1747c9846
+00:09:00.320 --> 00:09:02.100
+And I don't think.
+
+NOTE Confidence: 0.863089203834534
+
+d58d6d7b-6032-4f86-9aeb-7170df772d20
+00:09:03.450 --> 00:09:06.538
+We put them on.
+
+NOTE Confidence: 0.885266304016113
+
+95f621f2-3c2d-449a-9363-3a2227b6ea9f
+00:09:08.500 --> 00:09:11.940
+There's another
+page we designed.
+
+NOTE Confidence: 0.905206084251404
+
+2dda345a-5941-48ef-8bb4-c16e7040efc9
+00:09:13.510 --> 00:09:18.398
+I can find it. Uhm of what
+it looks like when you are
+
+NOTE Confidence: 0.905206084251404
+
+d8b138a5-2905-4fa1-be79-e1e79ff9a9a8
+00:09:18.398 --> 00:09:22.158
+looking at a resource and
+I don't think we put.
+
+NOTE Confidence: 0.867766380310059
+
+76cd391c-6e58-4635-bac0-f837785a9b7b
+00:09:23.330 --> 00:09:28.445
+Bread crumbs there no 'cause
+clearly you can just download it
+
+NOTE Confidence: 0.867766380310059
+
+e07ea0f0-09f0-400a-9c6e-6732a7261c44
+00:09:28.445 --> 00:09:33.095
+here, so this policy and
+guidance documents just a list
+
+NOTE Confidence: 0.867766380310059
+
+05b6ff9b-4dab-4545-bc14-ea73b62008c1
+00:09:33.095 --> 00:09:35.420
+of PDFs basically. OK so.
+
+NOTE Confidence: 0.468317717313766
+
+38b938c8-17c1-49b1-bac7-50cf2ff3f03d
+00:09:36.630 --> 00:09:38.180
+Gotcha.
+
+NOTE Confidence: 0.711727976799011
+
+7ca1e554-56ac-4e4b-a0ed-5bb680c4dc6b
+00:09:39.490 --> 00:09:43.155
+Um? What
+
+NOTE Confidence: 0.894118964672089
+
+da13e77c-7b1d-48de-bf16-0cfbd13b7605
+00:09:43.155 --> 00:09:50.593
+up? I might
+I can show you. I don't know
+
+NOTE Confidence: 0.894118964672089
+
+1569f3ad-c191-4adc-afc0-7858fa996fca
+00:09:50.593 --> 00:09:57.834
+how relevant it will be, but
+here is the old design of HHS
+
+NOTE Confidence: 0.0834426358342171
+
+3772ffc0-6e72-42fd-a6e2-95dec268f545
+00:09:57.834 --> 00:09:59.870
+Intranet. Um?
+
+NOTE Confidence: 0.899151027202606
+
+1a0f4296-06ad-460c-acc2-f996e2e1415b
+00:10:01.020 --> 00:10:03.875
+That had these breadcrumbs this
+
+NOTE Confidence: 0.692691802978516
+
+b6e47615-1a67-4407-9a6e-30746339f451
+00:10:03.875 --> 00:10:06.040
+style. Uh-huh
+
+NOTE Confidence: 0.780498862266541
+
+6de6655c-04fd-41a8-b653-a890d27eac3b
+00:10:07.230 --> 00:10:08.650
+And then.
+
+NOTE Confidence: 0.898604333400726
+
+71106c44-4dcc-4ae7-ad85-feeeeead1c35
+00:10:11.180 --> 00:10:17.732
+So in this case, was your going
+back to that question about like
+
+NOTE Confidence: 0.898604333400726
+
+ac9df383-9c21-4425-ae9e-f076a791d274
+00:10:17.732 --> 00:10:19.244
+when it's useful?
+
+NOTE Confidence: 0.896743893623352
+
+410c4aa3-d32d-415c-8d55-6fa3b183605a
+00:10:20.010 --> 00:10:23.550
+On Uiowa, it wasn't until the
+third level, but in this case,
+
+NOTE Confidence: 0.896743893623352
+
+63d7d838-7967-438a-84fe-36e2b7cb5115
+00:10:23.550 --> 00:10:27.385
+like you had it even sort of at
+a main navigation level, right?
+
+NOTE Confidence: 0.911386668682098
+
+d5adad97-a649-4da0-81f2-237f9fc28377
+00:10:28.090 --> 00:10:33.628
+Uh-huh I think I can't
+remember why, probably because
+
+NOTE Confidence: 0.911386668682098
+
+98ba1e46-ef09-44bd-b41a-fe4987db9b73
+00:10:33.628 --> 00:10:38.688
+it's most traditional. And um,
+when you're at that higher
+
+NOTE Confidence: 0.84844571352005
+
+b8ee2ff9-6a38-4134-8bf3-9a947bae1e60
+00:10:38.688 --> 00:10:45.160
+level. There's just more pages
+that you could get lost in.
+
+NOTE Confidence: 0.829575419425964
+
+c717eefd-2c47-4abb-8315-58f4769b52c2
+00:10:45.810 --> 00:10:51.750
+OK, it looks like I was
+playing around. This is left
+
+NOTE Confidence: 0.829575419425964
+
+7c434043-7cda-4f25-a189-37084d6bed6c
+00:10:51.750 --> 00:10:56.610
+hand navigation style ideas,
+so that's what these guys
+
+NOTE Confidence: 0.829575419425964
+
+75f45ef6-50ce-4e71-b026-ae353b227150
+00:10:56.610 --> 00:10:58.230
+are not hard.
+
+NOTE Confidence: 0.0929823368787766
+
+95ffe112-92da-4254-8826-80c30b6cd5d6
+00:11:00.290 --> 00:11:01.380
+Um?
+
+NOTE Confidence: 0.887468338012695
+
+f8acacbe-860b-493d-99cc-41a85a937a4a
+00:11:02.860 --> 00:11:08.250
+I know what you're talking the
+other day about Mobile.
+
+NOTE Confidence: 0.901300251483917
+
+01c000dc-ac3a-4645-93ff-41be51700b27
+00:11:08.250 --> 00:11:13.590
+Very interesting question. It
+looks like the way I I did this
+
+NOTE Confidence: 0.901300251483917
+
+7d90ac81-3722-48ef-a266-d9e46804eef0
+00:11:13.590 --> 00:11:19.375
+like over a year ago, so it
+looks like the way I was
+
+NOTE Confidence: 0.901300251483917
+
+d9d44004-e41b-4ff5-8c30-acb3613344dc
+00:11:19.375 --> 00:11:24.270
+thinking it would work. It's
+just that they would shrink but
+
+NOTE Confidence: 0.901300251483917
+
+e7be53bc-a0bc-40ae-91f9-5e9a3c83631b
+00:11:24.270 --> 00:11:26.050
+still function as links.
+
+NOTE Confidence: 0.833832800388336
+
+ed005fbf-c48f-44d1-8077-903aa75d5d74
+00:11:26.060 --> 00:11:30.559
+Could be worth testing, you
+know, like I don't know how
+
+NOTE Confidence: 0.833832800388336
+
+d728de1a-5bcd-442f-8c9f-24b52998c47b
+00:11:30.559 --> 00:11:35.467
+likely would be the fat finger
+that and are people still gonna
+
+NOTE Confidence: 0.914969801902771
+
+9e96c71b-ffb4-4418-bcf8-6f17a14b6019
+00:11:35.467 --> 00:11:40.934
+use that. What was your thought?
+Be around, you know if you got
+
+NOTE Confidence: 0.914969801902771
+
+4003eedc-276f-43d7-bcd1-3db97db837e3
+00:11:40.934 --> 00:11:44.828
+to another level down or there
+was longer content like what
+
+NOTE Confidence: 0.914969801902771
+
+5ea811f8-b278-41a6-aa63-21fc94001aef
+00:11:44.828 --> 00:11:48.014
+would happen to the bread crumbs
+in that case?
+
+NOTE Confidence: 0.919056475162506
+
+37b83f21-9f0d-48f8-a7bb-cad05e305285
+00:11:50.400 --> 00:11:56.252
+I don't know you have to play
+around with how to make it not
+
+NOTE Confidence: 0.919056475162506
+
+eb760da1-88a2-4955-a823-3cdf7b6810e8
+00:11:56.252 --> 00:12:00.014
+look ugly. It's difficult
+because they work on desktop
+
+NOTE Confidence: 0.919056475162506
+
+7e6a2cf7-3123-4f61-8861-cf88624b9029
+00:12:00.014 --> 00:12:03.776
+because they're not uh
+obtrusive. They are helpful. If
+
+NOTE Confidence: 0.919056475162506
+
+4b69a20b-972f-42fd-87e3-23d6fa3d4280
+00:12:03.776 --> 00:12:08.374
+you need them, but when it's on
+mobile everythings shrunk shrunk
+
+NOTE Confidence: 0.919056475162506
+
+73da465a-44c0-4692-a0bd-a8758a9c324d
+00:12:08.374 --> 00:12:13.808
+and um so there's not much room
+to go. I wonder if you.
+
+NOTE Confidence: 0.907647132873535
+
+7d25d9b9-de9d-4efa-ab8b-cc23976e4d0b
+00:12:14.520 --> 00:12:20.950
+Um? You might
+argue that your menu itself is,
+
+NOTE Confidence: 0.930123686790466
+
+a06a5265-dac3-42ba-b9e0-6a8e43dbea18
+00:12:20.950 --> 00:12:25.737
+uhm. Helpful enough that you
+don't need the bread crumbs.
+
+NOTE Confidence: 0.947225689888
+
+529e5bce-3a5a-484c-a30a-fa1cc4a30032
+00:12:27.440 --> 00:12:34.009
+Bye. Um?
+I wonder if you could hide them.
+
+NOTE Confidence: 0.928858876228333
+
+e6b2a864-c0f2-4b87-b5a2-9f19e1b486ae
+00:12:35.050 --> 00:12:39.470
+I'm not sure I have to do more
+research, see what other people
+
+NOTE Confidence: 0.907933354377747
+
+d465d2a3-ad3a-4443-a521-611be5971b5a
+00:12:39.470 --> 00:12:44.380
+are doing. Are there on that
+note? Are there either other
+
+NOTE Confidence: 0.907933354377747
+
+08cfa863-4c70-4c4b-8753-5a48be852d08
+00:12:44.380 --> 00:12:49.550
+sites or sources? Like if you
+had this question for examples
+
+NOTE Confidence: 0.923930168151855
+
+b9276c40-916d-4cee-9e11-39d9558c3ea4
+00:12:49.550 --> 00:12:54.290
+like. You know how to handle
+bread crumbs on small screen?
+
+NOTE Confidence: 0.923930168151855
+
+d405150b-f910-4275-96ce-085ff4bc8b7f
+00:12:54.290 --> 00:12:57.770
+Like Are there places that you
+look to for inspiration?
+
+NOTE Confidence: 0.871523022651672
+
+d1c2af97-d851-4564-921f-dff25dfe6826
+00:12:58.730 --> 00:13:03.100
+This folder right here. Websites
+for design reference. Uhm, I
+
+NOTE Confidence: 0.871523022651672
+
+5a0d3290-376e-4d43-bd28-6bbd6270b23d
+00:13:03.100 --> 00:13:07.470
+can't guarantee that. This is
+where I would start, uhm?
+
+NOTE Confidence: 0.945298910140991
+
+4467d1a6-3e6f-4dc5-8560-fd9e27daf3b1
+00:13:08.200 --> 00:13:11.918
+I can't guarantee that they
+would have the example that I'm
+
+NOTE Confidence: 0.945298910140991
+
+cc22d94e-adba-4717-a251-6f50b9bfdde1
+00:13:11.918 --> 00:13:12.932
+looking for, but.
+
+NOTE Confidence: 0.89123272895813
+
+54e5617d-1d10-4748-b3ff-aca291b7dea0
+00:13:13.590 --> 00:13:18.078
+These are the ones that I
+usually pull from. Sorry is that
+
+NOTE Confidence: 0.89123272895813
+
+feacf646-572a-4491-a8da-6b6c80aa0737
+00:13:18.078 --> 00:13:22.192
+something that comes up in
+Chrome? Just 'cause I don't. I
+
+NOTE Confidence: 0.89123272895813
+
+4a7229e2-d218-4be1-bbfa-10240dfbaf9c
+00:13:22.192 --> 00:13:24.810
+might. That might not pick up on
+
+NOTE Confidence: 0.881911277770996
+
+7629aa26-e474-4ff1-9fcb-a8b15bb78dfd
+00:13:24.810 --> 00:13:29.810
+the video. Oh yeah, it's um my
+bookmark folder. OK, is there
+
+NOTE Confidence: 0.881911277770996
+
+830b7708-dcb4-4937-84e9-4c41fb23e07b
+00:13:29.810 --> 00:13:34.898
+just like an example of some
+of the things you have in
+
+NOTE Confidence: 0.881911277770996
+
+344eebcf-9806-48fe-b0fa-e249d1b2e861
+00:13:34.898 --> 00:13:40.410
+there? Just 'cause I can't see
+them. Oh um, yes I will let
+
+NOTE Confidence: 0.881911277770996
+
+1b6036ad-d7ba-4bbb-85c3-9fadea30c625
+00:13:40.410 --> 00:13:44.650
+me. Maybe I can just share my
+whole screen then.
+
+NOTE Confidence: 0.764677941799164
+
+c5a61022-c245-4ec7-87db-da86a358b80d
+00:13:45.900 --> 00:13:48.640
+Just. Share
+
+NOTE Confidence: 0.386939704418182
+
+ab99befb-ba9d-4c0f-9a9c-68c38a3044c7
+00:13:49.590 --> 00:13:52.830
+Screen one. OK.
+
+NOTE Confidence: 0.706624388694763
+
+c0f5adaa-41cb-4b25-81ab-4653bfc8903b
+00:13:53.430 --> 00:13:56.586
+Oh yeah, secret
+
+NOTE Confidence: 0.918885231018066
+
+14b12774-7ead-4369-9bf7-98b31bcd81bb
+00:13:56.586 --> 00:14:01.170
+info. So Center for American
+Progress in whatever I used to
+
+NOTE Confidence: 0.918885231018066
+
+87387f5f-6b62-4c15-b1a5-437a82fea10d
+00:14:01.170 --> 00:14:05.154
+work there, so I'm familiar with
+what they're doing. I love Pew,
+
+NOTE Confidence: 0.918885231018066
+
+526b39cf-fe8e-450a-a7da-a0f57bad8b83
+00:14:05.154 --> 00:14:09.802
+so I have both of those guys,
+and then I think there's a whole
+
+NOTE Confidence: 0.918885231018066
+
+cc8876a5-2231-4da2-a8aa-96bb1a8dea1f
+00:14:09.802 --> 00:14:14.118
+bunch of these I collected when
+I was on that GHSC project. Just
+
+NOTE Confidence: 0.918885231018066
+
+f3d202fb-6700-4e59-9428-938b72634f0f
+00:14:14.118 --> 00:14:15.778
+trying to grab under government
+
+NOTE Confidence: 0.810432076454163
+
+a11d1677-a580-433b-8778-35bbb8d92bb8
+00:14:15.778 --> 00:14:22.300
+sites. Um, other things with a
+similar mood, you know, like?
+
+NOTE Confidence: 0.506057977676392
+
+e51f97f2-f655-4256-a3b9-78f0e0928de0
+00:14:22.300 --> 00:14:22.940
+Channel
+
+NOTE Confidence: 0.488216996192932
+
+66ee431c-34ca-475f-a143-e8f5f95dd45d
+00:14:24.870 --> 00:14:25.470
+OK.
+
+NOTE Confidence: 0.691203594207764
+
+5844b28e-453b-4d83-a16c-4f534cf7f4e0
+00:14:26.580 --> 00:14:29.760
+Cool are there uhm?
+
+NOTE Confidence: 0.91158652305603
+
+97781d1e-6e95-47ce-b9b6-b9687599eae6
+00:14:30.550 --> 00:14:35.730
+Do you typically just kind of go
+to other sites like this to see
+
+NOTE Confidence: 0.91158652305603
+
+5790c202-3b95-40db-bd6a-887521987a57
+00:14:35.730 --> 00:14:37.950
+what they're doing? Or are there
+
+NOTE Confidence: 0.920903861522675
+
+6570fd61-1a5e-413b-8f7b-a7a5e251f348
+00:14:37.950 --> 00:14:42.974
+any um? Any other sort of I?
+I guess what you might call
+
+NOTE Confidence: 0.920903861522675
+
+2f012cb9-e867-40d6-aa87-643d0ac7e0c5
+00:14:42.974 --> 00:14:46.714
+like expert sources on like
+you know, here's here's how
+
+NOTE Confidence: 0.920903861522675
+
+7b630d86-5aa9-4a22-bf17-027e90b078e9
+00:14:46.714 --> 00:14:50.080
+to do breadcrumbs versus
+just looking at examples of
+
+NOTE Confidence: 0.920903861522675
+
+fe44560a-2f22-4c0b-85cc-e611dcdec123
+00:14:50.080 --> 00:14:51.950
+how people have done it.
+
+NOTE Confidence: 0.846743285655975
+
+d7212a1c-9bcd-4ea3-84c9-b3de21e97993
+00:14:53.290 --> 00:14:59.746
+Um, that's a good question. I
+feel like there's, uh, the user
+
+NOTE Confidence: 0.846743285655975
+
+cc1b6a03-c9c6-433e-a77f-5848a9bf2c66
+00:14:59.746 --> 00:15:02.436
+interface database you IDB dot
+
+NOTE Confidence: 0.916518211364746
+
+0ecae074-81e4-44eb-b12b-147918da0e25
+00:15:02.436 --> 00:15:07.640
+IO. I have gone there before.
+Not recently though, and let's
+
+NOTE Confidence: 0.916518211364746
+
+63d9c11a-1fa3-4c26-a19c-4a4342d2f3a0
+00:15:07.640 --> 00:15:10.352
+see I know there's one more.
+
+NOTE Confidence: 0.769770443439484
+
+83e69ed1-b47d-4baf-926c-6fbeb5ee7204
+00:15:11.410 --> 00:15:14.956
+Maybe it's
+
+NOTE Confidence: 0.599591374397278
+
+ba717353-7deb-4eb3-9b37-cd9d0509faf7
+00:15:14.956 --> 00:15:17.950
+uipatterns.com. OK.
+
+NOTE Confidence: 0.792668044567108
+
+eb0f3697-7003-4332-b3ca-d23982bbfe6f
+00:15:19.260 --> 00:15:23.204
+I think that might
+
+NOTE Confidence: 0.802044928073883
+
+4f3a2010-4cfc-46e2-874d-08c4a7c00abb
+00:15:23.204 --> 00:15:26.806
+be. Well, the ones I
+
+NOTE Confidence: 0.891665875911713
+
+c7426f8d-ddba-45ce-bcce-c00c784cbc28
+00:15:26.806 --> 00:15:32.243
+have. OK, the website that we
+shared a little bit ago. That's
+
+NOTE Confidence: 0.891665875911713
+
+83498b19-58e0-443e-9be6-1560f5a2b5e2
+00:15:32.243 --> 00:15:36.473
+like UX best practices like.
+Finally, there's a website that
+
+NOTE Confidence: 0.891665875911713
+
+2dc28875-995b-40ca-8e2b-d76e3c9ec8db
+00:15:36.473 --> 00:15:41.549
+is cold waiting. All the best
+practices which I can search for
+
+NOTE Confidence: 0.891665875911713
+
+89408b5e-b1c2-4144-9f0d-b4b2d916fe2b
+00:15:41.549 --> 00:15:46.202
+you search up sorry, OK, yeah
+that would. That would be
+
+NOTE Confidence: 0.838037252426147
+
+e6924dfb-8145-4028-b038-251daa95c057
+00:15:46.202 --> 00:15:49.494
+helpful. 'cause it's just kind
+of Yeah, part of.
+
+NOTE Confidence: 0.867252051830292
+
+b4ddc487-6427-403e-b6f9-4b272b4b161e
+00:15:50.420 --> 00:15:53.696
+Part of the process that were
+kind of thinking through as well
+
+NOTE Confidence: 0.867252051830292
+
+5be1513b-a0b7-4f94-a1af-d5be3a2f75b8
+00:15:53.696 --> 00:15:55.607
+is like what you know, what are
+
+NOTE Confidence: 0.869719326496124
+
+64002bfb-8060-445e-b4c3-55a754d28f6a
+00:15:55.607 --> 00:16:00.350
+those other? Sources that we
+want to kind of bring in as
+
+NOTE Confidence: 0.869719326496124
+
+d3de64c9-e84f-437d-af20-ba6b4564754e
+00:16:00.350 --> 00:16:02.516
+we're defining what it should be
+
+NOTE Confidence: 0.0382057912647724
+
+3f0e391a-35d0-41bf-b60e-cfe763b9ceb5
+00:16:02.516 --> 00:16:05.550
+within USWBS. Um?
+
+NOTE Confidence: 0.897347748279572
+
+0db002dc-5515-478a-b446-263913eaecbb
+00:16:06.290 --> 00:16:12.352
+Let me just see if there was
+anything else. Oh, uh, me any? I
+
+NOTE Confidence: 0.897347748279572
+
+8725cfa6-5433-467d-94d1-04835deb819e
+00:16:12.352 --> 00:16:16.682
+know we're just about up on
+time, but anything around
+
+NOTE Confidence: 0.904340088367462
+
+69eeff9f-3bb3-4cae-a31c-266754571a7f
+00:16:16.682 --> 00:16:20.800
+specific like. Challenges with
+implementation like I know, so
+
+NOTE Confidence: 0.904340088367462
+
+f6e97580-5a7d-41ee-8b6d-2c07eeb5e462
+00:16:20.800 --> 00:16:23.080
+maybe you didn't get to that
+
+NOTE Confidence: 0.921653270721436
+
+254ee76f-d9a7-47ee-ab0e-cdb6fe6abca5
+00:16:23.080 --> 00:16:27.982
+with HHS. And then I guess you
+did go through that with the
+
+NOTE Confidence: 0.921653270721436
+
+0806e76e-dbb4-40f6-8d5b-75f933bd2165
+00:16:27.982 --> 00:16:31.726
+yellow, but like anything where
+it's like OK, well you know you
+
+NOTE Confidence: 0.921653270721436
+
+8151012c-3b5d-4d77-b16e-699877d8edd7
+00:16:31.726 --> 00:16:35.158
+have this in your breadcrumb
+mock up, but you know there's
+
+NOTE Confidence: 0.921653270721436
+
+46aac113-8de3-4778-b5cf-9c62bc18ce69
+00:16:35.158 --> 00:16:38.278
+this problem because of blah
+blah blah like anything like
+
+NOTE Confidence: 0.921653270721436
+
+b7fb2d7e-42d4-4542-998d-39ab4a422c2e
+00:16:38.278 --> 00:16:39.838
+that you ran into with
+
+NOTE Confidence: 0.60632199048996
+
+50cbeeef-bfef-4a2d-a9e9-9a5978a22a05
+00:16:39.838 --> 00:16:43.970
+development.
+I
+
+NOTE Confidence: 0.928780794143677
+
+2dbe4b86-e932-4a77-b3cc-a12892fd79e4
+00:16:43.970 --> 00:16:49.305
+don't. I
+don't think anything relevant.
+
+NOTE Confidence: 0.928780794143677
+
+7d5f1fcb-3259-495b-bc66-01c700274a81
+00:16:49.305 --> 00:16:53.034
+Uhm, I remember at my last job
+we did recruitment mark,
+
+NOTE Confidence: 0.928780794143677
+
+0d668b67-906d-4dd4-aa4c-bb340f371cac
+00:16:53.034 --> 00:16:56.763
+campaign advertising and so we
+had a lot of websites where
+
+NOTE Confidence: 0.928780794143677
+
+f43d50e1-87be-495f-aad5-9a596dd12d02
+00:16:56.763 --> 00:17:01.509
+there was a search function you
+type in. Oh, I want a job doing
+
+NOTE Confidence: 0.928780794143677
+
+bb6dd7ca-8f1f-4efa-8696-b7aaaaa865e8
+00:17:01.509 --> 00:17:06.255
+blah blah blah and you end up on
+a page with all these search
+
+NOTE Confidence: 0.928780794143677
+
+ed50a134-fe8b-47dd-8de4-5c984a5e82f0
+00:17:06.255 --> 00:17:09.984
+results. And then once you
+clicked inside one of the jobs
+
+NOTE Confidence: 0.928780794143677
+
+a653f295-81d5-496b-91b2-2c9535d5ecf5
+00:17:09.984 --> 00:17:14.052
+they didn't want us to include
+bread crumbs there because of a
+
+NOTE Confidence: 0.360010921955109
+
+b07ea3a5-3770-49fd-bae7-87505a502256
+00:17:14.052 --> 00:17:16.580
+software reason. But
+
+NOTE Confidence: 0.900290131568909
+
+e4c3f194-0fb8-47b1-8a02-cc9f50195202
+00:17:17.130 --> 00:17:20.602
+I think we found out like just a
+text link that's like back to
+
+NOTE Confidence: 0.900290131568909
+
+23e25369-b44f-4dd5-afdb-ba2fb2cc5906
+00:17:20.602 --> 00:17:22.090
+your results or something. So a
+
+NOTE Confidence: 0.313847899436951
+
+c2c8e4d0-2d5a-4cbc-8bc1-df290daf282c
+00:17:22.090 --> 00:17:26.000
+way around it. OK.
+
+NOTE Confidence: 0.92278665304184
+
+28b0a0f6-fd42-4b70-a431-66327e2ab7ae
+00:17:26.000 --> 00:17:28.086
+No, not nothing is
+coming to mind.
+
+NOTE Confidence: 0.671306550502777
+
+00b88cae-621c-443f-b0f0-c2da27217e6a
+00:17:29.580 --> 00:17:30.310
+OK.
+
+NOTE Confidence: 0.883034408092499
+
+92ae4315-dd35-4308-8b4c-40ff0340993d
+00:17:33.530 --> 00:17:38.483
+Cool um check really quick.
+If we did use some on this I
+
+NOTE Confidence: 0.883034408092499
+
+670262b8-3d9b-491a-8706-cb0c4d6cf74e
+00:17:38.483 --> 00:17:41.912
+don't remember, but I will
+just check really quick.
+
+NOTE Confidence: 0.77376252412796
+
+a11220c3-8fa6-4c6c-9aaa-a5025241a7d0
+00:17:43.380 --> 00:17:50.552
+Uhm, I was that a GHC
+or something else agency, yeah?
+
+NOTE Confidence: 0.876587986946106
+
+5f042cb9-fc29-4893-85b5-af52593254d9
+00:17:51.080 --> 00:17:55.890
+Doesn't look like we use them,
+so not helpful. OK, OK uhm. I
+
+NOTE Confidence: 0.876587986946106
+
+d9947e4d-0207-4a1d-9307-ae1cdf45037a
+00:17:55.890 --> 00:18:01.070
+mean I know that one is going
+back a while, but did I mean
+
+NOTE Confidence: 0.876587986946106
+
+83d6c932-a29a-4f3e-a68f-13d3ab0cdf77
+00:18:01.070 --> 00:18:04.400
+any recollection of like
+thinking or talking about him
+
+NOTE Confidence: 0.876587986946106
+
+b4362fcf-db26-426d-84f6-26423e56ee5e
+00:18:04.400 --> 00:18:09.210
+and then just ending up not
+doing it? Or is it maybe just
+
+NOTE Confidence: 0.876587986946106
+
+2592feb4-e88d-476c-8bee-ebdd1f0bbc89
+00:18:09.210 --> 00:18:11.430
+not relevant or too long ago?
+
+NOTE Confidence: 0.898517489433289
+
+1842ea25-22cf-4888-8df7-6480bac7c97a
+00:18:12.640 --> 00:18:17.658
+Good question? Uh, I think they
+have a Mega Man, not a mega
+
+NOTE Confidence: 0.898517489433289
+
+3c52d7d0-33f9-4ae0-b85a-86abfbaaf520
+00:18:17.658 --> 00:18:22.676
+menu, but you can basically get
+to every page on the site with
+
+NOTE Confidence: 0.898517489433289
+
+4ab4218c-49b1-46d4-a49e-5a62cbea1c8e
+00:18:22.676 --> 00:18:24.992
+the drop downs along the top.
+
+NOTE Confidence: 0.89919775724411
+
+64ac2fa4-e961-4049-a144-03dc5f0154eb
+00:18:25.560 --> 00:18:30.675
+So you have that at your
+fingertips and then just right
+
+NOTE Confidence: 0.89919775724411
+
+cc5e6dbb-3d16-4483-85eb-7545ba9d9407
+00:18:30.675 --> 00:18:33.000
+hand column we included for.
+
+NOTE Confidence: 0.889761567115784
+
+83af105e-c59e-46b5-8054-ce0c8d279f63
+00:18:33.840 --> 00:18:39.627
+Other options for navigation
+links, but that's all I
+
+NOTE Confidence: 0.66008186340332
+
+c0a56772-f350-4c3e-b344-0cd533e6fc5e
+00:18:39.627 --> 00:18:41.580
+remember. OK.
+
+NOTE Confidence: 0.858674645423889
+
+c1f667a5-07fa-442e-9cd2-5ddd1d4e41cf
+00:18:42.590 --> 00:18:47.440
+Cool, yeah, I'll probably go,
+just curious. Maybe go check
+
+NOTE Confidence: 0.858674645423889
+
+e8a28422-cbae-4d6d-82aa-07f5a1cba340
+00:18:47.440 --> 00:18:50.350
+out. Check out that live site.
+
+NOTE Confidence: 0.77394562959671
+
+eb123eae-4c07-48f2-a311-a3ecf8429085
+00:18:51.250 --> 00:18:55.058
+For reference, OK, uhm.
+
+NOTE Confidence: 0.941470742225647
+
+4b40c087-deab-4617-9f72-8f0280e075a8
+00:18:57.280 --> 00:19:00.892
+Anything else, I guess the only
+other thing I just kinda curious
+
+NOTE Confidence: 0.941470742225647
+
+8a1d5a50-e7bd-4a6d-8b7c-88a52e5f2a2c
+00:19:00.892 --> 00:19:02.096
+about, I mean visually.
+
+NOTE Confidence: 0.0687043815851212
+
+c937d223-d632-4425-8ed9-f7b9fd08ff5c
+00:19:02.670 --> 00:19:03.620
+Um?
+
+NOTE Confidence: 0.907337248325348
+
+297e1492-e389-4ada-bc05-2ed4958b27b6
+00:19:05.720 --> 00:19:07.328
+Are there like?
+
+NOTE Confidence: 0.924025475978851
+
+d303f243-33e1-4781-962a-0c496d773e8b
+00:19:07.930 --> 00:19:12.394
+Are you typically in situation
+where in terms of like the the
+
+NOTE Confidence: 0.924025475978851
+
+18cfb36e-1324-4598-9973-cd1603053108
+00:19:12.394 --> 00:19:15.370
+style, say the visual style
+around the breadcrumb?
+
+NOTE Confidence: 0.89939147233963
+
+f37f6e2d-a135-4fb8-9717-382d07612ff0
+00:19:16.000 --> 00:19:20.580
+Like is it already kind of
+determined? Maybe because of
+
+NOTE Confidence: 0.89939147233963
+
+29d4eca1-ee06-4a81-aa46-494bd4ebf956
+00:19:20.580 --> 00:19:22.870
+like the larger site or?
+
+NOTE Confidence: 0.922125101089478
+
+5c7d6645-4db6-49f8-9fbe-caed252c26a4
+00:19:23.770 --> 00:19:27.039
+Uhm, you know when you
+have flexibility.
+
+NOTE Confidence: 0.806122720241547
+
+927ff773-b076-496c-a9ab-b311177c1134
+00:19:28.210 --> 00:19:31.066
+Uh, say to define that, uhm?
+
+NOTE Confidence: 0.927206337451935
+
+34207a80-2666-40df-844c-276a208e4a62
+00:19:31.760 --> 00:19:34.515
+What are your thoughts around
+
+NOTE Confidence: 0.885069847106934
+
+c5e2bd1e-6a22-4b22-9c03-28c359a2a73a
+00:19:34.515 --> 00:19:40.140
+like? You know what do you use
+for, say, the different
+
+NOTE Confidence: 0.885069847106934
+
+32914321-6c17-4566-b750-19d64c85c89c
+00:19:40.140 --> 00:19:45.035
+separators or how? How you would
+style the linked parts versus
+
+NOTE Confidence: 0.885069847106934
+
+03c83a06-69da-4ef9-bf57-ad3451e53f38
+00:19:45.035 --> 00:19:48.595
+the unlinked pages and things
+like that or.
+
+NOTE Confidence: 0.916114926338196
+
+9f16f171-418d-40fc-a632-5d99be182aca
+00:19:49.420 --> 00:19:52.270
+I don't know their particular
+like preferences you have or
+
+NOTE Confidence: 0.916114926338196
+
+0e648945-540b-4fb7-ab02-85059a6ba8df
+00:19:52.270 --> 00:19:55.975
+sort of go to approaches in
+terms of like how to style them.
+
+NOTE Confidence: 0.916114926338196
+
+105ef880-e89e-4e2d-b4ff-f238126d4dc8
+00:19:55.975 --> 00:19:57.685
+Or does it really just depend
+
+NOTE Confidence: 0.878288686275482
+
+772f791d-43ba-43f7-966d-1047a51b4cf0
+00:19:57.685 --> 00:20:03.780
+on? The project and like sort
+of the constraints around, uhm,
+
+NOTE Confidence: 0.878288686275482
+
+4d1451db-1669-4230-b23d-9a88ae72bb8b
+00:20:03.780 --> 00:20:10.020
+I think my approach to designing
+them in the past was not doing
+
+NOTE Confidence: 0.878288686275482
+
+cf513d90-70a0-45e3-bb98-cf72606277d0
+00:20:10.020 --> 00:20:15.780
+them in wireframes, but like in
+the HHS example. Uhm, just using
+
+NOTE Confidence: 0.878288686275482
+
+1a13aad6-d7ab-4be1-b8b1-3c871fd6a565
+00:20:15.780 --> 00:20:20.580
+what spend defined in the
+regular branch or the design
+
+NOTE Confidence: 0.878288686275482
+
+f8fb32b9-e1f4-40a2-8e7e-a705387e9e39
+00:20:20.580 --> 00:20:25.380
+system. Usually there's enough
+colors and link styles to get
+
+NOTE Confidence: 0.878288686275482
+
+138b3c41-f4e4-48ac-ab3f-600891528fad
+00:20:25.380 --> 00:20:28.740
+you what you need. I think I
+
+NOTE Confidence: 0.905864119529724
+
+0fae96a5-c831-4362-bbf1-0fb7ac52d867
+00:20:28.740 --> 00:20:33.232
+think. I mean, it seems
+irrelevant, but for HHS the
+
+NOTE Confidence: 0.905864119529724
+
+25220e85-cc34-4ede-8307-0eedb40f98e6
+00:20:33.232 --> 00:20:38.050
+original design had like carrots
+that were filled in and then
+
+NOTE Confidence: 0.905864119529724
+
+f0b9d733-c637-43f8-b5f6-178add0756e5
+00:20:38.050 --> 00:20:41.116
+when I redesigned them I used to
+
+NOTE Confidence: 0.841918885707855
+
+fbb20334-ac56-489b-acb6-838aa300e617
+00:20:41.116 --> 00:20:45.334
+slash instead. Probably just
+'cause I thought it looked
+
+NOTE Confidence: 0.912428915500641
+
+fea3cb55-c9e9-4956-a230-7bee6c238951
+00:20:45.334 --> 00:20:50.681
+nicer, uhm? But yeah, that was
+just using the design system.
+
+NOTE Confidence: 0.912428915500641
+
+fa524c12-3c47-4eff-9708-a4bc5b0c2b28
+00:20:50.681 --> 00:20:56.128
+Changing out the font. Awesome
+link. I think a pet peeve for me
+
+NOTE Confidence: 0.912428915500641
+
+04e2e0bb-c836-48d4-8b19-0efe541bc5e7
+00:20:56.128 --> 00:21:00.318
+on bread crumbs would be making
+sure there's enough space
+
+NOTE Confidence: 0.912428915500641
+
+691a91be-f5a1-45b5-bd14-63e2092cc92c
+00:21:00.318 --> 00:21:02.832
+between each one so it's clear.
+
+NOTE Confidence: 0.816718399524689
+
+a10d676f-7d1a-460f-8323-2627948a0644
+00:21:03.460 --> 00:21:09.040
+Uhm, you know where the carrot
+is versus where is the page
+
+NOTE Confidence: 0.926178514957428
+
+1556de66-43ba-4c2e-9305-bfe231ee56b7
+00:21:09.040 --> 00:21:12.430
+title? OK. So is that something?
+
+NOTE Confidence: 0.921958863735199
+
+424ebea0-3610-4116-b6d2-6e96c5ec7d92
+00:21:13.620 --> 00:21:15.270
+That's something you'd want to
+
+NOTE Confidence: 0.928192734718323
+
+c4b52ccd-8dcd-42db-92b4-6018da83a1b9
+00:21:15.270 --> 00:21:20.696
+have. Uh, control over like
+within a design system.
+
+NOTE Confidence: 0.914956331253052
+
+f4e9990b-faf0-4c39-b326-709f1d635d7e
+00:21:22.300 --> 00:21:27.850
+Uh, maybe I definitely wanted to
+be consistent throughout the
+
+NOTE Confidence: 0.914956331253052
+
+d8db1db0-31a9-44fa-b073-db29a9766e02
+00:21:27.850 --> 00:21:30.625
+site and between each page
+
+NOTE Confidence: 0.887792527675629
+
+831fcf74-7f1e-402d-bbe0-efb825c50066
+00:21:30.625 --> 00:21:33.198
+title. Hum. And I wonder if.
+
+NOTE Confidence: 0.923857927322388
+
+9ec868b3-a63c-4a57-9c2a-b65c5558040c
+00:21:33.910 --> 00:21:38.134
+It it should follow the spacing
+guidelines that you used to
+
+NOTE Confidence: 0.923857927322388
+
+b091edb9-59b6-408d-8081-bb4ed6dc100b
+00:21:38.134 --> 00:21:41.590
+determine the spacings and
+everything else on the site.
+
+NOTE Confidence: 0.763967216014862
+
+97e2631c-891a-41cc-b071-8aef51dbbdd9
+00:21:42.720 --> 00:21:47.230
+OK.
+Gotcha.
+
+NOTE Confidence: 0.888429760932922
+
+e803bf8f-00ca-41a0-9c8e-fb245a398b2c
+00:21:49.070 --> 00:21:53.113
+OK, I guess I'm just wondering.
+Yeah, I mean not. Not that you
+
+NOTE Confidence: 0.928896486759186
+
+dbfc8305-b42c-41dc-a8dc-cff51f896daf
+00:21:53.113 --> 00:21:58.564
+would have a. Say like 2 final
+control, but I'm just thinking
+
+NOTE Confidence: 0.928896486759186
+
+ce0e2ffc-edab-4279-b291-78899f48a3c2
+00:21:58.564 --> 00:22:00.308
+along the lines of.
+
+NOTE Confidence: 0.807578504085541
+
+bb117abd-9734-4f97-a63c-24aeca1d0872
+00:22:00.850 --> 00:22:02.569
+Things like um.
+
+NOTE Confidence: 0.890891075134277
+
+df05daf6-a83f-4423-ba4e-5d0f8ad07865
+00:22:03.370 --> 00:22:08.984
+What is it like like Gmail? Not
+sure if you use like the web
+
+NOTE Confidence: 0.890891075134277
+
+d1379ef3-863b-4f3f-b035-9c6c3b10d4a1
+00:22:08.984 --> 00:22:14.197
+client in Gmail at all, but uh,
+maybe having like say 3 settings
+
+NOTE Confidence: 0.890891075134277
+
+c8ca0705-23c4-4a7a-bf7d-1f3dbe29068a
+00:22:14.197 --> 00:22:18.207
+between sort of a comfortable
+amount of spacing or more
+
+NOTE Confidence: 0.890891075134277
+
+6e3cab09-ef69-44ca-a32c-5de7467082dd
+00:22:18.207 --> 00:22:19.410
+generous or tighter.
+
+NOTE Confidence: 0.889567971229553
+
+d1ab6869-c509-41f3-a7eb-195a34548517
+00:22:19.940 --> 00:22:26.143
+Um? So that you have a little
+bit of you can kind of tweak
+
+NOTE Confidence: 0.889567971229553
+
+4bd40856-70e5-4a5d-b3b7-5e15dc449baa
+00:22:26.143 --> 00:22:29.753
+that and maybe maybe like if you
+are designing across
+
+NOTE Confidence: 0.889567971229553
+
+a2daa277-0c47-4eb6-aed0-606f05971a99
+00:22:29.753 --> 00:22:34.085
+breakpoints, like maybe it kind
+of spaces out a little bit on
+
+NOTE Confidence: 0.889567971229553
+
+45ea2b30-14f3-4ab0-b26e-e6711af8fd3c
+00:22:34.085 --> 00:22:37.695
+desktop and then like tightens
+up on smaller breakpoints or
+
+NOTE Confidence: 0.889567971229553
+
+0f0d3086-985d-47ba-a9ab-8d1e3387f99c
+00:22:37.695 --> 00:22:38.778
+something like that.
+
+NOTE Confidence: 0.937557995319366
+
+0d598d93-de0a-4113-be7a-bfff3d60e47b
+00:22:38.780 --> 00:22:40.664
+I like that I like having
+
+NOTE Confidence: 0.891756296157837
+
+c8a26154-6783-42c1-b00f-f44bcb51ec8c
+00:22:40.664 --> 00:22:46.584
+options. And having it at least
+making a defining how the least
+
+NOTE Confidence: 0.891756296157837
+
+beea23d1-f4f5-41e8-9372-c239e9d42d09
+00:22:46.584 --> 00:22:51.578
+amount of space is acceptable,
+like they should never be more
+
+NOTE Confidence: 0.891756296157837
+
+a47101b8-02bd-44ae-8b9d-9fe8140f857e
+00:22:51.578 --> 00:22:56.572
+close than this, but it's OK.
+They're anywhere in this range
+
+NOTE Confidence: 0.891756296157837
+
+6f227ecf-5d18-443c-86bf-3287befc635e
+00:22:56.572 --> 00:22:59.296
+that sounds I'm on board with
+
+NOTE Confidence: 0.513729870319366
+
+27e8366a-0c45-47c2-87d9-22a77b5cf070
+00:22:59.296 --> 00:23:02.860
+that, OK. Cool um?
+
+NOTE Confidence: 0.898927390575409
+
+684a9e84-2a88-490c-92c3-fdde5f4fb85e
+00:23:03.400 --> 00:23:08.845
+OK, uh, well I'm gonna stop
+the recording here, so just
+
+NOTE Confidence: 0.898927390575409
+
+3a490614-8de2-40b7-badc-a60307435ed3
+00:23:08.845 --> 00:23:14.290
+give me 1 second. Thank you
+for your feedback on this.
+
+NOTE Confidence: 0.898927390575409
+
+4b35b7c4-9ab7-4143-9368-90e426af7058
+00:23:14.290 --> 00:23:15.775
+Sure stop recording.
+
