@@ -39,8 +39,9 @@ Interview:
 * only added value on third level
 * what if there was longer content? maybe don’t need them on mobile?
 * references for inspiration
-  * [uidb.io](uidb.io)
+  * [checklist.design](checklist.design)
   * [ui-patterns.com](ui-patterns.com)
+  * [collectui.com](collectui.com)
 * pet peeve: space between each one
     * want it to be consistent, spacing
     * like having options (for levels of spacing)
@@ -56,6 +57,7 @@ Interview:
 * "if your breadcrumbs are difficult for your developer to build, maybe you’re being a little unreasonable"
 * "such a small part of the design, most effort shouldn’t go there"
 
+[Full transcript (.vtt)](interview-transcripts/breadcrumbs-tc.vtt)
 
 ## PG (developer)
 * Breadcrumbs "helps you understand where you are within pages."
