@@ -39,9 +39,9 @@ Interview:
 * only added value on third level
 * what if there was longer content? maybe don’t need them on mobile?
 * references for inspiration
-  * [checklist.design](checklist.design)
-  * [ui-patterns.com](ui-patterns.com)
-  * [collectui.com](collectui.com)
+  * [checklist.design](https://www.checklist.design/)
+  * [ui-patterns.com](https://ui-patterns.com/)
+  * [collectui.com](http://collectui.com/designs)
 * pet peeve: space between each one
     * want it to be consistent, spacing
     * like having options (for levels of spacing)
