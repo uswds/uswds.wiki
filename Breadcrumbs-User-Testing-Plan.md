@@ -27,4 +27,4 @@ You're shopping online for a gift for a close friend.
 1. What section of the website are you in now?
 2. How would you get to the main page of this section?
 3. Can you show how you would get to original page using the main navigation?
-4. Is there anything you have seen or can think that would make it easier
+4. Is there anything you have seen or can think that would make it easier to know what section you're in and how to navigate through that section?
