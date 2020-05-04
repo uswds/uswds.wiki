@@ -23,6 +23,7 @@ As part of the continuous improvement of the system, the team is developing a pr
 For the initial round of interviews:
 * 3 designers
 * 2 developers
+* 1 content strategist
 
 # Timeline
 * Research activities for these methods will be completed by the end of the current sprint, ending 5/1.
