@@ -45,6 +45,24 @@ Path-based,	These show the actual steps the user took to get to the current page
 ### [WebAIM Screenreader Survey](https://webaim.org/projects/screenreadersurvey5/#breadcrumb)
 From the latest survey that includes data on breadcrumbs, participants preferred the typical ordered/unordered list markup over next and plain-text options for a total of 38%. Between ordered and unordered, ordered had 27% while unordered had 11%.
 
+### [Schema.org BreadcrumbList](https://schema.org/BreadcrumbList)
+
+>A set of links that can help a user understand and navigate a website hierarchy.
+>A BreadcrumbList is an ItemList consisting of a chain of linked Web pages, typically described using at least their URL and their name, and typically ending with the current page.
+
+* Use Ordered List for markup because the "position" property (an integer) is used to describe the order.
+
+```
+<ol>
+  <li>
+    <a href="https://example.com/dresses">Dresses</a>
+  </li>
+  <li>
+    <a href="https://example.com/dresses/real">Real Dresses</a>
+  </li>
+</ol>
+```
+
 ## Summary
 
 ### Identify
