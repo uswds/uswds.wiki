@@ -24,7 +24,7 @@
 * Most common separators:
   * Dot, colon, slash, double-slash
 
-[Full transcript](#)
+[Full transcript (.vtt)](interview-transcripts/breadcrumbs-bb.vtt)
 
 ## KC (designer)
 Initial chat convo:
@@ -46,7 +46,7 @@ Interview:
     * like having options (for levels of spacing)
     * "never more close than this” (least amount of space)
 
-[Full transcript](#)
+[Full transcript (.vtt)](interview-transcripts/breadcrumbs-kc.vtt)
 
 ## TC (designer)
 * kind of important when dealing with audience of certain age... they like familiarity... been around for quite some time
@@ -70,7 +70,7 @@ Interview:
 * "how many levels do we want to display?... if they go one level up, start shrinking... what are we going to be hiding?... always good to leave parent element showing (even on small screen)."
 * would like to see: more dynamic, ability to show different things at different breakpoints.
 
-[Full transcript](#)
+[Full transcript (.vtt)](interview-transcripts/breadcrumbs-pg.vtt)
 
 ## CC (developer)
 * Likes Natural History Museum example because "their content followed a true site map."
@@ -89,4 +89,4 @@ Interview:
   * then just home
 * for long titles, recommends a shorter sub-title
 
-[Full transcript](#)
+[Full transcript (.vtt)](interview-transcripts/breadcrumbs-cc.vtt)
