@@ -11,7 +11,7 @@ These findings are based on a [collection of screenshots](https://bixal.invision
 * Although the basic pattern of "link, separator, link" is consistent, there are many stylistic differences such as font size, text decoration, and separator character.
 
 ### Method: Heuristic Analysis
-These findings are based on well-known, expert sources such as Nielsen Norman Group, The UK.gov Design System, and others. Detailed notes and links are in the [Breadcrumbs Landscape Analysis](Breadcrumbs-Landscape-Analysis.md).
+These findings are based on well-known, expert sources such as Nielsen Norman Group, The UK.gov Design System, and others. Detailed notes and links are in the [Breadcrumbs Landscape Analysis](Breadcrumbs-Landscape-Analysis).
 
 * Because breadcrumbs have been around for a long time (Nielsen Norman Group has been recommending them since 1995), the guidance is quite consistent.
 * Although there is the possibility of breadcrumbs reflecting "user path to current page," the consensus view is that they reflect the "location of current page within the site hierarchy."
@@ -31,7 +31,7 @@ These findings are based on well-known, expert sources such as Nielsen Norman Gr
 * Breadcrumbs can still provide value on small screens (mobile) and should not be automatically discounted and removed.
 
 ### Method: Interviews
-These themes are based on 6 interviews with people working for a federal contracting vendor representing design, development, and content. Notes and transcripts are available in [Breadcrumbs User Interview Notes](Breadcrumbs-User-Interview-Notes.md).
+These themes are based on 6 interviews with people working for a federal contracting vendor representing design, development, and content. Notes and transcripts are available in [Breadcrumbs User Interview Notes](Breadcrumbs-User-Interview-Notes).
 
 * Unless you're designing a new site from the ground up, there is little leeway in determining breadcrumb presentation as it likely already defined as part of the site style guide or design system.
   * Even Agency or Sub-Agency sites may simply follow the style established by the parent Department.
