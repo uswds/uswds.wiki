@@ -62,20 +62,3 @@ From the latest survey that includes data on breadcrumbs, participants preferred
   </li>
 </ol>
 ```
-
-## Summary
-
-### Identify
-A breadcrumb component includes the following basic elements:
-* Links to pages that reflect the location of the current page in the site hierarchy
-* Separator between links
-
-A breadcrumb component may also include some additional elements and features:
-* Repetition of the current page title (unlinked)
-* Truncation to reduce the overall footprint of the component (for small screen)
-* Iconography in place of or in addition to page names (like home)
-
-### Classify
-
-
-### Evaluate
