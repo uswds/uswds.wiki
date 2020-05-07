@@ -1,5 +1,5 @@
 ## Summary of what we learned
-This is a summary of findings from conducting the methods outlined in the [Breadcrumbs Research Plan](Breadcrumbs-Research-Plan.md).
+This is a summary of findings from conducting the methods outlined in the [Breadcrumbs Research Plan](Breadcrumbs-Research-Plan).
 
 ### Method: Comparative Analysis
 These findings are based on a [collection of screenshots](https://bixal.invisionapp.com/freehand/document/tSS644yrC) of popular U.S. Federal and other government sites. We also reviewed a [survey of usage on small screens for commercial sites](https://blog.prototypr.io/the-importance-of-breadcrumbs-even-on-mobile-dcbd08cc1e01).
