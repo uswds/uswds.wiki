@@ -62,3 +62,7 @@ From the latest survey that includes data on breadcrumbs, participants preferred
   </li>
 </ol>
 ```
+
+### Accessibility Examples
+* [Accessible Breadcrumb Navigation Pattern](https://scottaohara.github.io/a11y_breadcrumbs/)
+* [A11y Style Guide](https://a11y-style-guide.com/style-guide/section-navigation.html#kssref-navigation-breadcrumbs)
