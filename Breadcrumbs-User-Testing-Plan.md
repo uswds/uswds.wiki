@@ -16,7 +16,7 @@
 ### With breadcrumbs
 Scenario: You are looking up information about the Standard Deduction for your tax return.
 
-Site: [Internal Revenue Service (IRS)]((https://www.irs.gov/help/ita/how-much-is-my-standard-deduction)
+Site: [Internal Revenue Service (IRS)](https://www.irs.gov/help/ita/how-much-is-my-standard-deduction)
 1. What section of the website are you in now?
 2. How would you get to the main page of this section?
 3. Can you show how you would get back to the "How Much Is My Standard Deduction?" page using the main navigation?
