@@ -26,10 +26,14 @@ Types
 * Footer with links to meta information
 * Footer with secondary navigation and links to meta information
 
+### [Good.com](https://thegood.com/insights/optimizing-website-footer/)
+Eight key characteristics of good website footer design. This is the most important information to include in your footer:
+1. Logo
+1. Navigation
+1. Contact details
+1. Support
+1. Copyright, terms of service, privacy policy
+1. Company info (i.e. Careers)
+1. Social media icons
+1. Call-to-action
 
-
-### [WAI-ARIA](https://www.w3.org/TR/wai-aria-practices/#breadcrumb)
->A breadcrumb trail consists of a list of links to the parent pages of the current page in hierarchical order. It helps users find their place within a website or web application. Breadcrumbs are often placed horizontally before a page's main content.
-* Breadcrumb trail is contained within a navigation landmark region.
-* The landmark region is labelled via aria-label or aria-labelledby.
-* The link to the current page has aria-current set to page. If the element representing the current page is not a link, aria-current is optional.
