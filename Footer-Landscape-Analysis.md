@@ -84,7 +84,7 @@ If the HTML footer element technique is not being used, a role="contentinfo" att
 
 ### [WebAIM](https://webaim.org/techniques/semanticstructure/)
 * Most pages have a visual structure with a block of content (typically logo, navigation, search, etc.) at the top, a main content area, a footer, and sometimes sidebars with related information.
-* Page regions such as <header>, <nav>, <main>, <aside>, and <footer> programmatically define the essential semantic structure of a page.
+* Page regions such as _header_, _nav_, _main_, _aside_, and _footer_ programmatically define the essential semantic structure of a page.
 * Screen reader users can easily navigate among these major page areas. 
 
 
