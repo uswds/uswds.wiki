@@ -12,6 +12,7 @@
 * #8: Aesthetic and minimalist design
 * #9: Help users recognize, diagnose, and recover from errors
 * #10: Help and documentation
+
 [NNG] https://www.nngroup.com/articles/ten-usability-heuristics/
 
 
@@ -27,7 +28,7 @@ Types
 * Footer with secondary navigation and links to meta information
 
 ### [Good.com](https://thegood.com/insights/optimizing-website-footer/)
-Eight key characteristics of good website footer design. This is the most important information to include in your footer:
+>Eight key characteristics of good website footer design. This is the most important information to include in your footer:
 1. Logo
 1. Navigation
 1. Contact details
@@ -37,3 +38,34 @@ Eight key characteristics of good website footer design. This is the most import
 1. Social media icons
 1. Call-to-action
 
+### [Mozilla](https://protocol.mozilla.org/patterns/organisms/footer.html)
+>A page footer organism, containing common links to complement primary navigation.
+The optional elements are: logo, footer-sections (with links), language selector, and social media icons.
+
+### [NNG](https://www.nngroup.com/articles/footers/)
+>Footers can be found at the bottom of almost every web page, and often take many forms, depending on the type of content on a website. Regardless of the form they take, their presence is critical (and highly underrated).
+* Act as a guide for users
+* Footers serve as an important reference point.
+* Footers can serve as a second change for validation
+* Increase discoverability
+* Last chance for user to see important content
+* Builds credibility to reinforce awareness of brand/agency
+* Purposely go to footer to start search
+
+Though it’s the last place, **you should avoid**:
+* Put EVERYTHING in the footer / avoid turning into dumping ground
+* Going more than two levels deep in the IA structures
+* Vague link titles
+
+Recommended stick with two extremes. This helps show the essential info and the core functionalities.
+* Fundamental info
+* Extraneous information 
+
+>Footer Elements
+•	Utility links
+•	Doormat navigation
+•	Secondary-task links
+•	Site map
+•	Testimonials or awards
+•	Brands within the organization
+•	Customer engagement (email newsletters and social media)
