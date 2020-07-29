@@ -1,8 +1,10 @@
 ### [NNG]
 
 [NNG-Accordions are Complex](https://www.nngroup.com/articles/accordions-complex-content/)
+
 [NNG-Accordions on Mobile](https://www.nngroup.com/articles/mobile-accordions/)
-Longer pages can benefit users. Accordions shorten pages and reduce scrolling, but they increase the interaction cost by requiring people to decide on topic headings.
+
+>Longer pages can benefit users. Accordions shorten pages and reduce scrolling, but they increase the interaction cost by requiring people to decide on topic headings.
 
 Usability Issues
 * Forcing people to click on headings one at a time to display full content can be cumbersome, especially if there are many topics on the list that individuals care about. 
