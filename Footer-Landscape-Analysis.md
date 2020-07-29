@@ -52,6 +52,15 @@ The optional elements are: logo, footer-sections (with links), language selector
 * Builds credibility to reinforce awareness of brand/agency
 * Purposely go to footer to start search
 
+>Footer Elements
+* Utility links
+* Doormat navigation
+* Secondary-task links
+* Site map
+* Testimonials or awards
+* Brands within the organization
+* Customer engagement (email newsletters and social media)
+
 Though it’s the last place, **you should avoid**:
 * Put EVERYTHING in the footer / avoid turning into dumping ground
 * Going more than two levels deep in the IA structures
@@ -61,11 +70,4 @@ Recommended stick with two extremes. This helps show the essential info and the 
 * Fundamental info
 * Extraneous information 
 
->Footer Elements
-•	Utility links
-•	Doormat navigation
-•	Secondary-task links
-•	Site map
-•	Testimonials or awards
-•	Brands within the organization
-•	Customer engagement (email newsletters and social media)
+
