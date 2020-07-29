@@ -22,7 +22,7 @@ This is a vertical list of sections, each of which can expand when clicked to re
 Accordion menus are great for smaller screens because they present a full range of navigation options without taking up too much space. Accordions are sometimes an alternative to navigation tabs if you need to display info vertically instead of horizontally (say if you’re designing a mobile app). They’re also an intuitive way to present FAQ’s. Tesco’s FAQ page is a great example of a wealth of info made accessible via an accordion.
 [www.tesco.com/help/](www.tesco.com/help/)
 
-### [UX Movement] (https://uxmovement.com/navigation/where-to-place-your-accordion-menu-icons/)
+### [UX Movement](https://uxmovement.com/navigation/where-to-place-your-accordion-menu-icons/)
 * Place icons to the left of the label
 * + icon is better than arrow
 * + more recognized and clicked on
