@@ -24,6 +24,6 @@ Accordion menus are great for smaller screens because they present a full range 
 
 ### [UX Movement](https://uxmovement.com/navigation/where-to-place-your-accordion-menu-icons/)
 * Place icons to the left of the label
-* + icon is better than arrow
+* `+`+ icon is better than arrow
 * + more recognized and clicked on
 * Make sure to show accordion collapse / X icon best use
