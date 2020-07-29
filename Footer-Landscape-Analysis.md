@@ -70,4 +70,21 @@ Recommended stick with two extremes. This helps show the essential info and the 
 * Fundamental info
 * Extraneous information 
 
+### [USWDS](https://designsystem.digital.gov/components/footer/)
+>A footer serves site visitors who arrive at the bottom of a page without finding what they want.
+
+### [WAI-ARIA](https://www.w3.org/TR/wai-aria-practices/#aria_lh_contentinfo)
+**Content Info Landmark**
+A contentinfo landmark is a way to identify common information at the bottom of each page within a website, typically called the "footer" of the page, including information such as copyrights and links to privacy and accessibility statements.
+**HTML Techniques**
+The HTML footer element defines a contentinfo landmark when its context is the body element.
+**ARIA Technique**
+If the HTML footer element technique is not being used, a role="contentinfo" attribute should be used to define a contentinfo landmark.
+
+
+### [WebAIM](https://webaim.org/techniques/semanticstructure/)
+* Most pages have a visual structure with a block of content (typically logo, navigation, search, etc.) at the top, a main content area, a footer, and sometimes sidebars with related information.
+* Page regions such as <header>, <nav>, <main>, <aside>, and <footer> programmatically define the essential semantic structure of a page.
+* Screen reader users can easily navigate among these major page areas. 
+
 
