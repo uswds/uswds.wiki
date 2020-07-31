@@ -88,3 +88,10 @@ If the HTML footer element technique is not being used, a role="contentinfo" att
 * Screen reader users can easily navigate among these major page areas. 
 
 
+### UX Recommendations Additional Footer Component
+* Accordions are not recommended with clear and concise content. [see Accordion Landscape Analysis] (https://github.com/uswds/uswds/wiki/Accordion-Landscape-Analysis
+)
+* In this component, it is more advantageous to show all content at once (for user and SEO).
+* Remove the logo and have text link(s) instead. UNLESS we are making that an option for user to add. 
+* Footer should be a dark color, to serve as a visual base of the page.
+* Modules can be interchanged (optional logo, text left or right), but the component should be at the bottom of the page.
