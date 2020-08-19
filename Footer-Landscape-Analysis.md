@@ -86,12 +86,3 @@ If the HTML footer element technique is not being used, a role="contentinfo" att
 * Most pages have a visual structure with a block of content (typically logo, navigation, search, etc.) at the top, a main content area, a footer, and sometimes sidebars with related information.
 * Page regions such as _header_, _nav_, _main_, _aside_, and _footer_ programmatically define the essential semantic structure of a page.
 * Screen reader users can easily navigate among these major page areas. 
-
-
-### UX Recommendations in Relation to Additional Footer Component
-* Accordions are not recommended with clear and concise content. [See Accordion Landscape Analysis](https://github.com/uswds/uswds/wiki/Accordion-Landscape-Analysis
-)
-* In this component, it is more advantageous to show all content at once (for user and SEO).
-* Remove the logo and have text link(s) instead. UNLESS we are making that an option for user to add. 
-* Footer should be a dark color, to serve as a visual base of the page.
-* Modules can be interchanged (optional logo, text left or right), but the component should be at the bottom of the page.
