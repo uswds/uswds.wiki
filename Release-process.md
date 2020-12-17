@@ -136,6 +136,14 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
+#### Check ZIP and hash
+Occasionally, the release script builds an incomplete ZIP file. Check the contents of the generated ZIP (in /dist) to assure it has all the necessary files. The generated hash needs to be committed to master, so the ZIP must be built _before_ the final commit to master.
+
+- [ ] Check complete ZIP file against the generated hash in /security
+- [ ] Drag the ZIP to your desktop so it can be added to the release later.
+
+- - -
+
 #### Merge the release into `master`
 
 - [ ] Push the version branch up to GitHub
