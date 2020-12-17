@@ -137,7 +137,7 @@ Otherwise, proceed with the next versioned release!
 - - -
 
 #### Check ZIP and hash
-Occasionally, the release script builds an incomplete ZIP file. Check the contents of the generated ZIP (in /dist) to assure it has all the necessary files. The generated hash needs to be committed to master, so the ZIP must be built _before_ the final commit to master.
+Occasionally, the release script builds an incomplete ZIP file. Check the contents of the generated ZIP (in /dist) to assure it has all the necessary files. The generated hash needs to be committed to master, so the release ZIP must be built _before_ the final commit to master.
 
 - [ ] Check complete ZIP file against the generated hash in /security
 - [ ] Drag the ZIP to your desktop so it can be added to the release later.
@@ -165,7 +165,6 @@ Occasionally, the release script builds an incomplete ZIP file. Check the conten
 #### Create the release in GitHub
 
 - [ ] Close all running USWDS processes in the terminal
-- [ ] In the `master` branch run `npm run release` to build the assets zip file. It will be created at `dist/uswds-{{ version }}.zip`.
 - [ ] In [GitHub releases](https://github.com/uswds/uswds/releases) select `Draft a new release`
 - [ ] Add the `tag`: `v{{ version }}`
 - [ ] Use `target`: `master`
