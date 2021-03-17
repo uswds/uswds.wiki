@@ -59,7 +59,7 @@ example, any of the following should trigger a major version increment:
 
 * We have two main branches that are never deleted:
 
-    * `master` always points to the latest release
+    * `main` always points to the latest release
     * `develop` contains changes being prepped for a release
 
 * When introducing a change (feature, bug fix, etc.):
@@ -71,7 +71,7 @@ example, any of the following should trigger a major version increment:
         git checkout -b feature-foo origin/develop
         ```
 
-    1. Name your branch pretty much anything except `master`, `develop`, or
+    1. Name your branch pretty much anything except `main`, `develop`, or
        with the `release-` or `hotfix-` prefix. Suggested prefixes include
        `refactor-`, `feature-`, `docs-`, and `patch-`.
 
@@ -125,7 +125,7 @@ Otherwise, proceed with the next versioned release!
 - - -
 
 #### Version the release with `npm`
-`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch.
+`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the main branch.
 
 **NOTE: If releasing a v1 branch, be sure to give it an explicit `v1` tag — otherwise it'll get the `latest` tag when released.**
 
@@ -137,21 +137,21 @@ Otherwise, proceed with the next versioned release!
 - - -
 
 #### Check ZIP and hash
-Occasionally, the release script builds an incomplete ZIP file. Check the contents of the generated ZIP (in /dist) to assure it has all the necessary files. The generated hash needs to be committed to master, so the release ZIP must be built _before_ the final commit to master.
+Occasionally, the release script builds an incomplete ZIP file. Check the contents of the generated ZIP (in /dist) to assure it has all the necessary files. The generated hash needs to be committed to main, so the release ZIP must be built _before_ the final commit to main.
 
 - [ ] Check complete ZIP file against the generated hash in /security
 - [ ] Drag the ZIP to your desktop so it can be added to the release later.
 
 - - -
 
-#### Merge the release into `master`
+#### Merge the release into `main`
 
 - [ ] Push the version branch up to GitHub
-- [ ] Open a pull request from your release branch into `master` with the title "Release {{ version }}."
+- [ ] Open a pull request from your release branch into `main` with the title "Release {{ version }}."
 - [ ] List the key changes in the release in the pull request description. [See the v1.0.0 pull request](https://github.com/uswds/uswds/pull/1726) for an example.
 - [ ] Wait for all tests to complete successfully. (Note: CodeClimate and Circle will not run on this branch, they will only run once merged.)
 - [ ] Have at least one team member approve the pull request
-- [ ] Once the pull request is approved, merge it into `master`.
+- [ ] Once the pull request is approved, merge it into `main`.
 
 - - -
 
@@ -167,7 +167,7 @@ Occasionally, the release script builds an incomplete ZIP file. Check the conten
 - [ ] Close all running USWDS processes in the terminal
 - [ ] In [GitHub releases](https://github.com/uswds/uswds/releases) select `Draft a new release`
 - [ ] Add the `tag`: `v{{ version }}`
-- [ ] Use `target`: `master`
+- [ ] Use `target`: `main`
 - [ ] Add release notes to the body
 - [ ] Have at least one team member review the release notes
 - [ ] Attach the `zip` binary you just created
@@ -175,7 +175,7 @@ Occasionally, the release script builds an incomplete ZIP file. Check the conten
 
 - - -
 
-#### Merge `master` back into `develop`
+#### Merge `main` back into `develop`
 - [ ] Ensure that the `develop` branch is using the latest version
   - Note: if squashing commits, merge `release-{{ version }` into `develop`
 
@@ -183,10 +183,10 @@ Occasionally, the release script builds an incomplete ZIP file. Check the conten
 
 #### Update the docs repo with the new version number on a new branch
 
-- [ ] In the`uswds-site` repo, create a branch off `master`
+- [ ] In the`uswds-site` repo, create a branch off `main`
 ```
 git fetch origin
-git checkout -b use-{{ version }} origin/master
+git checkout -b use-{{ version }} origin/main
 ```
 - [ ] Change the uswds dependency in `package.json` to the new version from `npm`
 ```
@@ -196,13 +196,13 @@ npm install --save-exact uswds@latest
 
 - - -
 
-#### Merge docs changes into the docs repo's `master` branch
+#### Merge docs changes into the docs repo's `main` branch
 
 - [ ] Push the release branch to GitHub
-- [ ] Open a pull request from your release branch into `master`.
+- [ ] Open a pull request from your release branch into `main`.
 - [ ] List the key changes in the release in the pull request description.
 - [ ] Have at least one team member approve the pull request
-- [ ] Once the pull request is approved, merge it into `master`. This will trigger Federalist to rebuild and redeploy the production site.
+- [ ] Once the pull request is approved, merge it into `main`. This will trigger Federalist to rebuild and redeploy the production site.
 
 - - -
 
@@ -218,15 +218,15 @@ npm install --save-exact uswds@latest
 - - -
 #### Setup the next draft release notes
 - [ ] Click "Draft a new release" from the Releases page
-- [ ] Set the target to master
+- [ ] Set the target to main
 - [ ] Add the title [unreleased]
 - [ ] Save draft
 
 - - -
 
-#### Bonus 2.0: Merge `master` or `develop` back into `release-2.0`
+#### Bonus 2.0: Merge `main` or `develop` back into `release-2.0`
 - [ ] Branch off of `release-2.0` to create a branch `release-2.0-use-{{ version }}`
-- [ ] Pull `master` or `develop` into `release-2.0-use-{{ version }}`
+- [ ] Pull `main` or `develop` into `release-2.0-use-{{ version }}`
 - [ ] Fix any merge conflicts
 - [ ] Open a PR pointing `release-2.0-use-{{ version }}` to `release-2.0`
 - [ ] Wait for all tests to complete successfully
