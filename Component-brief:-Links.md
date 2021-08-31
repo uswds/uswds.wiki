@@ -1,6 +1,3 @@
-Component brief: Links
-======================
-
 Text links navigate users to a different page or section of a page. 
 
 Background
