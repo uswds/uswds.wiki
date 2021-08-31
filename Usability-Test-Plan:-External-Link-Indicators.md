@@ -45,10 +45,10 @@ With this study, we aimed to validate or invalidate this hypothesis and answer t
 To determine which visual option is most understood by users as an indication of an external link, we conducted a qualitative comparison usability testing of two variants. Each variant was incorporated into a web page with real content, one variant per prototype. The body copy on each prototyped page was exactly the same---the only difference was the visual treatment of external links.
 
 ### Variant A featured an existing indicator icon
-![](https://lh5.googleusercontent.com/GyQ15XSt0Mg5hc5e3Fzf8uUYKOtXWQQynDRia_lbcb61CLDmFwbkBwkO0MfLnqKpWJ0A-2AXoRMKwPVIcXWcez7iIXhPhMUZA96mCH89JcnttUGOCUBSlUZaUPlZc1gy0Z_JYT6t=s0)
+![A section of text with blue underlined links. Each link is followed by a rectangular icon with an inset arrow pointing to the upper-right.](https://lh5.googleusercontent.com/GyQ15XSt0Mg5hc5e3Fzf8uUYKOtXWQQynDRia_lbcb61CLDmFwbkBwkO0MfLnqKpWJ0A-2AXoRMKwPVIcXWcez7iIXhPhMUZA96mCH89JcnttUGOCUBSlUZaUPlZc1gy0Z_JYT6t=s0)
 
 ### Variant B featured a newly designed "EXIT" badge indicator
-![](https://lh4.googleusercontent.com/9kzpXhxUMjLjKp5HQf9C0Nf8BLDhszwutdA-c8Dp8bsJWU4tyFeCI9VOdc7wYsUgxGFHivJKhgUkjjXgaJ1-e51y3WM6bH1mizbpByXMBOKV448LLneYCLNIBL-IstVurYN_cz-W=s0)
+![A section of text with blue underlined links. Each link is followed by the word EXIT in a small, capsule-shaped rectangle.](https://lh4.googleusercontent.com/9kzpXhxUMjLjKp5HQf9C0Nf8BLDhszwutdA-c8Dp8bsJWU4tyFeCI9VOdc7wYsUgxGFHivJKhgUkjjXgaJ1-e51y3WM6bH1mizbpByXMBOKV448LLneYCLNIBL-IstVurYN_cz-W=s0)
 
 ### Prototype
 
