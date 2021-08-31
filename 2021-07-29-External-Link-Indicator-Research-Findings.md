@@ -13,7 +13,7 @@ From May to June 2021, the design system team conducted research around the cons
 Method 
 -------
 
-Research date: May--June 2021
+Research date: May–June 2021
 
 Research type: Qualitative comparison A/B usability testing
 
@@ -74,7 +74,7 @@ The following insights helped determine which design creates an easier, more int
 
 > **Quotes:** 
 >
-> "I don't know what happened---to be honest I'm afraid to hit stuff, I'm afraid I'm going to lose stuff." U10
+> "I don't know what happened — to be honest I'm afraid to hit stuff, I'm afraid I'm going to lose stuff." U10
 >
 > "If I click on it [link], I'll probably lose the definition of bullying." P7
 >
@@ -140,7 +140,7 @@ They read the link copy first and tried to understand from the link text and sen
 
 **Users expect to find reference links at the bottom of the page.**
 
-> **Quote:** "It took me to like an addendum clarifying information that are the effects of bullying. And it gives further examples, who it is by --- I'd have to look down at the bottom again, to see, you know what your source is." P11
+> **Quote:** "It took me to like an addendum clarifying information that are the effects of bullying. And it gives further examples, who it is by — I'd have to look down at the bottom again, to see, you know what your source is." P11
 
 Recommendations
 ---------------
@@ -173,7 +173,7 @@ As a result of this study, we propose the following improvements to the USWDS li
 
 ### If we had more time:
 
--   We would have added to our guidance the consideration to collect related resources in a single place. Adding links in one resource section aligns with people's expectations of finding reference links in one place---at the bottom of the page, for example. This could potentially become a new USWDS component called "Resources."
+-   We would have added to our guidance the consideration to collect related resources in a single place. Adding links in one resource section aligns with people's expectations of finding reference links in one place — at the bottom of the page, for example. This could potentially become a new USWDS component called "Resources."
 
 -   When using deep linking, consider what part of the page you are linking to and whether it will make someone miss the federal website banner at the top, which plays a critical role in the website identity. Anchor the federal website banner on the top of the page, so it remains visible even when users scroll down the page. 
 
@@ -194,7 +194,7 @@ Opportunities for further research
 
 -   Test the external link indicator with non-English speakers.
 
--   Test how deep-linking affects contextual awareness --- 
+-   Test how deep-linking affects contextual awareness. 
 
 Next steps
 ----------
@@ -213,4 +213,4 @@ Next steps
 
 -   USWDS - Typography: New link guidance #1157 <https://github.com/uswds/uswds-site/pull/1157>
 
-Anchor Links: <https://github.com/uswds/uswds/issues/4166>
+-   Anchor Links: <https://github.com/uswds/uswds/issues/4166>
