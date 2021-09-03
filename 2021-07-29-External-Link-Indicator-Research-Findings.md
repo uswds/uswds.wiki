@@ -17,6 +17,8 @@ Research date: May–June 2021
 
 Research type: Qualitative comparison A/B usability testing
 
+Participants: 6 participants with no domain-specific technical experience
+
 ### Summary
 
 To determine which visual option was best understood by users as an indication of an external link, we conducted a qualitative comparison A/B usability testing of two variants. We followed the updated USWDS link guidance and, using [a real web page ](https://www.stopbullying.gov/resources/facts)of the [stopbullying.gov](https://www.stopbullying.gov/) website that contains both internal and external links, we designed two versions of a clickable inVision prototype. The body copy on each prototyped page was exactly the same---the only difference was the visual treatment of external links on the page.
