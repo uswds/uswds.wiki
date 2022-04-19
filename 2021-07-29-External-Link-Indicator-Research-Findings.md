@@ -161,13 +161,13 @@ As a result of this study, we propose the following improvements to the USWDS li
 
 ### Guidance updates
 
--   Incorporate plain language guidance into your site where applicable. The link should be written in plain language to convey the meaning of the resource but not be so long that the links text becomes hard to read.
+-   Incorporate plain language guidance into your site where applicable. The link should be written in plain language to convey the meaning of the resource but not be so long that the link's text becomes hard to read.
 
 -   Acknowledge the source of the link in the link text or sentence that precedes the link. Example: "This resource is located on a [agency's name] website"; or "The Center for Disease Control says... ."
 
 -   Minimize disruptions in the reading flow. Be cautious about adding links to body text. Do they need to be there? Do they help users complete page tasks?
 
--   Use the external link icon, but not as the only way of indicating an external link. The external link icon is a consistent, if largely ineffective, external link indicator. But it does not adversely affect usability, and it may be a more effective multilingual solution than a text-based badge. Since it does little harm and can provide modest functionality, we see it as a good way to strengthen a link approach that addresses M-17-06. The link icon is "part of this complete breakfast" alongside contextual sourcing and plain language.
+-   Use the external link icon, but not as the only way of indicating an external link. The external link icon is a consistent, if largely ineffective, external link indicator. But it does not adversely affect usability, and it may be a more effective multilingual solution than a text-based badge. Since it does little harm and can provide modest functionality, we see it as a good way to strengthen a link approach that addresses M-17-06. The link icon is not essential but does compliment the external link indicators alongside contextual sourcing and plain language.
 
 -   Use plain-language metadata. It is more meaningful to indicate the size of a non-HTML document (like PDF) in number of pages instead of kilobytes or megabytes. 
 
