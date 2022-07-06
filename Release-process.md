@@ -62,6 +62,8 @@ example, any of the following should trigger a major version increment:
     * `main` always points to the latest release
     * `develop` contains changes being prepped for a release
 
+  ⚠️ If you're updating 2x there's `v2-develop` and `v2-main`
+
 * When introducing a change (feature, bug fix, etc.):
 
     1. Branch off `develop`:
