@@ -85,8 +85,8 @@ example, any of the following should trigger a major version increment:
 
 #### Before you get started
 - [ ] Close all running USWDS processes in the terminal.
-- [ ] Assure all references in the README and in the settings are for the proper version
-- [ ] Make sure to update the notifications file 
+- [ ] ⚠️ Assure all references in the README and in the settings are for the proper version
+- [ ] ⚠️ Make sure to update the notifications file 
 
 #### Create the release branch
 
@@ -184,7 +184,7 @@ Occasionally, the release script builds an incomplete ZIP file. Check the conten
 
 - - -
 
-#### Update the docs repo with the new version number on a new branch
+#### Update the docs repo with the new version number and changelogs on a new branch
 
 - [ ] In the`uswds-site` repo, create a branch off `main`
 ```
@@ -196,6 +196,8 @@ git checkout -b use-{{ version }} origin/main
 npm install --save-exact uswds@latest
 ```
 - [ ] Commit this change to the release branch
+- [ ] Find instances of the old release number in `_config.yml` and update to the new release number.
+- [ ] For each release change, create a changelog item
 
 - - -
 
