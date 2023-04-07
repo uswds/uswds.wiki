@@ -131,8 +131,6 @@ Otherwise, proceed with the next versioned release!
 
 **NOTE: When releasing a v1 branch, we give it an explicit `uswds-v1.x` tag as part of the deploy script on Circle. Otherwise it'll get the `latest` tag when released.**
 
-**NOTE: When releasing a v2 branch, we give it an explicit `uswds-v2.x` tag as part of the deploy script on Circle. Otherwise it'll get the `latest` tag when released.**
-
 - [ ] **For prerelease releases:** Run `npm version prerelease --no-tag`.
 - [ ] **For patch releases:** Run `npm version patch --no-tag`.
 - [ ] **For minor releases:** Run `npm version minor --no-tag`.
