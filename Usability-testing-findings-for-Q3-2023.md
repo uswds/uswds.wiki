@@ -14,15 +14,18 @@ The USWDS team aims to set up a process to regularly test its components for acc
 * Participants will be given a fictional scenario and asked to interact with a semi-functional prototype. We will observe and take note of any user pain points, highlights, or otherwise noteworthy interactions.
 
 # Participants
-5 people with vision impairment participated: 3 blind, 2 legally blind but with some vision  
+**5 people with vision impairment participated**: 3 blind, 2 legally blind but with some vision  
 
-Assistive technology (AT) and tech setups used in sessions:
+**Assistive technology (AT) and tech setups used in sessions:**
+
 3 using only screen reader:
 * VoiceOver on Macbook Air, Safari browser
 * NVDA on PC laptop with Windows 10 or 11, Edge browser
 * JAWS 2023, mini PC, typically uses Edge browser
+
 1 using ONLY screen magnification
 * Fusion, PC, Chrome browser
+
 1 using combination of screen reader and screen magnification
 * Fusion  (screen magnification & JAWS), Dell desktop PC with Windows 11, Chrome browser
 
@@ -131,9 +134,47 @@ Performed well for 4 out of 5 participants. They felt it oriented them well to w
 # More research is needed
 
 ## Links styled as buttons
+In the prototype, we had a “Sign in” button on the front page, but it was actually coded as a link, just styled as a button. This was not intentional and actually goes against our current guidance for buttons. Nevertheless, we received such a strong response from users about this that we want to look into it more. All participants who used a screen reader had trouble finding and interacting with the sign in link. People expect the ‘submit’ or ‘sign in’ to be an actual button, so that is what they looked for. Often, screen reader users use keyboard shortcuts to navigate certain elements (like “b” to find all the buttons). If it is coded as a link, it doesn’t take them there. One person made the point that sometimes there are sites that have hundreds of links (ex: CNN), so if the sign in is actually a link, it’d be easy to lose it or take forever to get to it. So, we are discussing links styled as buttons on our team and want to investigate this issue more.
 
 ## Banner
 2 users were confused by the banner component.
 * U7 confused it for a header. She said “I was thinking then that might be more menu options. Because usually any buttons like that that are collapsed at the top of the page like that are usually menu, navigation things.”
 * U4 (has some vision) commented that it was another example of something labeled as a button that wasn’t a button. Looks more like a dropdown menu/combobox, or a link.
 
+# Recommendations
+Prioritize making changes to components where the most friction was experienced and test again with a new set of participants. 
+
+Prioritize improvements for:
+* ‘Sign in’ link styled as a button
+* > Discuss and possibly research use cases for links to be styled as buttons, and change our guidance accordingly.
+* Input mask
+> * Provide audible feedback when incorrect format is typed.
+> * Continue work on [#5227](https://github.com/uswds/uswds/pull/5227)
+* Date picker
+> * Fix keyboard controls within the date picker. 
+> * Provide a helpful error message when incorrect format is entered. 
+> * Automatically enter slashes so the user does not have to type them.
+> * Explicitly call out in our guidance that the component should always allow for the date to also be typed in manually.
+* Character count
+> * Implement a ‘hard cutoff’ (i.e. do not allow user to keep typing) when users go over character limit.
+> * Implement a visual cue, such as a red outline for the character box, when users go over the limit.
+* Combo box
+> * Either make changes to combo box to meet user expectations around first letter navigation, or discuss whether state and country dropdowns should use the SELECT component instead of the COMBOBOX. If so, change guidance on the site since current guidance says not to use select box for more than 15 options. 
+> * Also, only offer the deselect “x” in comboboxes where the user can select multiple options.
+* Validation
+* > Reevaluate the proper use cases and implementations for validation.
+> * Guidance should emphasize giving helpful feedback (e.g. proper error states) to users at the point of need, like inline validation and error message upon form submission. 
+> * We need more error/validation guidance in general (as stated in this [error messaging presentation](https://docs.google.com/presentation/d/1SmjPMxol6JNpMaUhzXtVvkNcYXmnRsP-y-NOozKNuA0/edit?usp=sharing :lock:)).
+
+# Next steps
+We will convert all of the findings and recommendations into Github issues so that we can begin to take action and make improvements to components. Our aim is to make what improvements we can in the next couple of sprints, and then test again with a different group of participants to see how the components perform.
+
+# Related issues
+* [#5530 - Banner](https://github.com/uswds/uswds/issues/5530)
+* [#5529 - File input](https://github.com/uswds/uswds/issues/5529)
+* [#5528 - Character count](https://github.com/uswds/uswds/issues/5528)
+* [#5527 - Links styled as buttons](https://github.com/uswds/uswds/issues/5527)
+* [#5526 - Validation](https://github.com/uswds/uswds/issues/5526)
+* [#5525 - Input mask](https://github.com/uswds/uswds/issues/5525)
+* [#5524 - Date picker](https://github.com/uswds/uswds/issues/5524)
+* [#5522 - Combo box](https://github.com/uswds/uswds/issues/5522)
