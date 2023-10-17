@@ -10,58 +10,56 @@ Other components performed well, with some, such as character count and file inp
 
 
 # Background
-The USWDS team aims to set up a process to regularly test its components for accessibility and UX with people with disabilities. This test is designed to be the start of what will be ongoing testing of components. The Inclusive Interactions Team conducted User Acceptance Testing (UAT) in late 2022 and early 2023, and uncovered some usability and accessibility issues with components. We are building off of their research — we will test the same components again using the existing ‘Round 2’ scenario and prototype. Some components will be updated with new functionality to see how they perform.
+The USWDS team aims to set up a process to regularly test its components for accessibility and UX with people with disabilities. This test was designed to be the first of ongoing component testing. We are building on User Acceptance Testing (UAT) conducted by the Inclusive Interactions Team in 2022 and 2023. Next, we will test the same components again. Some components will be updated before the second round of testing.
 
 # Goals
-1. Assess how the components perform for people with visual impairments so that improvements can be made to enhance accessibility and the user experience.
+1. Assess how USWDS components perform for people with visual impairments so that improvements can be made to enhance accessibility and the user experience.
 2. Test drive the process of conducting usability testing with people with disabilities in order to learn, build, and refine the process for future testing.
 
 # Method
-* 1-hour 20 minute moderated usability testing sessions conducted via Zoom.
-* We will use semi-structured interviews and think aloud protocol.
-* Participants will be given a fictional scenario and asked to interact with a semi-functional prototype. We will observe and take note of any user pain points, highlights, or otherwise noteworthy interactions.
+* 1-hour 20 minute moderated usability testing sessions conducted via video conference.
+* Semi-structured interviews and think aloud protocol.
+* Participants were given a fictional scenario and asked to interact with a semi-functional prototype. We observed and took note of user pain points or otherwise noteworthy interactions.
 
 # Participants
 **5 people with vision impairment participated**: 3 blind, 2 legally blind but with some vision  
 
-**Assistive technology (AT) and tech setups used in sessions:**
+**Assistive technology and tech setups used in sessions:**
 
-3 using only screen reader:
+3 participants using only screen reader
 * VoiceOver on Macbook Air, Safari browser
 * NVDA on PC laptop with Windows 10 or 11, Edge browser
 * JAWS 2023, mini PC, typically uses Edge browser
 
-1 using ONLY screen magnification
+One participant using only screen magnification
 * Fusion, PC, Chrome browser
 
-1 using combination of screen reader and screen magnification
+One participant using a combination of screen reader and screen magnification
 * Fusion  (screen magnification & JAWS), Dell desktop PC with Windows 11, Chrome browser
 
 Experience levels with using AT ranged from advanced beginner (2 years using AT) to expert (20 years using AT).
 
 # General accessibility insights
 ## Most common challenges they face with websites or apps
-* It is challenging when items are not clearly marked or labeled. All 5 users said this. It’s important that the page is organized well with proper headings usage so users can more easily parse the information.
-_> “I feel sometimes like instead of being given a nice organized book, you're just given like this pile of notes and it's just like one by one.”_
+* Items that are not clearly marked or labeled. All 5 users said this. It’s important to organize the page well with proper headings, so users can easily parse the information. One user said, “I feel sometimes like instead of being given a nice organized book, you're just given like this pile of notes and it's just like one by one.”
 
-> _“If somebody doesn't have headings designated in the website and you're having to tab or arrow through each tiny little thing that's on the page that can be incredibly time consuming, especially if you're just kind of trying to do a quick look up” _
+> “If somebody doesn't have headings designated in the website and you're having to tab or arrow through each tiny little thing that's on the page, that can be incredibly time consuming, especially if you're just kind of trying to do a quick look up”
 
-> _“Wikipedia [is] a good example of how they organize the page. So I can see the, like their tree, so to speak of, of outline of how the content below is laid out.”_
-
+> “Wikipedia [is] a good example of how they organize the page. So I can see the, like their tree, so to speak of, of outline of how the content below is laid out.”
 * Popups and advertising that you can’t skip. 2 users said this.
-* Calendar pickers._ “...why don't you let me just type in the date or use a dropdown menu or something? Because a lot of those times those calendar pickers don't work.”_
-* No alt text for images
+* Calendar pickers. “...why don't you let me just type in the date or use a dropdown menu or something? Because a lot of those times those calendar pickers don't work.”
+* No alt text for images.
 * Interactive maps with a pin instead of an address are unhelpful and unusable.
 
 ## Advice for making online forms easier to use
 * Keep it simple and use clear labels.
 
-_> “Just keeping it as simple as possible as far as forms and clearly indicating if it's a required field or not is helpful”_
+> “Just keeping it as simple as possible as far as forms and clearly indicating if it's a required field or not is helpful”
 
-_> “If those are not labeled correctly, then the person doesn't actually know what type of control they're interacting with. So the screen reader will pick up that something is there but then won't tell you what it is or how you interact with it. So then you're doing a lot of fumbling around trying to figure out how to make it work.”_
+> “If those are not labeled correctly, then the person doesn't actually know what type of control they're interacting with. So the screen reader will pick up that something is there but then won't tell you what it is or how you interact with it. So then you're doing a lot of fumbling around trying to figure out how to make it work.”
+* Provide clear ways to navigate multi-page forms, like Previous and Next buttons.
+* Provide helpful error messages upon form submission. For instance, if there’s a missing required field but the error message doesn’t indicate where, the user has to hunt down the problem.
 
-* Provide clear ways to navigate multi page forms like previous and next buttons. 
-* Provide helpful errors upon form submission. For instance, if there’s a required field but it doesn’t indicate where, the user has to hunt down where the problem is.
 
 # Component testing results
 
@@ -81,9 +79,11 @@ Validation | X |   |   |  
 Sign-in link styled as a button |   |   |   | X
 Banner |   |   |   | X
 
-# Components where most friction was experienced
+# Components that caused the most friction
 ## Input mask
-When participants entered incorrect characters, they were not given proper feedback (4 users). They were not aware if the characters they were typing properly typed, or if they got deleted, and they were not made aware that they were unacceptable characters. One user said it was not apparent to her what characters were acceptable to begin with (U4).
+* When participants entered incorrect characters, the component did not offer proper feedback, so they were not made aware that the characters were unacceptable. 4 participants commented about this issue. 
+* Users didn’t know that the characters they were typing appeared in the field or automatically got deleted by the mask. 
+* One user said it was not apparent to her which characters were acceptable to begin with.
 
 ## Date picker
 * Keyboard controls did not work as expected. All screen reader users that we tested with (3…we ran out of time with 1) had difficulty using the date picker. They could only use up and down arrows, not left or right or page up or down.
