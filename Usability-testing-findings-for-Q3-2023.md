@@ -6,7 +6,7 @@ In August through September of 2023, we performed usability testing with 5 parti
 * validation 
 * buttons styled as links 
 
-Other components performed well, with some, such as character count and file input, only needing minor improvements.Components with the best performance were step indicator and accordion. After discussing the findings, the USWDS team has created [issues](https://github.com/uswds/uswds/wiki/Usability-testing-findings-for-Q3-2023#related-issues) to track necessary improvements. We will test the improved components again within the next few sprints.
+Other components performed well, with some, such as character count and file input, only needing minor improvements. Components with the best performance were step indicator and accordion. After discussing the findings, the USWDS team has created [issues](https://github.com/uswds/uswds/wiki/Usability-testing-findings-for-Q3-2023#related-issues) to track necessary improvements. We will test the improved components again within the next few sprints.
 
 
 # Background
