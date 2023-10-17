@@ -141,7 +141,9 @@ In the prototype, we had a “Sign in” button on the front page, but it was ac
 
 All participants who used a screen reader had trouble finding and interacting with the sign in link. People expect the “Submit” or  “Sign in” to be an actual button, so that is what they looked for. 
 
-Often, screen reader users use keyboard shortcuts to navigate certain elements (like “b” to find all the buttons). If a button  is coded as a link, screen reader users might miss it. One person made the point that sometimes sites have hundreds of links. So,  if the sign in were coded as a link, it would be hard to find and easy to lose track of. Based on these results, our team continues to study and discuss links styled as buttons.
+Often, screen reader users use keyboard shortcuts to navigate certain elements (like “b” to find all the buttons). If a button  is coded as a link, screen reader users might miss it. One person made the point that sometimes sites have hundreds of links. So,  if the sign in were coded as a link, it would be hard to find and easy to lose track of. 
+
+Based on these results, our team continues to study and discuss links styled as buttons.
 
 ## Banner
 2 users were confused by the banner component.
