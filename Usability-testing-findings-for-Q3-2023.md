@@ -1,4 +1,4 @@
-# Abstract
+# Summary
 In August through September of 2023, we performed usability testing with 5 participants with visual impairments to assess the usability and accessibility of several U.S. Web Design System (USWDS) components. Participants used a mix of assistive technology, including screen readers and screen magnification software. We found that users experienced the most friction with these components: 
 * combo box 
 * date picker 
