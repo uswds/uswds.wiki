@@ -154,7 +154,7 @@ Prioritize making changes to components where users experienced the most frictio
 Prioritize improvements for:
 * “Sign in” link styled as a button
 > * Study use cases for links to be styled as buttons, and adjust our guidance accordingly.
-> * Consider testing again with role = button code in the sign in link styled as a button.
+> * Consider testing again with the link coded with role = button to see if the user experience improves.
 * Input mask
 > * Provide audible and visible feedback when incorrect format is typed.
 > * Continue work on [#5227](https://github.com/uswds/uswds/pull/5227).
