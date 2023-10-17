@@ -76,7 +76,7 @@ File input |   | X |   |  
 Input mask | X |   |   |  
 Step indicator |   |   | X |  
 Validation | X |   |   |  
-Sign-in link styled as a button |   |   |   | X
+Sign-in link styled as a button |  X |   |   | X
 Banner |   |   |   | X
 
 # Components that caused the most friction
