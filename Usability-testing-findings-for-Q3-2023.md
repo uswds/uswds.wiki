@@ -86,23 +86,20 @@ Banner |   |   |   | X
 * One user said it was not apparent to her which characters were acceptable to begin with.
 
 ## Date picker
-* Keyboard controls did not work as expected. All screen reader users that we tested with (3…we ran out of time with 1) had difficulty using the date picker. They could only use up and down arrows, not left or right or page up or down.
-* User preference on entering dates: 2 prefer to type it in, one likes memorable date picker drop downs
-* 1 person was not able to tab to date picker calendar icon and had to use a mouse.
-* One participant entered an incorrect format for date entry and it did not give any error message/feedback that the format was wrong. (ex: entering 10/1/2023 instead of 10/01/2023)
-* Date picker calendar icon disappeared for one person who was using a special dark mode and high contrast extensions for her setup.
+* Keyboard controls did not work as expected. All 3 screen reader users whom we tested with had difficulty using the date picker. They could navigate the date picker only with up and down arrows, not with the left arrow, right arrow, page up, or page down.
+* User preference on entering dates. 2 prefer to type dates  in, and 1 likes memorable date picker dropdowns.
+* One person was not able to tab to the date picker calendar icon and had to use a mouse.
+* One participant entered an incorrect date format but received no feedback (e.g., entering 10/1/2023 instead of 10/01/2023).
+* Date picker calendar icon disappeared for one person who was using a special dark mode and high-contrast extensions for her setup.
 
 ## Combo box
-Pain points felt for 4 out of 5 participants:
-* Doesn’t behave as users expect. They expect to be able to use 1st letter navigation to get to their selection (“T” takes them to states starting with “T”) - [4 out of 5 participants]. One person said it acted as expected (searched using ‘Texas”) and this user seemed savvy/familiar with combobox functionality conventions. 
-* One person was unclear that the “X” to the right in the box is meant to clear results. The participant commented that she only saw those in comboboxes where there were multiple selections possible - so she thought it had a deselect function rather than a clear function.
+4 out of 5 participants experienced friction:
+* 4 users expected to be able to use first-letter navigation (that “T” would take them to states starting with “T”). One person said it acted as expected (searched using the full word “Texas”), and this participant used the word “combobox” and  seemed familiar with combo box conventions.
+* One person didn’t understand that the “X” to the right in the box is used to clear results. The participant commented that she only saw the “X” in combo boxes where there were multiple selections possible — so she thought the component had a deselect function rather than a clear function.
+Positive: One person liked that when you enter something wrong, the combobox gives feedback of “No results found.” Often, she sees combo boxes that give no feedback.
 
-Positive: One person liked that when you enter something wrong, it gives feedback of “no results found.” Often she sees combo boxes that give no feedback and are just blank.
-
-There is past evidence/research for combobox that bolster the above findings:
-* Combobox problems documented in this [combobox bug report](https://github.com/uswds/uswds/issues/5161). Perhaps the recommendation should be to use a SELECT component for state dropdowns, not a combobox.
-* [Combobox feedback and recommendations](https://docs.google.com/document/d/11V_0QGD2NCNPLRJkH0gOkCw0kntY9Y_r8U33-hBd-yo/edit?usp=sharing) from research
-* [Video clip of user struggling with first letter nav issue](https://drive.google.com/file/d/1J25wdVSczuRf7YUfvPpUdt6xH-TLQjvO/view?usp=sharing):lock:
+Past evidence about combo box bolsters these findings:
+* Combo box problems documented in this [combobox bug report](https://github.com/uswds/uswds/issues/5161). USWDS may consider recommending using a “Select”component for state dropdowns, not a combobox.
 
 ## Validation
 Participants (4) were confused on what the purpose of this validation message was (we have seen 2 others in previous testing say the same thing (see below)), and no one noticed the state of it changing (the checkmark) once they entered the correct email. Users expect an error message (in-line validation or error at hitting submit button) if the input is invalid instead.
