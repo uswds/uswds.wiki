@@ -1,5 +1,13 @@
 # Abstract
-We performed usability testing with 5 participants with visual impairments to assess the usability and accessibility performance of several components. Participants used a mix of assistive technology: screen readers and screen magnification software. We found that users experienced the most friction with: combo box, date picker, input mask, validation, and buttons styled as links. Other components performed well, with some only needing minor improvements, including character count and file input. Components with the best performance were step indicator and accordion. After discussing the findings, the USWDS team has created issues (see 'Related Issues' below) to take action on making necessary improvements and will test the same components again within the next few sprints.
+In August through September of 2023, we performed usability testing with 5 participants with visual impairments to assess the usability and accessibility of several U.S. Web Design System (USWDS) components. Participants used a mix of assistive technology, including screen readers and screen magnification software. We found that users experienced the most friction with these components: 
+* combo box 
+* date picker 
+* input mask 
+* validation 
+* buttons styled as links 
+
+Other components performed well, with some, such as character count and file input, only needing minor improvements.Components with the best performance were step indicator and accordion. After discussing the findings, the USWDS team has created issues  to track necessary improvements. We will test the improved components again within the next few sprints.
+
 
 # Background
 The USWDS team aims to set up a process to regularly test its components for accessibility and UX with people with disabilities. This test is designed to be the start of what will be ongoing testing of components. The Inclusive Interactions Team conducted User Acceptance Testing (UAT) in late 2022 and early 2023, and uncovered some usability and accessibility issues with components. We are building off of their research — we will test the same components again using the existing ‘Round 2’ scenario and prototype. Some components will be updated with new functionality to see how they perform.
