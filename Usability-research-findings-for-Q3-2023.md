@@ -105,9 +105,6 @@ Past evidence about combo box bolsters these findings:
 * 4 participants were confused about the purpose of this validation message. In previous testing, 2 others said the same thing. Users expect an error message (in-line validation or error upon hitting the Submit button) about invalid input instead.
 * No one noticed the state changing (the checkmark) once they entered the correct email. 
 
-Previous research from patterns team: 🔒
-* UAT [Findings presentation slide 26](https://docs.google.com/presentation/d/10KwPR77BF4Xrp2Goz0St-YGuBVojSf0Fdm6tn5qEEsQ/edit?usp=sharing) 🔒
-* [Error message research and recommendations for USWDS presentation](https://docs.google.com/presentation/d/1SmjPMxol6JNpMaUhzXtVvkNcYXmnRsP-y-NOozKNuA0/edit?usp=sharing) 🔒
 
 # Components that caused minor friction
 
