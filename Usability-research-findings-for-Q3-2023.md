@@ -10,7 +10,7 @@ Other components performed well, with some, such as character count and file inp
 
 
 # Background
-The USWDS team aims to set up a process to regularly test its components for accessibility and UX with people with disabilities. This test was designed to be the first of ongoing component testing. We are building on User Acceptance Testing (UAT) conducted by the Inclusive Interactions Team in 2022 and 2023. Next, we will test the same components again. Some components will be updated before the second round of testing.
+The USWDS team aims to set up a process to regularly test its components for accessibility and UX with people with disabilities. This test was designed to be the first of ongoing component testing. We are building on User Acceptance Testing (UAT) conducted by the Inclusive Interactions Team in 2022 and 2023. We tested the same components, some of which were updated since the last round of testing. 
 
 # Goals
 1. Assess how USWDS components perform for people with visual impairments so that improvements can be made to enhance accessibility and the user experience.
