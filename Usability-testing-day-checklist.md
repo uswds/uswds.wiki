@@ -1,11 +1,11 @@
-# Usability testing: Steps to follow on the day of testing
+# Usability testing: steps to follow on the day of testing
 
 ## Before the session starts:
 * Send a reminder email to participants at least 1 hour prior to the session.
-* Create a notes document for each session (make a copy of the [note-taking template](https://docs.google.com/document/d/1UxPYEltYQCn3QFk1_FT3ywI00b8-6kX12toACwSjask/edit?usp=sharing):lock:) and send it to the note-taker. Only use participant ID, not PII (e.g. names)!
+* Create a notes document for each session (make a copy of the [note-taking template](https://docs.google.com/document/d/1UxPYEltYQCn3QFk1_FT3ywI00b8-6kX12toACwSjask/edit?usp=sharing):lock:) and send it to the note-taker. Only use participant ID, not personally identifiable information (PII, e.g. names)!
 * Be sure any modifications you want to make to the script (based on learnings from past sessions) are done.
 * Have tabs open for all the materials you will need during the session:
-  * Script - Be sure this is open on the screen where your camera is, so you appear to look at the participant as you talk (no side face!)
+  * Script - be sure this is open on the screen where your camera is, so you appear to look at the participant as you talk (no side face!)
   * Prototype
   * Notes doc (less important for facilitator)
 * Relatedly, close unneeded apps and tabs to reduce clutter.
