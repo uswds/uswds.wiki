@@ -64,7 +64,6 @@ Experience levels with using AT ranged from advanced beginner (2 years using AT)
 # Component testing results
 
 ## High level findings
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Component | Major friction experienced | Minor friction experienced | Good performance | Needs more research
 -- | -- | -- | -- | --
