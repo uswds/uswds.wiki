@@ -1,5 +1,5 @@
 # Summary
-In August through September of 2023, we performed usability testing with 5 participants with visual impairments to assess the usability and accessibility of several U.S. Web Design System (USWDS) components. Participants used a mix of assistive technology, including screen readers and screen magnification software. We found that users experienced the most friction with these components: 
+In August through September of 2023, we performed usability testing with five participants with visual impairments to assess the usability and accessibility of several U.S. Web Design System (USWDS) components. Participants used a mix of assistive technology, including screen readers and screen magnification software. We found that users experienced the most friction with these components: 
 * combo box 
 * date picker 
 * input mask 
@@ -17,16 +17,16 @@ The USWDS team aims to set up a process to regularly test its components for acc
 2. Test drive the process of conducting usability testing with people with disabilities in order to learn, build, and refine the process for future testing.
 
 # Method
-* 1-hour 20 minute moderated usability testing sessions conducted via video conference.
+* 1 hour and 20 minute moderated usability testing sessions conducted via video conference.
 * Semi-structured interviews and think aloud protocol.
 * Participants were given a fictional scenario and asked to interact with a semi-functional prototype. We observed and took note of user pain points or otherwise noteworthy interactions.
 
 # Participants
-**5 people with vision impairment participated**: 3 blind, 2 legally blind but with some vision  
+**Five people with vision impairment participated**: three blind, two legally blind but with some vision  
 
 **Assistive technology and tech setups used in sessions:**
 
-3 participants using only screen reader
+Three participants using only screen reader
 * VoiceOver on Macbook Air, Safari browser
 * NVDA on PC laptop with Windows 10 or 11, Edge browser
 * JAWS 2023, mini PC, typically uses Edge browser
@@ -37,16 +37,16 @@ One participant using only screen magnification
 One participant using a combination of screen reader and screen magnification
 * Fusion  (screen magnification & JAWS), Dell desktop PC with Windows 11, Chrome browser
 
-Experience levels with using AT ranged from advanced beginner (2 years using AT) to expert (20 years using AT).
+Experience levels with using assistive technology (AT) ranged from advanced beginner (two years using AT) to expert (20 years using AT).
 
 # General accessibility insights
 ## Most common challenges they face with websites or apps
-* Items that are not clearly marked or labeled. All 5 users said this. It’s important to organize the page well with proper headings, so users can easily parse the information. One user said, “I feel sometimes like instead of being given a nice organized book, you're just given like this pile of notes and it's just like one by one.”
+* Items that are not clearly marked or labeled. All five users said this. It’s important to organize the page well with proper headings, so users can easily parse the information. One user said, “I feel sometimes like instead of being given a nice organized book, you're just given like this pile of notes and it's just like one by one.”
 
 > “If somebody doesn't have headings designated in the website and you're having to tab or arrow through each tiny little thing that's on the page, that can be incredibly time consuming, especially if you're just kind of trying to do a quick look up”
 
 > “Wikipedia [is] a good example of how they organize the page. So I can see the, like their tree, so to speak of, of outline of how the content below is laid out.”
-* Popups and advertising that you can’t skip. 2 users said this.
+* Popups and advertising that you can’t skip. Two users said this.
 * Calendar pickers. “...why don't you let me just type in the date or use a dropdown menu or something? Because a lot of those times those calendar pickers don't work.”
 * No alt text for images.
 * Interactive maps with a pin instead of an address are unhelpful and unusable.
@@ -80,20 +80,20 @@ Banner |   |   |   | X
 
 # Components that caused the most friction
 ## Input mask
-* When participants entered incorrect characters, the component did not offer proper feedback, so they were not made aware that the characters were unacceptable. 4 participants commented about this issue. 
+* When participants entered incorrect characters, the component did not offer proper feedback, so they were not made aware that the characters were unacceptable. Four participants commented about this issue. 
 * Users didn’t know that the characters they were typing appeared in the field or automatically got deleted by the mask. 
 * One user said it was not apparent to her which characters were acceptable to begin with.
 
 ## Date picker
-* Keyboard controls did not work as expected. All 3 screen reader users whom we tested with had difficulty using the date picker. They could navigate the date picker only with up and down arrows, not with the left arrow, right arrow, page up, or page down.
-* User preference on entering dates. 2 prefer to type dates  in, and 1 likes memorable date picker dropdowns.
+* Keyboard controls did not work as expected. All three screen reader users whom we tested with had difficulty using the date picker. They could navigate the date picker only with up and down arrows, not with the left arrow, right arrow, page up, or page down.
+* User preference on entering dates. Two prefer to type dates  in, and one likes memorable date picker dropdowns.
 * One person was not able to tab to the date picker calendar icon and had to use a mouse.
 * One participant entered an incorrect date format but received no feedback (e.g., entering 10/1/2023 instead of 10/01/2023).
 * Date picker calendar icon disappeared for one person who was using a special dark mode and high-contrast extensions for her setup.
 
 ## Combo box
-4 out of 5 participants experienced friction:
-* 4 users expected to be able to use first-letter navigation (that “T” would take them to states starting with “T”). One person said it acted as expected (searched using the full word “Texas”), and this participant used the word “combobox” and  seemed familiar with combo box conventions.
+Four out of five participants experienced friction:
+* Four users expected to be able to use first-letter navigation (that “T” would take them to states starting with “T”). One person said it acted as expected (searched using the full word “Texas”), and this participant used the word “combobox” and  seemed familiar with combo box conventions.
 * One person didn’t understand that the “X” to the right in the box is used to clear results. The participant commented that she only saw the “X” in combo boxes where there were multiple selections possible — so she thought the component had a deselect function rather than a clear function.
 Positive: One person liked that when you enter something wrong, the combobox gives feedback of “No results found.” Often, she sees combo boxes that give no feedback.
 
@@ -101,14 +101,14 @@ Past evidence about combo box bolsters these findings:
 * Combo box problems documented in this [combobox bug report](https://github.com/uswds/uswds/issues/5161). USWDS may consider recommending using a “Select”component for state dropdowns, not a combobox.
 
 ## Validation
-* 4 participants were confused about the purpose of this validation message. In previous testing, 2 others said the same thing. Users expect an error message (in-line validation or error upon hitting the Submit button) about invalid input instead.
+* Four participants were confused about the purpose of this validation message. In previous testing, two others said the same thing. Users expect an error message (in-line validation or error upon hitting the Submit button) about invalid input instead.
 * No one noticed the state changing (the checkmark) once they entered the correct email. 
 
 
 # Components that caused minor friction
 
 ## File input
-Overall, this component is usable. 4 participants who tested it clearly understood it was an area where they needed to upload a file.  They could all open the dialog box by pressing the spacebar to select a file.
+Overall, this component is usable. Four participants who tested it clearly understood it was an area where they needed to upload a file.  They could all open the dialog box by pressing the spacebar to select a file.
 
 Issues:
 * One person commented that some sort of instructions might be nice. Instead of or in addition to “No file chosen,” guide the user on how to choose a file. 
@@ -117,9 +117,9 @@ Issues:
 
 
 ## Character count
-Overall, 3 participants gave very positive feedback. They liked how the component offered delayed feedback and let you know when you’ve gone over the character limit.
+Overall, three participants gave very positive feedback. They liked how the component offered delayed feedback and let you know when you’ve gone over the character limit.
 > “Oh, it worked really well. It was, it was giving me updates. It wasn't like being overzealous with it and trying to tell me how many characters there were every single time I typed a character like it was waiting until it was done. I think that works pretty well.”
-* That said, a majority of participants (3) prefer a hard cutoff when they have gone over the character limit. In other words, they prefer the system to stop allowing them to type characters. They said it’s annoying to type a lot of text in a box, not being told you’ve gone over the limit until you stop typing. It’s especially annoying for fast typers. Having to go back and see where to edit and cut content is a pain, so they’d rather just be prevented from exceeding the limit with some audible feedback. They still want the feedback of how many characters are left. 
+* That said, a majority of participants (three) prefer a hard cutoff when they have gone over the character limit. In other words, they prefer the system to stop allowing them to type characters. They said it’s annoying to type a lot of text in a box, not being told you’ve gone over the limit until you stop typing. It’s especially annoying for fast typers. Having to go back and see where to edit and cut content is a pain, so they’d rather just be prevented from exceeding the limit with some audible feedback. They still want the feedback of how many characters are left. 
 * The screen magnification user needs more visual affordance when she’s gone over the limit. She expected the component to outline the box in red or stop her from typing when she exceeded the limit. She didn’t notice when she went over the limit and didn’t notice the little white hint box saying she went over the cutoff.
 
 
@@ -128,7 +128,7 @@ Overall, 3 participants gave very positive feedback. They liked how the componen
 Though it seemed like the accordion was not well placed in the prototype itself, most understood that it was a collapsed thing that they could interact with to see more information.
 
 ## Step indicator
-Performed well for 4 out of 5 participants. They felt it oriented them well to what step they were at in the form.  They also felt they could anticipate how much of the form was left.
+Performed well for four out of five participants. They felt it oriented them well to what step they were at in the form.  They also felt they could anticipate how much of the form was left.
 
 # Components where more research is needed
 
@@ -142,7 +142,7 @@ Often, screen reader users use keyboard shortcuts to navigate certain elements (
 Based on these results, our team continues to study and discuss links styled as buttons.
 
 ## Banner
-2 users were confused by the banner component.
+Two users were confused by the banner component.
 * One user mistook it for a header. She said, “I was thinking then that might be more menu options. Because usually any buttons like that that are collapsed at the top of the page like that are usually menu, navigation things.”
 * Another user (has some vision) commented that it was another example of something labeled as a button that wasn’t a button. To this user, the banner looked more like a dropdown menu, combobox, or link.
 
@@ -165,7 +165,7 @@ Prioritize improvements for:
 > * Consider implementing a “hard cutoff’ (i.e., do not allow users to keep typing) when users go over character limit. More research may be needed to determine 
 > * Implement a salient visual cue, such as a red outline for the character box, when users go over the limit.
 * Combo box
-> * Either make changes to combo box to meet user expectations around first letter navigation or discuss whether state and country dropdowns should use the “Select” component instead of the “Combo box.” If necessary, change guidance  that recommends not to use select box for more than 15 options.
+> * Either make changes to combo box to meet user expectations around first letter navigation or discuss whether state and country dropdowns should use the “Select” component instead of the “Combo box.” If necessary, change guidance that recommends not to use select box for more than 15 options.
 
 * Validation
 > * Reevaluate the proper use cases and implementations for validation.
