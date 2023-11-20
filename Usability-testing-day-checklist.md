@@ -29,7 +29,7 @@
 * Pay attention to the participants’ energy levels throughout the session. Offer breaks or to end the session early if appropriate.
 * At the end of the session:
   * End the recording. Ensure the recording will be saved in the place you intend (such as in the cloud).
-  * Tell them how much they will be paid and how (e.g. 100 virtual gift card emailed within 5 business days). Confirm the best email address to send payment.
+  * Tell them how much they will be paid and how (e.g. $100 virtual gift card emailed within 5 business days). Confirm the best email address to send payment.
   * Ask if it's ok to contact them with follow-up questions. 
   * Ask if they might be interested in participating in future research studies, and ask if they know anyone else who might be interested that they could connect us with.
   * Thank them for their time and reiterate how helpful their feedback is to us.
