@@ -56,11 +56,12 @@ Overall, disabled states can confuse and frustrate users because:
 **Support screen readers**
 * Use aria-disabled=true rather than disabled, which lets the user know that a button is present. Use aria-live to prevent accidental submission of an incomplete form. 
 * You will still need to prevent the click programmatically using JavaScript. 
+
 **Provide feedback** to explain what just happened, what is happening now, and what will happen next. 
 * Use helper text or tooltips to explain why something is disabled. 
 * Use inline validation.
 
-**When to hide elements instead of disabling them**
+## When to hide elements instead of disabling them
 * The user is not authorized to use the control, so it is never available to the user.
 * The control is only active in rare situations. Don’t show the user a button that can’t be used or enabled.
 * A page has a lot of disabled functionality  (e.g., a whole extra block of form inputs).
