@@ -32,7 +32,7 @@ The table below outlines the steps and processes the core team takes when review
       <td>
         <ul>
           <li>Add to a Milestone </li>
-          <li>Add assignee; whomever is working on a solve for this issue. This could easily be a contributor who has submitted a pull request that solves to the issue.</li>
+          <li>Add assignee; whomever is working on a solution for this issue. This could easily be a contributor who has submitted a pull request that solves the issue.</li>
           <li>Move to “In progress” in ZenHub</li>
         </ul>
       </td>
