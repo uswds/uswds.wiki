@@ -39,10 +39,15 @@ Disabled states |   | X |   |  
 ## Memorable date 
 
 
+
+![image](https://github.com/user-attachments/assets/23f85b06-d1bd-4bef-9271-3a30906df179) 
 Version 1
 
 
+
+![image](https://github.com/user-attachments/assets/8f7ca579-083a-41a6-bf10-094e05dffc5d)
 Version 2
+
 
 **Most participants wanted help with entering or choosing correct data and wanted to avoid making mistakes, so they preferred the dropdown** in [memorable date version 1](https://federalist-d5e7c07c-6ffa-4b8e-935f-49a7df24a505.sites.pages.cloud.gov/preview/uswds/uswds-sandbox/al-zebra-prototype/pages/zebra-1/). (six participants).
 
@@ -72,7 +77,9 @@ In v1, hint messaging is overly descriptive and not helpful for screen reader us
 
 1. **The instructions announced when they first interact with the time picker are overly verbose.** Participants commented that it's so much information that it's confusing. This even hindered one blind JAWS user from selecting a time. They didn’t realize they had to hit enter to select a time, and the long instructions didn’t help: “It causes confusion with the information and…I have to listen [to] all of those carefully.”
 
-2. **To clear the time selection, screen readers announce “clear select contents,” which is unclear.** It’d be more helpful if they announced “clear the time” or something similar.
+2. **To clear the time selection, screen readers announce “clear select contents,” which is unclear.** It’d be more helpful if they announced “clear the time” or something similar. 
+![image](https://github.com/user-attachments/assets/90474c4d-bf21-457f-8fbe-05e9b4fc122a)
+
 
 
 **Requiring users to manually expand the time picker instead of auto expanding works fine** and is expected behavior for the two participants we asked. 
@@ -98,6 +105,7 @@ Native HTML error handling performed well overall for JAWS and NVDA and in Chrom
 
 **Minor friction:** 
 The focus indicator was blue on the input after error — it may match expectations better for it to be red with an icon.
+![image](https://github.com/user-attachments/assets/cf02aa22-6a9a-40de-bedf-99e3d239cb66)
 
 
 
@@ -152,6 +160,7 @@ Those with typical AND some sight
 
 ## Disabled states
 ### Tiled radio button 
+![image](https://github.com/user-attachments/assets/bb0a25d9-b6c0-4e75-9c4f-a1f499ea9612)
 
 **Disabled tiled radio button overall performed well for all participants.**
 * Screen reader users were all able to perceive that the option was unavailable and why it was unavailable. 
@@ -166,6 +175,7 @@ Those with typical AND some sight
 * One “typical sighted” person was not sure why an option was disabled and didn’t read the helper text.
 
 ### Submit button
+![image](https://github.com/user-attachments/assets/e2c7266e-6f83-47f6-b4e9-c754f9f6f45c)
 
 **Disabled submit button overall performed well (tested with five of eight participants)**
 
@@ -230,4 +240,17 @@ Radio buttons
 
 # Github issues
 
-forthcoming
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-4815c288-7fff-01fa-7fd0-17511ebbae2e"><div dir="ltr" style="margin-left:0pt;" align="left">
+Issue | Recommendation | Github issue
+-- | -- | --
+Memorable date: Dropdown options containing month name and number can be confusing for screen reader users. | Remove the numbers from the options and only display the month names. Still allow users to search using month name OR number. | [#5911](https://github.com/uswds/uswds/issues/5911) 
+Memorable date: Dropdown search functionality doesn't meet some users' expectations. | Update combo box search functionality to allow users to search by either the month name or month number. | [#5910](https://github.com/uswds/uswds/issues/5910)
+Memorable date: Hint messaging announced to screen readers is unclear and overly descriptive. | Change the hint message announced to screen readers to be relevant to each input and clear about digit requirements. | [#5902](https://github.com/uswds/uswds/issues/5902)
+Time picker: Verbose and unclear screen reader announcements make selecting and clearing a time difficult for some users. | Adjust the instructions read by screen readers to be shorter, clearer, and more helpful. Change the “clear contents” announcement to “clear the time selection” or something similar. | [#5905](https://github.com/uswds/uswds/issues/5905)
+Error handling: USWDS should offer more robust and comprehensive guidance for error handling. | Conduct a literature review to identify error handling best practices that will inform our guidance. | [#2663](https://github.com/uswds/uswds-site/issues/2663) Related issue: [#2476](https://github.com/uswds/uswds-site/issues/2476)
+Error handling: USWDS should offer component styling, previews, and/or variants that show proper error handling best practices for relevant form components. | Create a storybook preview for various components using the usa-form-group--error. | [#5839](https://github.com/uswds/uswds/issues/5839)
+Site alert: Some users could miss site alerts for a variety of reasons (see details above). | Add guidance that helps ensure that site alerts are noticeable to users. | [#2664](https://github.com/uswds/uswds-site/issues/2664)
+Radio button: Some users preferred tiled over default radio buttons. | Investigate use cases for default versus tiled radio buttons and update guidance accordingly. | [#2665](https://github.com/uswds/uswds-site/issues/2665)
+Banner: Some screen reader setups may not announce the full banner. | Consider solutions that would guarantee the entire banner is announced by screen readers in a multitude of tech setups and in JAWS forms mode. | [#5926](https://github.com/uswds/uswds/issues/5926)
+
+</div></b>Issue
