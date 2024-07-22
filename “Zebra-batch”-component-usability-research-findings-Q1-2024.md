@@ -232,7 +232,8 @@ Native HTML error handling performed well overall for JAWS and NVDA and in Chrom
 
 **Minor friction:** 
 The focus indicator was blue on the input after error — it may match expectations better for it to be red with an icon.
-<img src="https://github.com/user-attachments/assets/cf02aa22-6a9a-40de-bedf-99e3d239cb66" width="300" />
+
+<img src="https://github.com/user-attachments/assets/cf02aa22-6a9a-40de-bedf-99e3d239cb66" width="400" />
 
 
 
@@ -287,7 +288,7 @@ Those with typical AND some sight
 
 ## Disabled states
 ### Tiled radio button 
-<img src="https://github.com/user-attachments/assets/bb0a25d9-b6c0-4e75-9c4f-a1f499ea9612" width="300" />
+<img src="https://github.com/user-attachments/assets/bb0a25d9-b6c0-4e75-9c4f-a1f499ea9612" width="400" />
 
 **Disabled tiled radio button overall performed well for all participants.**
 * Screen reader users were all able to perceive that the option was unavailable and why it was unavailable. 
@@ -302,7 +303,7 @@ Those with typical AND some sight
 * One “typical sighted” person was not sure why an option was disabled and didn’t read the helper text.
 
 ### Submit button
-<img src="https://github.com/user-attachments/assets/e2c7266e-6f83-47f6-b4e9-c754f9f6f45c" width="300" />
+<img src="https://github.com/user-attachments/assets/e2c7266e-6f83-47f6-b4e9-c754f9f6f45c" width="400" />
 
 **Disabled submit button overall performed well (tested with five of eight participants)**
 
