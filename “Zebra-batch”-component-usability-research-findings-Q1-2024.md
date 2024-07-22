@@ -205,7 +205,7 @@ In v1, hint messaging is overly descriptive and not helpful for screen reader us
 1. **The instructions announced when they first interact with the time picker are overly verbose.** Participants commented that it's so much information that it's confusing. This even hindered one blind JAWS user from selecting a time. They didn’t realize they had to hit enter to select a time, and the long instructions didn’t help: “It causes confusion with the information and…I have to listen [to] all of those carefully.”
 
 2. **To clear the time selection, screen readers announce “clear select contents,” which is unclear.** It’d be more helpful if they announced “clear the time” or something similar. 
-![image](https://github.com/user-attachments/assets/90474c4d-bf21-457f-8fbe-05e9b4fc122a)
+<img src="https://github.com/user-attachments/assets/90474c4d-bf21-457f-8fbe-05e9b4fc122a" width="300" />
 
 
 
@@ -232,7 +232,7 @@ Native HTML error handling performed well overall for JAWS and NVDA and in Chrom
 
 **Minor friction:** 
 The focus indicator was blue on the input after error — it may match expectations better for it to be red with an icon.
-![image](https://github.com/user-attachments/assets/cf02aa22-6a9a-40de-bedf-99e3d239cb66)
+<img src="https://github.com/user-attachments/assets/cf02aa22-6a9a-40de-bedf-99e3d239cb66" width="300" />
 
 
 
@@ -287,7 +287,7 @@ Those with typical AND some sight
 
 ## Disabled states
 ### Tiled radio button 
-![image](https://github.com/user-attachments/assets/bb0a25d9-b6c0-4e75-9c4f-a1f499ea9612)
+<img src="https://github.com/user-attachments/assets/bb0a25d9-b6c0-4e75-9c4f-a1f499ea9612" width="300" />
 
 **Disabled tiled radio button overall performed well for all participants.**
 * Screen reader users were all able to perceive that the option was unavailable and why it was unavailable. 
@@ -302,7 +302,7 @@ Those with typical AND some sight
 * One “typical sighted” person was not sure why an option was disabled and didn’t read the helper text.
 
 ### Submit button
-![image](https://github.com/user-attachments/assets/e2c7266e-6f83-47f6-b4e9-c754f9f6f45c)
+<img src="https://github.com/user-attachments/assets/e2c7266e-6f83-47f6-b4e9-c754f9f6f45c" width="300" />
 
 **Disabled submit button overall performed well (tested with five of eight participants)**
 
