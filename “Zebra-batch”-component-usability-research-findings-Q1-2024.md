@@ -176,9 +176,9 @@ They weren’t sure if their anxiety or depression affects their experiences or 
 <img src="https://github.com/user-attachments/assets/8f7ca579-083a-41a6-bf10-094e05dffc5d" width="300" />
 
 
-**Most participants wanted help with entering or choosing correct data and wanted to avoid making mistakes, so they preferred the dropdown** in [memorable date version 1](https://federalist-d5e7c07c-6ffa-4b8e-935f-49a7df24a505.sites.pages.cloud.gov/preview/uswds/uswds-sandbox/al-zebra-prototype/pages/zebra-1/). (six participants).
+**Most participants wanted help with entering or choosing correct data and wanted to avoid making mistakes, so they preferred the dropdown** in [memorable date version 1](https://federalist-d5e7c07c-6ffa-4b8e-935f-49a7df24a505.sites.pages.cloud.gov/preview/uswds/uswds-sandbox/al-zebra-prototype/pages/zebra-1/) (six participants).
 
-**That said, some note that having a mix of inputs is problematic**(three participants). 
+**That said, some note that having a mix of inputs is problematic** (three participants). 
 * Two low vision participants commented that having a mix of inputs (dropdown and text input) could confuse some users or that they hadn’t encountered that approach before. 
 * One blind participant used the E command in forms mode to start entering the date because they assumed it would be an edit field, not a dropdown. 
 * The [VA has also found multiple inputs problematic](https://github.com/uswds/uswds-site/issues/2394).
