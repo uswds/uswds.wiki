@@ -225,7 +225,7 @@ Participants had the best experience and corrected errors quickly when they were
 Native HTML error handling performed well overall for JAWS and NVDA and in Chrome and Edge browsers. Participants were directed to the input that needed correcting. Screen readers alerted them to what was wrong so they knew how to fix it.
 
 **Major pain points:**
-*** Memorable data error handling performed poorly on VoiceOver on mobile.** Sometimes it does not announce what is wrong, and sometimes it only announces “fill out this field” on VoiceOver. VoiceOver users were not taken to the input that needed to be corrected. ([See this clip of a session on iPhone with VoiceOver.)](https://drive.google.com/file/d/1UHrP49Wp6JmUnO_9FAoGa7PJtfmQ3Vio/view?usp=sharing)
+*** Memorable data error handling performed poorly on VoiceOver on mobile.** Sometimes it does not announce what is wrong, and sometimes it only announces “fill out this field” on VoiceOver. VoiceOver users were not taken to the input that needed to be corrected. ([See this clip of a session on iPhone with VoiceOver.)](https://drive.google.com/file/d/1UHrP49Wp6JmUnO_9FAoGa7PJtfmQ3Vio/view?usp=sharing):lock:
 * **Memorable data error handling went poorly for Zoom magnification on Mac.** The “fill out this field” error only appeared at the input out of their field of view. Zoom magnification prevents automatic scrolling to the field. They had to hunt it down and fix it. 
 * **People didn’t want to be interrupted with error messages when they were in the middle of fixing the error.** One NVDA user said it was overzealous in validation — announcing it was invalid after each character typed, which was “annoying.” 
 * **Participants didn’t like that memorable date lets you enter and submit impossible data** (like 33 in the ‘Day’ input), which hurts their trust in the site. They expect it to not accept obviously incorrect data, or for it to guide you to fix errors like that and not let you submit them.
@@ -238,7 +238,7 @@ The focus indicator was blue on the input after error — it may match expectati
 
 
 ### Time picker 
-* Performed similarly to memorable date. (See this clip of [an error announcement while a user tested the time picker using VoiceOver on an iPhone](https://drive.google.com/file/d/13HQqPHAY-UKTTnAY6VSlTLrSOAEAcpJV/view?usp=sharing).) 
+* Performed similarly to memorable date. (See this clip of [an error announcement while a user tested the time picker using VoiceOver on an iPhone](https://drive.google.com/file/d/13HQqPHAY-UKTTnAY6VSlTLrSOAEAcpJV/view?usp=sharing).) :lock:
 * Since the error was close to the “submit” button, the zoom magnification user had an easier time locating and fixing the issue.
 
 ### **Recommendations for error handling**
