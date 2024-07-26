@@ -28,7 +28,7 @@ Can users with disabilities (visual, motor, or cognitive) who may use various as
 
 In particular, are components [perceivable, operable, and understandable](https://www.w3.org/TR/UNDERSTANDING-WCAG20/intro.html) to users? What, if any, problems might users of assistive technology or those who are not neurotypical face when trying to navigate and interact with the prototype elements?
 
-See more details in [research questions specific to each component](https://docs.google.com/document/d/1revmgR7Jjwl9zG9gUpfz4BASucLsi3NRsVfikD4RwNE/edit?usp=sharing).
+See more details in [research questions specific to each component](https://github.com/uswds/uswds/wiki/%22Zebra-batch%22-testing:-Specific-research-questions-for-each-component).
 
 ## Participants
 
