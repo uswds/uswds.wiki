@@ -273,8 +273,8 @@ Informational alert performed well, with minor friction:
 Those with typical AND some sight
 * Informational alert performed well overall with minor friction:
 * * One person using zoom magnification said they might miss it since they usually don't go to the very top of the page.
-* **The positioning of emergency alert 1 seems like the better option overall.** 
-* * Two people thought v1 stands out more. One person said v2 looks more like a decoration and is less noticeable. 
+* **The positioning of emergency alert 1 (with the banner displayed at the top of the page and the alert displaying under it) seems like the better option overall.** 
+* * Two people thought v1 stands out more. One person said v2 site alert (where it appears above the banner) looks more like a decoration and is less noticeable. 
 * * Another person said v2 makes the banner stand out more, but since we’re more interested in the emergency alert standing out, v1 may be the better option.
 * * One person had no preference between emergency alert v1 or v2. 
 
