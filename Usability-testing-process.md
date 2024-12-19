@@ -73,7 +73,7 @@ Things we keep in mind:
 
 11. **Send a reminder to participants to confirm their attendance.** We send a reminder a day before the test using the contact information they noted works best for them. 
 
-12. **Conduct the testing sessions.** Follow the detailed steps in our [testing day checklist](https://guides.18f.gov/ux-guide/research/do/#getting-informed-consent).
+12. **Conduct the testing sessions.** Follow the detailed steps in our [testing day checklist](https://github.com/uswds/uswds/wiki/Usability-testing-day-checklist).
 
 13. **Analyze and synthesize the results of the test.** Share key insights and recommendations with the team and other stakeholders. 
 
