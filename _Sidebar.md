@@ -2,6 +2,8 @@
 
 * [Best practices for testing with people with disabilities](https://github.com/uswds/uswds/wiki/Accessibility%E2%80%90first-usability-testing:-best-practices)
 
+* [Recruitment outreach procedure](https://github.com/uswds/uswds/wiki/Recruitment-outreach-procedure)
+
 * [Usability testing day checklist](https://github.com/uswds/uswds/wiki/Usability-testing-day-checklist)
 
 [“Zebra batch” component usability research findings Q1 2024](https://github.com/uswds/uswds/wiki/%E2%80%9CZebra-batch%E2%80%9D-component-usability-research-findings-Q1-2024)
