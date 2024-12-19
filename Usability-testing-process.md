@@ -59,7 +59,7 @@ Manual accessibility testing we do:
 
 10. **Prepare before the day of the session.**
 Things we keep in mind:
-* Understand how to use teleconferencing software while using a screen reader, to help participants if needed. The [VA has an excellent resource for planning testing that involves assistive devices](https://depo-platform-documentation.scrollhelp.site/research-design/research-assistive-technology-sessions).
+* Understand how to use teleconferencing software while using a screen reader, to help participants if needed. The [VA has an excellent resource for planning testing that involves assistive devices](https://depo-platform-documentation.scrollhelp.site/research-design/research-with-assistive-technology-users).
 * Invite an appropriate set of note-takers and observers:
     * Always have at least one Accessibility Specialist present as a note-taker or observer.
     * Limit to no more than two observers. While we want to include the team in observing testing to promote empathy and understanding, we need to create a balance with participants’ comfort. It may be intimidating to have extra observers on the call. Consider who needs to observe the session live and who can simply watch the recording afterwards.
