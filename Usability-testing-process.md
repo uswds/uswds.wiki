@@ -21,17 +21,17 @@ We aim for one round of usability testing per quarter for either:
 
 2. **Establish a baseline level of accessibility.** Before usability testing, core USWDS team members perform quality assurance (QA) and manual accessibility tests. These initial tests (color contrast, alternative text, etc.) are done in-house to catch basic accessibility issues.
 
-Automated accessibility scans we might do:
-* [Pa11y](https://pa11y.org/)
-* [Axe](https://www.deque.com/axe/)
-* [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)
-* [WAVE](https://wave.webaim.org/)
-* [Level Access](https://gsa.levelaccess.us/login.php)/Access Assistant
-* [Accessibility Insights](https://accessibilityinsights.io/)
+    Automated accessibility scans we might do:
+    * [Pa11y](https://pa11y.org/)
+    * [Axe](https://www.deque.com/axe/)
+    * [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)
+    * [WAVE](https://wave.webaim.org/)
+    * [Level Access](https://gsa.levelaccess.us/login.php)/Access Assistant
+    * [Accessibility Insights](https://accessibilityinsights.io/)
 
-Manual accessibility testing we do:
-* Keyboard navigation
-* Screen readers available to the team — currently NVDA, VoiceOver, Narrator, JAWS
+    Manual accessibility testing we do:
+    * Keyboard navigation
+    * Screen readers available to the team — currently NVDA, VoiceOver, Narrator, JAWS
 
 3. **Create a research plan.** We determine what we are trying to learn, why, and everything we might need to do this usability testing. Including:
 *** Participants:** We decide who needs to be recruited depending on our research questions. We typically need 8-12 participants for a usability test (note: if it is a majority-qualitative test without rigid structure, [PRA clearance](https://pra.digital.gov/do-i-need-clearance/) is NOT needed), plus optional 1-2 for the pilot tests (these are preliminary tests to troubleshoot any issues before the real tests). We try to recruit at least 2-3 people for each type of assistive tech used or disability represented that we’re focusing on in that round (for example, 3 screen reader users, 3 voice command users, 2 neurodiverse participants, etc.). 
