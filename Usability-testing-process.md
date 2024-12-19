@@ -35,7 +35,7 @@ Manual accessibility testing we do:
 
 3. **Create a research plan.** We determine what we are trying to learn, why, and everything we might need to do this usability testing. Including:
 *** Participants:** We decide who needs to be recruited depending on our research questions. We typically need 8-12 participants for a usability test (note: if it is a majority-qualitative test without rigid structure, [PRA clearance](https://pra.digital.gov/do-i-need-clearance/) is NOT needed), plus optional 1-2 for the pilot tests (these are preliminary tests to troubleshoot any issues before the real tests). We try to recruit at least 2-3 people for each type of assistive tech used or disability represented that we’re focusing on in that round (for example, 3 screen reader users, 3 voice command users, 2 neurodiverse participants, etc.). 
-* **Recruiting:** We recruit participants through partner organizations that serve people with disabilities, and draw from the USWDS research public participant panel we started building in early 2024 (see our [outreach & recruitment procedure](https://docs.google.com/document/d/1SUDJLmPC7ujmRB2i5zccz7Po_0wOya72kwXCiYJpMjw/edit?usp=sharing)). We sometimes also recruit using [GSA’s Voice of the Public program](https://www.usa.gov/user-research).
+* **Recruiting:** We recruit participants through partner organizations that serve people with disabilities, and draw from the USWDS research public participant panel we started building in early 2024 (see our [recruitment outreach procedure](https://github.com/uswds/uswds/wiki/Recruitment-outreach-procedure)). We sometimes also recruit using [GSA’s Voice of the Public program](https://www.usa.gov/user-research).
 * **Compensation:** We compensate participants per hour and may increase compensation depending on the length and complexity of the test. 
     * Standard testing is 5 per hour 
     * Screen reader session participants are typically compensated 00 or more since tests often take longer.
@@ -46,7 +46,7 @@ Manual accessibility testing we do:
 4. **Share the research plan with the core team, Product Lead, and Experience Lead so we can finalize our goals and approach to testing.** Once we agree, we move forward with recruiting the participants for usability testing. 
 
 5. **Select participants.** If we need to recruit outside of  our panel, we proactively reach out to community organizations. 
-    * Follow our outreach & recruitment procedure. 
+    * Follow our [recruitment outreach procedure](https://github.com/uswds/uswds/wiki/Recruitment-outreach-procedure). 
     * We may also recruit using [TTS's Voice of the Public program](https://www.usa.gov/user-research).
 
 6. **Build prototypes.** The researcher creates mockups of the prototype(s) needed for testing (currently in Mural), communicates requirements with core team developers, and collaborates with the team to refine. Prototypes are hosted in our development sandbox: you can see an [example prototype we used ](https://federalist-d5e7c07c-6ffa-4b8e-935f-49a7df24a505.sites.pages.cloud.gov/preview/uswds/uswds-sandbox/al-zebra-prototype/pages/zebra-1/)in our “zebra” batch component testing.
