@@ -84,6 +84,9 @@ Consult the [Prototype testing portion](https://depo-platform-documentation.scro
 * Avoid audio and video that start automatically
 * Allow a user to pause or stop content on their own
 
+# Disclaimer
+
+Links to nongovernment sources are made for educational or source citation purposes only, and do not represent an endorsement of the organizations by the General Services Administration. The General Services Administration does not assume any responsibility for the content, operation, or policies of other entities’ websites.
 
 # References
 * [Accessibility in User-Centered Design: Evaluating for Accessibility](http://www.uiaccess.com/accessucd/evaluate.html#utestpwds)
