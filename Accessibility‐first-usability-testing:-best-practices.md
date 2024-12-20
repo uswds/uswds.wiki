@@ -10,7 +10,7 @@
 **When recruiting participants with disabilities, being  intentional is essential.**
 * **Recruit with diversity in mind.** Don’t just recruit screen reader users — consider people with motor disabilities and situational lesser access (for example, those in rural areas with poor wifi). Reflect on all cases of who might need to use your product or service.
 * **Finding participants with disabilities:**
-* * Consider working with an external recruiting firm. Look for options that already have a variety of people with disabilities on their research panel.
+  * Consider working with an external recruiting firm. Look for options that already have a variety of people with disabilities on their research panel.
     *  Make key contacts by reaching out to sources and organizations that might serve your target user groups:
     *  Organizations that focus on specific disabilities or conditions
     *  Cross-disability organizations
@@ -21,7 +21,7 @@
     *  Seniors organizations and local senior centers
     *  Independent living organizations
     *  Social media groups
-* * Plan for additional time to recruit 
+  * Plan for additional time to recruit 
 
 **Technical preparation and logistics planning is a MUST.**
 * **Use pilot tests to work out difficulties,** such as issues that crop up with technology or other logistics, facilitation, etc.
