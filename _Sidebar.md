@@ -6,7 +6,7 @@
 
 * [Usability testing day checklist](https://github.com/uswds/uswds/wiki/Usability-testing-day-checklist)
 
-[Validation component literature review July 2024](https://github.com/uswds/uswds/wiki/Validation-literature-review)
+[Validation component literature review July 2024](https://github.com/uswds/uswds/wiki/Validation-component-literature-review)
 
 [“Zebra batch” component usability research findings Q1 2024](https://github.com/uswds/uswds/wiki/%E2%80%9CZebra-batch%E2%80%9D-component-usability-research-findings-Q1-2024)
 * [Specific research questions for each component in "Zebra" testing](https://github.com/uswds/uswds/wiki/%22Zebra-batch%22-testing:-Specific-research-questions-for-each-component)
