@@ -1,6 +1,6 @@
-# **Validation Component Literature Review**
 
-## Exploring use cases for the validation component
+
+# Exploring use cases for the validation component
 
 Created Jan 9, 2024   
 Last Updated  Jul 3, 2024 by [Jacline Contrino - QQE-C](mailto:jacline.contrino@gsa.gov)
