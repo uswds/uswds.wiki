@@ -68,7 +68,7 @@ Perhaps live validation could be presented as an [icon list](https://designsyste
 
 * Forms and components that are designed well enough so that they prevent errors/mistakes in the first place:  
   * Clear labels and hint text  
-  * One thing per page forms \[link to article\]  
+  * [One thing per page forms: Smashing Magazine](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/) 
   * \[link and list USWDS form patterns best practices\]  
 * Inline validation should appear near form inputs. It should be triggered “on blur” or when the focus indicator leaves the input.  
 * Error messages appear when the user tries to submit.  
