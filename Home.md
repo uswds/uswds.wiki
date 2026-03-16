@@ -1,24 +1,43 @@
+## USWDS basics
+For repository-specific info, see the [README](https://github.com/uswds/uswds?tab=readme-ov-file#united-states-web-design-system).
+
+Here’s how I think through and prioritize ("I" being [Anne Petersen](https://github.com/annepetersen), current USWDS lead: hi :wave:) USWDS work, from broadly to more specifically:
+
+* [USWDS mission, vision, polestar](https://designsystem.digital.gov/about/)
+* [USWDS product values](https://designsystem.digital.gov/about/product-values/)
+* [USWDS design principles](https://designsystem.digital.gov/design-principles/)
+* [USWDS engineering values](https://github.com/uswds/uswds-proposals/blob/main/docs/engineering-values.md)
+* [USWDS architectural decision records](https://github.com/uswds/uswds-proposals/tree/main/decisions)
+
+And then even more concretely, here's the [USWDS lifecycle process](https://designsystem.digital.gov/components/lifecycle/) — this is how the system gets added to or significantly changed. Each step has a [bunch](https://github.com/uswds/uswds/discussions/5764) of [sub-steps](https://designsystem.digital.gov/about/contribute/#suggest-a-new-component-2): that page is a high-level overview. More [minor changes](https://designsystem.digital.gov/about/contribute/#propose-a-feature-request-or-enhancement-2) go through [other processes](https://designsystem.digital.gov/about/contribute/#report-bugs-2).
+
+USWDS is an open source (and public domain!) product: you — yes, you! — [can get involved](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md). 
+
+USWDS becomes a better system with [more community involvement](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md).
+
 ### History
-The U.S. Web Design System (USWDS) was created by a collaborative team at 18F and the U.S. Digital Service in 2015, under the guidance of an advisory board of talented, experienced government staff in the CFPB, the Food and Drug Administration, the Department of Veterans Affairs, the Social Security Administration, the Department of Education, the Internal Revenue Service, and GSA. USWDS is now a product of GSA’s [Technology Transformation Service](https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services), maintained by the Office of Solutions. Read about the [initial process](https://18f.gsa.gov/2015/09/28/web-design-standards/) and learn [where we’ve been and where we’re going](https://designsystem.digital.gov/about/monthly-calls/#september-2023-mission-vision-and-polestar).
+The U.S. Web Design System (USWDS) was created by a collaborative team at 18F and the U.S. Digital Service in 2015, under the guidance of an advisory board of talented, experienced government staff in the CFPB, the Food and Drug Administration, the Department of Veterans Affairs, the Social Security Administration, the Department of Education, the Internal Revenue Service, and GSA. USWDS is now a product of GSA’s [Technology Transformation Service](https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services), maintained by the Digital Services Division. Read about the [initial process](https://blog.18f.org/2015/09/28/web-design-standards/) and learn [where we’ve been and where we’re going](https://designsystem.digital.gov/about/monthly-calls/#september-2023-mission-vision-and-polestar).
 
 
 ## [How to contribute](https://designsystem.digital.gov/about/contribute/)
-[[Contribution guidelines|https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md]]
+[Contribution guidelines](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md)
+
+[Community / roles and responsibilities](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md)
 
 
 ## Planning
 
 ### [Release process](https://github.com/uswds/uswds/wiki/Release-process)
-How we cut new releases, step by step.
+How to cut new USWDS releases, step by step.
 
 ### [Workflow](https://github.com/uswds/uswds/wiki/Workflow)
-The workflow process the core team uses for incoming issues and pull requests.
+The process the USWDS internal team uses for incoming issues and pull requests.
 
 
 ## Strategy and roadmap
 
 ### [Roadmap](https://github.com/orgs/uswds/projects/8/views/59)
-Our roadmap shows work we intend to start in the short- and medium-terms. [Our site's product roadmap page](https://designsystem.digital.gov/about/product-roadmap/) provides a little more context.
+This roadmap shows work intended to start in the short- and medium-terms. [Our site's product roadmap page](https://designsystem.digital.gov/about/product-roadmap/) provides a little more context.
 
 
 ## [[Design principles|https://designsystem.digital.gov/about/design-principles/]]
@@ -42,6 +61,9 @@ Our roadmap shows work we intend to start in the short- and medium-terms. [Our s
 
 [Websites using the Design System](https://designsystem.digital.gov/documentation/showcase/)
 
+[Implementations of USWDS](https://designsystem.digital.gov/documentation/implementations/) in other frameworks, content management systems, etc.
+
+[USWDS community assets](https://github.com/uswds/uswds/discussions/categories/community-assets): A place to share how you’ve extended an implementation of core USWDS or see how others have done so.
 
 ## Archive
 
