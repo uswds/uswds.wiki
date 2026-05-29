@@ -54,7 +54,8 @@ When reviewing issues and pull requests submitted to USWDS:
         <li>Test on staging site</li>
         <li>Code must pass all automated tests, manual checks and content reviews, and be a [signed commit](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md#setting-up-verified-commits)</li>
         <li>Reviewer asks for changes and sends back to assignee, or approves</li>
-        <li>Fed final review and approval</li>
+        <li>Reviewer changes Status to Initial Fed Review or Fed Final Review</li>
+        <li>GSA-internal federal staff completes final review and approval</li>
         <li>Merge pull request, delete branch</li>
         <li>Move to “Done”</li>
        </ul>
