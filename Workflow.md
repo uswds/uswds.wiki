@@ -28,8 +28,8 @@ When reviewing issues and pull requests submitted to USWDS:
       <th scope="row" align="left">Backlog</th>
       <td>
         <ul>
-          <li>Add appropriate [Labels](https://github.com/uswds/uswds/labels):</li>
-          <li>Add [Status<](https://github.com/orgs/uswds/projects/8/views/49)/li>
+          <li>Add appropriate <a href="https://github.com/uswds/uswds/labels">Labels:</a></li>
+          <li>Add <a href="https://github.com/orgs/uswds/projects/8/views/49">Status</a></li>
           <li>Add Type[s]</li>
           <li>Add Skill[s]</li>
           <li>Add Priority</li>
