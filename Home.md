@@ -1,5 +1,5 @@
 ## USWDS basics
-For repository-specific info, see the [README](https://github.com/uswds/uswds?tab=readme-ov-file#united-states-web-design-system).
+For repository-specific info, see the repository's [README](https://github.com/uswds/uswds?tab=readme-ov-file#united-states-web-design-system).
 
 Here’s how I think through and prioritize ("I" being [Anne Petersen](https://github.com/annepetersen), current USWDS lead: hi :wave:) USWDS work, from broadly to more specifically:
 
@@ -9,7 +9,7 @@ Here’s how I think through and prioritize ("I" being [Anne Petersen](https://g
 * [USWDS engineering values](https://github.com/uswds/uswds-proposals/blob/main/docs/engineering-values.md)
 * [USWDS architectural decision records](https://github.com/uswds/uswds-proposals/tree/main/decisions)
 
-And then even more concretely, here's the [USWDS lifecycle process](https://designsystem.digital.gov/components/lifecycle/) — this is how the system gets added to or significantly changed. Each step has a [bunch](https://github.com/uswds/uswds/discussions/5764) of [sub-steps](https://designsystem.digital.gov/about/contribute/#suggest-a-new-component-2): that page is a high-level overview. More [minor changes](https://designsystem.digital.gov/about/contribute/#propose-a-feature-request-or-enhancement-2) go through [other processes](https://designsystem.digital.gov/about/contribute/#report-bugs-2).
+And then even more concretely — that is, the next level more tactical — here's the [USWDS lifecycle process](https://designsystem.digital.gov/components/lifecycle/), which is how the system gets added to or significantly changed. Each step in that process has a [bunch](https://github.com/uswds/uswds/discussions/5764) of [sub-steps](https://designsystem.digital.gov/about/contribute/#suggest-a-new-component-2), but that page is a high-level overview. More [minor changes](https://designsystem.digital.gov/about/contribute/#propose-a-feature-request-or-enhancement-2) go through [other processes](https://designsystem.digital.gov/about/contribute/#report-bugs-2).
 
 USWDS is an open source (and public domain!) product: you — yes, you! — [can get involved](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md). 
 
