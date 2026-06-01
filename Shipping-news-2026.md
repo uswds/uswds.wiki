@@ -18,7 +18,7 @@ Oh hello there! :wave:
 - Range slider component work
 - Updating Storybook
 - [Date picker component accessibility improvement PR review](https://github.com/uswds/uswds/pull/6593)
-- Presenting internally on the [difference between the Federal Website Standards and USWDS](https://docs.google.com/presentation/d/1gReJ32_cRj0dyatSe2UBmZ5fDxvmTvLKUH4vHMI_dGo/edit?slide=id.g245af80a169_0_93#slide=id.g245af80a169_0_93) (TTS-internal link, but similar material is available in [this monthly call](https://designsystem.digital.gov/about/monthly-calls/#december-2024-uswds-and-federal-website-standards))
+- Presenting internally on the [difference between the Federal Website Standards and USWDS](https://docs.google.com/presentation/d/1gReJ32_cRj0dyatSe2UBmZ5fDxvmTvLKUH4vHMI_dGo/edit?slide=id.g245af80a169_0_93#slide=id.g245af80a169_0_93) (TTS-internal link, but similar material is available in [this monthly call](https://designsystem.digital.gov/about/monthly-calls/#december-2024-uswds-and-federal-website-standards), with more at [standards.digital.gov](https://standards.digital.gov/))
 - Alert component guidance
 
 **Risks**
