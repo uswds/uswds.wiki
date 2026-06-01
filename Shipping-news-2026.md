@@ -31,3 +31,4 @@ United States Web Design System consistent with the policies set forth in this o
 - Continued triage
 - Further [workflow](https://github.com/uswds/uswds/wiki/Workflow) and [charter](https://github.com/uswds/uswds/wiki/USWDS-Open-Source-Community-charter) definition
 - Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1)
+- uswds-elements token refinement
