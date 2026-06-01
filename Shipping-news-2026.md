@@ -1,6 +1,6 @@
 # USWDS shipping news June 2026
 
-Oh hello there! 
+Oh hello there! :wave:
 
 ## early June 2026 updates
 
