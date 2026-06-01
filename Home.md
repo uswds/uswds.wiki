@@ -39,8 +39,16 @@ The process the USWDS internal team uses for incoming issues and pull requests.
 ### [Roadmap](https://github.com/orgs/uswds/projects/8/views/59)
 This roadmap shows work intended to start in the short- and medium-terms. [Our site's product roadmap page](https://designsystem.digital.gov/about/product-roadmap/) provides a little more context.
 
+## What's happening with USWDS
 
-## [[Design principles|https://designsystem.digital.gov/about/design-principles/]]
+See the USWDS roadmap :arrow_up:
+
+and our Shipping news (forthcoming)
+
+
+## Research & design
+[[Design principles|https://designsystem.digital.gov/about/design-principles/]]
+
 ### [[Research|https://designsystem.digital.gov/about/research/]]
 [Usability testing process](https://github.com/uswds/uswds/wiki/Usability-testing-process)
 
