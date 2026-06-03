@@ -43,7 +43,7 @@ This roadmap shows work intended to start in the short- and medium-terms. [Our s
 
 See the USWDS roadmap :arrow_up:
 
-and our Shipping news (forthcoming)
+and [USWDS Shipping news](https://github.com/uswds/uswds/wiki/Shipping-news-2026) 
 
 
 ## Research & design
