@@ -1,3 +1,1 @@
-
-***
-[USWDS main site](https://designsystem.digital.gov/)
+[U.S. Web Design System](https://designsystem.digital.gov/)
