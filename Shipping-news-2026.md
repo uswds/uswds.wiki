@@ -13,6 +13,7 @@ Oh hello there! :wave:
 - [Workflow](https://github.com/uswds/uswds/wiki/Workflow) updates 
 - [Review guidelines](https://github.com/uswds/uswds/blob/ab4bf1f3d864c45a7e79000be07c661ac6535253/GOVERNANCE.md#review-guidelines) updates 
 - New method to communicate with the [USWDS Open Source Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#uswds-open-source-community-members) (started this past Friday)
+- [Published review guidelines](https://github.com/uswds/uswds/blob/develop/GOVERNANCE.md#review-guidelines) 
 
 **In progress**
 - Range slider component work
