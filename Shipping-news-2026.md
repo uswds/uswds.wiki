@@ -12,15 +12,15 @@ Oh hello there! :wave:
 - [Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#uswds-community-contributors) updates 
 - [Workflow](https://github.com/uswds/uswds/wiki/Workflow) updates 
 - [Review guidelines](https://github.com/uswds/uswds/blob/ab4bf1f3d864c45a7e79000be07c661ac6535253/GOVERNANCE.md#review-guidelines) updates 
-- New method to communicate with the [USWDS Open Source Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#uswds-open-source-community-members) (started this past Friday)
-- [Published review guidelines](https://github.com/uswds/uswds/blob/develop/GOVERNANCE.md#review-guidelines) 
+- New method to communicate with the [USWDS Open Source Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#uswds-open-source-community-members) 
 
 **In progress**
 - Range slider component work
-- Updating Storybook
+- Updating Storybook versions
 - [Date picker component accessibility improvement PR review](https://github.com/uswds/uswds/pull/6593)
 - Presenting internally on the [difference between the Federal Website Standards and USWDS](https://docs.google.com/presentation/d/1gReJ32_cRj0dyatSe2UBmZ5fDxvmTvLKUH4vHMI_dGo/edit?slide=id.g245af80a169_0_93#slide=id.g245af80a169_0_93) (TTS-internal link, but similar material is available in [this monthly call](https://designsystem.digital.gov/about/monthly-calls/#december-2024-uswds-and-federal-website-standards), with more at [standards.digital.gov](https://standards.digital.gov/))
 - Alert component guidance
+- USWDS Open Source Community communication
 
 **Risks**
 
@@ -31,6 +31,8 @@ United States Web Design System consistent with the policies set forth in this o
 **Upcoming**
 - Continued triage (such as modal and memorable date accessibility issues)
 - Further [workflow](https://github.com/uswds/uswds/wiki/Workflow) and [charter](https://github.com/uswds/uswds/wiki/USWDS-Open-Source-Community-charter) definition
-- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1)
+- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1): filling out new sprints
 - uswds-elements token refinement
+- Public Sans dependency debt
 - will evaluate character count and date picker
+- Consults 
