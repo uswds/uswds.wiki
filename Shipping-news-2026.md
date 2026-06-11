@@ -43,3 +43,4 @@ United States Web Design System consistent with the policies set forth in this o
 - "[Q: Does the Antideficiency act (ADA) prohibit all use of OSS due to limitations on voluntary services? No.](https://risacher.github.io/DoD-OSS-FAQ/#q-does-the-antideficiency-act-ada-prohibit-all-use-of-oss-due-to-limitations-on-voluntary-services)"
 - [NYS design system’s MCP server](https://github.com/ITS-HCD/nysds/tree/develop/packages/mcp-server)
 - [VA Design System’s MCP / prototyping kit](https://www.npmjs.com/package/@department-of-veterans-affairs/vads-mcp-server)
+- [CircleCI feature outage due to updating their internal design system](https://status.circleci.com/incidents/2l1y8dhrvtzd)
