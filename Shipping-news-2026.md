@@ -13,6 +13,9 @@ Oh hello there! :wave:
 - [Workflow](https://github.com/uswds/uswds/wiki/Workflow) updates 
 - [Review guidelines](https://github.com/uswds/uswds/blob/ab4bf1f3d864c45a7e79000be07c661ac6535253/GOVERNANCE.md#review-guidelines) updates 
 - New method to communicate with the [USWDS Open Source Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#uswds-open-source-community-members) 
+- Governance discussions
+- Published [Making the case for USWDS](https://github.com/uswds/uswds/wiki/Making-the-case-for-USWDS)
+- Public Sans repo debt level of effort estimate
 
 ### In progress
 - Range slider component work
