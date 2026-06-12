@@ -1,4 +1,4 @@
-[Shipping news](https://github.com/uswds/uswds/wiki/Shipping-news-2026)
+[Shipping news 2026](https://github.com/uswds/uswds/wiki/Shipping-news-2026)
 
 [Usability testing process](https://github.com/uswds/uswds/wiki/Usability-testing-process)
 
