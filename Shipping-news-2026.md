@@ -30,8 +30,6 @@ Oh hello there! :wave:
 ### Risks
 
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
-- Despite reaching out more than once, USWDS has still had no contact from or with OMB, OFCIO, NDS, or GSA leadership regarding the [relevant EO](https://public-inspection.federalregister.gov/2025-16396.pdf?1756134908) that directs the GSA Administrator to "update the
-United States Web Design System consistent with the policies set forth in this order" in a section about implementation that "shall produce initial results by July 4, 2026"
 
 ### Upcoming
 - Continued triage (such as modal and memorable date accessibility issues)
