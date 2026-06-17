@@ -1,8 +1,50 @@
 # USWDS shipping news June 2026
 
-Oh hello there! :wave:
+## late June 2026 updates
+
+Hello again! :wave:
+
+### Completed
+
+- Maintenance-ing
+- [Security updates](https://github.com/uswds/uswds/pulls?q=is%3Apr+author%3Aapp%2Fdependabot+is%3Aclosed) — dependabot updates in the main repo are done :white_check_mark:
+- Triage of [new items](https://github.com/uswds/uswds/issues)
+- PR review, PR review, [PR review!](https://en.wikipedia.org/wiki/Steve_Ballmer#cite_note-64) 
+- Consults
+- Sharing some news (see the end of this update)*  
+
+### In progress
+- [Tooling](https://github.com/uswds/uswds/pull/6708) to [save time spent on code reviews](https://github.com/uswds/uswds/issues/6707)
+- Fixing [sass deprecation warnings](https://github.com/uswds/uswds/issues/6104)
+- Range slider component work
+- Updating Storybook versions
+- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2) soon
+- [USWDS Open Source Community](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md) communication and workflow discussion
+- Continued triage
+- Rebooting processes, including updating the [USWDS roadmap](https://github.com/orgs/uswds/projects/8/views/59)
+
+### Risks
+
+- Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
+
+### Upcoming
+- Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
+- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1): filling out new sprints
+- Tokens framework
+- Paying down Public Sans dependency debt
+- Will evaluate character count and date picker
+- [Consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
+
+*Posted 6/16/26 to the [#uswds-public Slack channel](https://designsystem.digital.gov/about/community/#join-the-community-2): 
+> I know the USWDS community (including me!) has been watching for news about [this executive order](https://www.whitehouse.gov/presidential-actions/2025/08/improving-our-nation-through-better-design/)’s impact on the design system. Late yesterday, I got notified that there’s been a change in direction when it comes to Sec.3(ii), the part about updating USWDS consistent with that EO — and bottom line: that’s no longer a requirement.
+
+> If anything changes, we’ll work with the CDO.
+
+
 
 ## early June 2026 updates
+
+Oh hello there! :wave:
 
 ### Completed
 
