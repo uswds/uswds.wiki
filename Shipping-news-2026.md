@@ -8,6 +8,7 @@ Hello again! :wave:
 
 - Maintenance-ing
 - [Security updates](https://github.com/uswds/uswds/pulls?q=is%3Apr+author%3Aapp%2Fdependabot+is%3Aclosed) — dependabot updates in the main repo are done :white_check_mark:
+- [Character count accessibility improvement PR review](https://github.com/uswds/uswds/pull/6595)
 - Triage of [new items](https://github.com/uswds/uswds/issues)
 - PR review, PR review, [PR review!](https://en.wikipedia.org/wiki/Steve_Ballmer#cite_note-64) 
 - Consults
