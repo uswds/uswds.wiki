@@ -8,6 +8,7 @@ Hello again! :wave:
 
 - Maintenance-ing
 - [Security updates](https://github.com/uswds/uswds/pulls?q=is%3Apr+author%3Aapp%2Fdependabot+is%3Aclosed) — dependabot updates in the main repo are done :white_check_mark:
+- [Date picker component accessibility improvement PR review](https://github.com/uswds/uswds/pull/6593)
 - [Character count accessibility improvement PR review](https://github.com/uswds/uswds/pull/6595)
 - Triage of [new items](https://github.com/uswds/uswds/issues)
 - PR review, PR review, [PR review!](https://en.wikipedia.org/wiki/Steve_Ballmer#cite_note-64) 
@@ -17,6 +18,7 @@ Hello again! :wave:
 ### In progress
 - [Tooling](https://github.com/uswds/uswds/pull/6708) to [save time spent on code reviews](https://github.com/uswds/uswds/issues/6707)
 - Fixing [sass deprecation warnings](https://github.com/uswds/uswds/issues/6104)
+- Investigating and fixing [modal component accessibility improvements](https://github.com/uswds/uswds/issues/6427)
 - Range slider component work
 - Updating Storybook versions
 - Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2) soon
