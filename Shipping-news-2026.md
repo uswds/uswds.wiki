@@ -1,4 +1,32 @@
-# USWDS shipping news June 2026
+# USWDS shipping news 2026
+
+## early July 2026
+
+Why hello again! :wave: And happy birthday, America! :us: :tada:
+
+### Completed
+- label continuity between /uswds and /uswds-site
+- automating [Past contributor list](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#past-contributors) (thanks [@DinneK](https://github.com/DinneK)!)
+
+### In progress
+- Updating Storybook versions
+- Continued triage
+- Rebooting processes, including updating the [USWDS roadmap](https://github.com/orgs/uswds/projects/8/views/59)
+
+### On hold
+- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2) 
+
+### Risks
+
+- Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
+
+### Upcoming
+- Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
+- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1): filling out new sprints
+- Tokens framework
+- Paying down Public Sans dependency debt
+- Will evaluate character count and date picker
+- [Consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
 
 ## late June 2026 updates
 
