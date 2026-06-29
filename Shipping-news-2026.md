@@ -21,6 +21,7 @@ Why hello again! :wave: And happy birthday, America! :us: :tada:
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
 
 ### Upcoming
+- Wrapping up the [next-to-last accessibility test page](https://github.com/uswds/uswds-site/issues/3227)
 - Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
 - Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1): filling out new sprints
 - Tokens framework
