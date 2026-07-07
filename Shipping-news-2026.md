@@ -5,13 +5,15 @@
 Why hello again! :wave: And happy birthday, America! :us: :tada:
 
 ### Completed
-- label continuity between /uswds and /uswds-site
-- automating [Past contributor list](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#past-contributors) (thanks [@DinneK](https://github.com/DinneK)!)
+- GitHub label continuity between /uswds and /uswds-site
+- Automating [Past contributor list](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#past-contributors) (thanks [@DinneK](https://github.com/DinneK)!)
+- Public Sans dependency debt work
 
 ### In progress
 - Updating Storybook versions
 - Continued triage
 - Rebooting processes, including updating the [USWDS roadmap](https://github.com/orgs/uswds/projects/8/views/59)
+- Token planning
 
 ### On hold
 - Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2) 
@@ -23,10 +25,9 @@ Why hello again! :wave: And happy birthday, America! :us: :tada:
 ### Upcoming
 - Wrapping up the [next-to-last accessibility test page](https://github.com/uswds/uswds-site/issues/3227)
 - Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
-- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/1): filling out new sprints
+- Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/38): filling out new sprints
 - Tokens framework
-- Paying down Public Sans dependency debt
-- Will evaluate character count and date picker
+- Evaluate character count and date picker
 - [Consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
 
 ## late June 2026 updates
