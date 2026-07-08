@@ -8,27 +8,30 @@ Why hello again! :wave: And happy birthday, America! :us: :tada:
 - GitHub label continuity between /uswds and /uswds-site
 - Automating [Past contributor list](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#past-contributors) (thanks [@DinneK](https://github.com/DinneK)!)
 - Public Sans dependency debt work
+- [Published the link](https://github.com/uswds/uswds-site/pull/3229) to the [Accessibility test page](https://designsystem.digital.gov/components/language-selector/accessibility-tests/) on the [Language selector component page](https://designsystem.digital.gov/components/language-selector/)
+- Fixed [Modal component reading content twice](https://github.com/uswds/uswds/pull/6703)
+- Added a [workflow to identify unexpected changes](https://github.com/uswds/uswds/pull/6708), which will speed up PR review
 
 ### In progress
 - Updating Storybook versions
 - Continued triage
 - Rebooting processes, including updating the [USWDS roadmap](https://github.com/orgs/uswds/projects/8/views/59)
-- Token planning
+- Token framework planning
 
 ### On hold
-- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2) 
+- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2)
+- Publishing [Range slider component accessibility checklist page](https://github.com/uswds/uswds-site/issues/3129) 
 
 ### Risks
 
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
 
 ### Upcoming
-- Wrapping up the [next-to-last accessibility test page](https://github.com/uswds/uswds-site/issues/3227)
+- Wrapping up the [last accessibility test page](https://github.com/uswds/uswds-site/issues/3129)
 - Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
 - Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/38): filling out new sprints
-- Tokens framework
 - Evaluate character count and date picker
-- [Consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
+- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
 
 ## late June 2026 updates
 
