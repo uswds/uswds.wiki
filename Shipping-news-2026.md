@@ -5,7 +5,7 @@
 Hi! Glad you're here. :wave: 
 
 ### Completed
-- Upgrade to Storybook v9 (thank you [@olsonap](https://github.com/olsonap)!)
+- Upgrade to Storybook v9 (thank you [@ericsorenson](https://github.com/ericsorenson)!)
 - Comprehensive token planning: the PR itself is coming soon to a PR near you
 - A bunch of [fixes](https://github.com/uswds/uswds/issues?q=is%3Aissue%20state%3Aclosed) ([here](https://github.com/uswds/uswds/pulls?q=is%3Apr+is%3Aclosed) and [here too](https://github.com/uswds/uswds-site/pulls?q=is%3Apr+is%3Aclosed))
 
@@ -14,16 +14,17 @@ Hi! Glad you're here. :wave:
 - Auditing contributions to the develop branch since 3.13.0
 - Prep for a brief USWDS office half hour (see [#uswds-public](https://designsystem.digital.gov/about/community/)); more to come
 - Continuing PR triage and review
+- Updating the [legacy SASS `if()` to the official CSS `if()` syntax](https://sass-lang.com/documentation/breaking-changes/if-function/) 
 
 ### On hold
 - Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2)
 - Publishing [Range slider component accessibility checklist page](https://github.com/uswds/uswds-site/issues/3129) 
+- Upgrading to Storybook v10 (blocked due to upstream bug)
 
 ### Risks
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
 
 ### Upcoming
-- Upgrading to Storybook v10
 - Wrapping up the [last accessibility test page](https://github.com/uswds/uswds-site/issues/3129)
 - Expanding our [workflow](https://github.com/uswds/uswds/wiki/Workflow) to the USWDS Open Source Community
 - Updating the [USWDS GitHub roadmap](https://github.com/orgs/uswds/projects/8/views/38): filling out new sprints
