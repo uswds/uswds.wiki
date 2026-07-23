@@ -6,15 +6,16 @@ Hi! Glad you're here. :wave:
 
 ### Completed
 - Upgrade to Storybook v9 (thank you [@ericsorenson](https://github.com/ericsorenson)!)
-- Comprehensive token planning: the PR itself is coming soon to a PR near you
+- Comprehensive token planning and research
 - A bunch of [fixes](https://github.com/uswds/uswds/issues?q=is%3Aissue%20state%3Aclosed) ([here](https://github.com/uswds/uswds/pulls?q=is%3Apr+is%3Aclosed) and [here too](https://github.com/uswds/uswds-site/pulls?q=is%3Apr+is%3Aclosed))
+- Updating the [legacy SASS `if()` to the official CSS `if()` syntax](https://sass-lang.com/documentation/breaking-changes/if-function/) 
 
 ### In progress
 - Research on internal tools and setup that may become external
 - Auditing contributions to the develop branch since 3.13.0
 - Prep for a brief USWDS office half hour (see [#uswds-public](https://designsystem.digital.gov/about/community/)); more to come
 - Continuing PR triage and review
-- Updating the [legacy SASS `if()` to the official CSS `if()` syntax](https://sass-lang.com/documentation/breaking-changes/if-function/) 
+- Gathering feedback on the token planning and research
 
 ### On hold
 - Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2)
