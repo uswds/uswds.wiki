@@ -1,5 +1,27 @@
 # USWDS shipping news 2026
 
+## early August 2026
+
+Welcome (back?)! :wave: 
+
+### Completed
+- Published [Range slider component accessibility checklist page](https://designsystem.digital.gov/components/range-slider/accessibility-tests/) ([PR](https://github.com/uswds/uswds-site/issues/3129)) — this was the very last accessibility testing page we were intending to launch! :tada:
+- Lots of [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) and talking to members of the broader community
+- (more to come!)
+
+### In progress
+- Preparing USWDS 3.14.0 release (early stages, though: setting up the checklist, [milestone](https://github.com/uswds/uswds-site/milestone/84?closed=1), etc.)
+
+### On hold
+- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2)
+
+### Risks
+- Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
+
+### Upcoming
+- Evaluate character count and date picker
+- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
+
 ## late July 2026
 
 Hi! Glad you're here. :wave: 
