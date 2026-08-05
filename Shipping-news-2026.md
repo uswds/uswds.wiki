@@ -27,7 +27,6 @@ Welcome (back?)! :wave:
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
 
 ### Upcoming
-- Evaluate character count and date picker
 - Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
 
 ## late July 2026
