@@ -6,14 +6,22 @@ Welcome (back?)! :wave:
 
 ### Completed
 - Published [Range slider component accessibility checklist page](https://designsystem.digital.gov/components/range-slider/accessibility-tests/) ([PR](https://github.com/uswds/uswds-site/issues/3129)) — this was the very last accessibility testing page we were intending to launch! :tada:
+- Accessibility PR review: [Breadcrumb: wrap by default instead of truncating](https://github.com/uswds/uswds/pull/6722)
+
 - Lots of [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) and talking to members of the broader community
 - (more to come!)
 
 ### In progress
 - Preparing USWDS 3.14.0 release (early stages, though: setting up the checklist, [milestone](https://github.com/uswds/uswds-site/milestone/84?closed=1), etc.)
+- Accessibility improvements:
+  - [Character count: Improve over-limit screen reader announcements](https://github.com/uswds/uswds/pull/6767)
+  - [Memorable date: Adjusting date hint text and format](https://github.com/uswds/uswds/pull/6725)
+  - [Date picker: Improve calendar keyboard and VoiceOver behavior](https://github.com/uswds/uswds/pull/6750)
+  - [Date picker: Improve touch readout and weekday header announcements](https://github.com/uswds/uswds/pull/6758)
+  - [Alert: Introduce meaningful text to convey status](https://github.com/uswds/uswds/issues/6539#issuecomment-5073133725) (after sharing with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2))
+
 
 ### On hold
-- Sharing proposed new alert component guidance with [#uswds-public](https://designsystem.digital.gov/about/community/#join-the-community-2)
 
 ### Risks
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
@@ -63,7 +71,7 @@ Why hello again! :wave: And happy birthday, America! :us: :tada:
 - Automating [Past contributor list](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md#past-contributors) (thanks [@DinneK](https://github.com/DinneK)!)
 - Public Sans dependency debt work
 - [Published the link](https://github.com/uswds/uswds-site/pull/3229) to the [Accessibility test page](https://designsystem.digital.gov/components/language-selector/accessibility-tests/) on the [Language selector component page](https://designsystem.digital.gov/components/language-selector/)
-- Fixed [Modal component reading content twice](https://github.com/uswds/uswds/pull/6703)
+- Accessibility fix: [Modal component reading content twice for screen readers](https://github.com/uswds/uswds/pull/6703)
 - Added a [workflow to identify unexpected changes](https://github.com/uswds/uswds/pull/6708), which will speed up PR review
 
 ### In progress
