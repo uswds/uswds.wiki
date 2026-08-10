@@ -4,6 +4,8 @@
 
 Welcome (back?)! :wave: 
 
+Anne's looking forward to the in-person Digital Experience Council meeting (in case any of y'all might be there) — please say hi!
+
 ### Completed
 - Published [Range slider component accessibility checklist page](https://designsystem.digital.gov/components/range-slider/accessibility-tests/) ([PR](https://github.com/uswds/uswds-site/issues/3129)) — this was the very last accessibility testing page we were intending to launch! :tada:
 - Accessibility PR review: [Breadcrumb: wrap by default instead of truncating](https://github.com/uswds/uswds/pull/6722)
@@ -22,7 +24,8 @@ Welcome (back?)! :wave:
 - Still shorthanded and therefore depending heavily on community contributions, which creates various bottlenecks
 
 ### Upcoming
-- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) 
+- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9)
+- Taking a look at where to focus becoming more AI- and agentic-coding-friendly 
 
 ## late July 2026
 
