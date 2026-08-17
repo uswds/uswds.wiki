@@ -1,5 +1,27 @@
 # USWDS shipping news 2026
 
+## mid-August 2026
+
+Why hello there! :wave: 
+
+### Completed
+- [Accordion's controls now default to the left (start) side](https://github.com/uswds/uswds/pull/6789) for most implementations, which is an [accessibility-focused and research-supported](https://github.com/uswds/uswds/discussions/6483) decision
+- [Fixed range slider's hint](https://github.com/uswds/uswds/pull/6811) to match other USWDS components — hint text is now above rather than below the control
+- [Dependency updates](https://github.com/uswds/uswds/pull/6791)
+- [3.14.0 release notes](https://github.com/uswds/uswds/issues/6809)
+- Lots of [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9), August's DX Council meeting (with Anne in person!), talking to members of the broader community, and [officially adding one](https://github.com/uswds/uswds/issues/6807) (welcome!)
+
+### In progress
+- Very close to launching the 3.14.0 release of USWDS — [3.14.0 milestone](https://github.com/uswds/uswds-site/milestone/84?closed=1), [documentation updates](https://github.com/uswds/uswds-site/pull/3282), and [release notes](https://github.com/uswds/uswds/issues/6809)
+- [USWDS open office hours](https://meet.google.com/ddo-rhod-xcc) (third Thursday of the month), August 20 at 1:30 pm ET / 12:30 pm CT / 11:30 am MT / 10:30 am PT 
+
+### Upcoming
+- Communications to support 3.14.0
+- Contribution cleanup after 3.14.0 launch
+- Thinking through both upstream and downstream effects of being a design system that you design design systems with (in today's environment)
+- Taking a look at where to focus to become more AI- and agentic-coding-friendly 
+- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9)
+
 ## early August 2026
 
 Welcome (back?)! :wave: 
