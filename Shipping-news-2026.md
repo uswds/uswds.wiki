@@ -1,5 +1,22 @@
 # USWDS shipping news 2026
 
+## late August / early September 2026
+
+Hello hello! :wave: 
+
+### Completed
+- [USWDS 3.14.0](https://github.com/uswds/uswds/discussions/6825) has launched! :rocket:
+- [Added a code review skill](https://github.com/uswds/uswds/pull/6837)
+
+### In progress
+- [AI readiness audit of USWDS](https://github.com/uswds/uswds/issues/6872), with some interesting results already
+- Code review automation
+- Communications
+
+### Upcoming
+- USWDS office hours have started on third Thursdays, typically at 1:30 ET; announcements about them will be in the [#uswds-public Slack channel](https://designsystem.digital.gov/about/community/#join-the-community-2)
+- Ongoing [consults](https://calendar.app.google/jCsvtBpLkVBhwJWg9) and support of other TTS and agency partners
+
 ## mid-August 2026
 
 Why hello there! :wave: 
