@@ -7,8 +7,6 @@ USWDS components and patterns have a [defined maturity lifecycle](https://design
 
 You can discuss ideas or approaches in this repo's Discussions: [both officially](https://github.com/uswds/uswds/discussions/5764) in the [Proposals section](https://github.com/uswds/uswds/discussions/categories/proposals), and more [casually in other areas](https://github.com/uswds/uswds/discussions). Community creations that may not be ready for evaluation to become part of the system but might be helpful to others can be posted and discussed in the [Community Assets section](https://github.com/uswds/uswds/discussions/categories/community-assets). 
 
-A current (**2026-era**) note: the lead of USWDS, [Anne](https://github.com/annepetersen) (hi! it's me :wave:), is the system's **only full-time federal employee**. While there are _many_ things that need work both in and related to USWDS, that limited staffing creates bottlenecks. 
-
 **USWDS currently depends heavily on its open source community's work**. You can [learn more on the main USWDS site](https://designsystem.digital.gov/about/contribute/) and find out how you can contribute at USWDS's [COMMUNITY.md](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md) and [CONTRIBUTING.md](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md).
 
 ## Issues and Pull Requests

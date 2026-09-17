@@ -1,5 +1,7 @@
 # USWDS shipping news 2026
 
+> **Community update — September 16, 2026:** For current questions, announcements, and community participation, use [USWDS GitHub Discussions](https://github.com/uswds/uswds/discussions). Entries below are historical updates; references to Slack, office hours, and meeting schedules describe what was available at the time.
+
 ## late August / early September 2026
 
 Hello hello! :wave: 

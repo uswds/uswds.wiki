@@ -1,7 +1,7 @@
 ## USWDS basics
 For repository-specific info, see the repository's [README](https://github.com/uswds/uswds?tab=readme-ov-file#united-states-web-design-system).
 
-Here’s how I think through and prioritize ("I" being [Anne Petersen](https://github.com/annepetersen), current USWDS lead: hi :wave:) USWDS work, from broadly to more specifically:
+These resources guide USWDS work, from broad principles to specific decisions:
 
 * [USWDS mission, vision, polestar](https://designsystem.digital.gov/about/)
 * [USWDS product values](https://designsystem.digital.gov/about/product-values/)
@@ -13,7 +13,7 @@ And then even more concretely — that is, the next level more tactical — here
 
 USWDS is an open source (and public domain!) product: you — yes, you! — [can get involved](https://github.com/uswds/uswds/blob/develop/CONTRIBUTING.md). 
 
-USWDS becomes a better system with [more community involvement](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md).
+USWDS becomes a better system with [more community involvement](https://github.com/uswds/uswds/blob/develop/COMMUNITY.md). Ask questions, share ideas, and connect with other users in [USWDS GitHub Discussions](https://github.com/uswds/uswds/discussions).
 
 ### History
 The U.S. Web Design System (USWDS) was created by a collaborative team at 18F and the U.S. Digital Service in 2015, under the guidance of an advisory board of talented, experienced government staff in the CFPB, the Food and Drug Administration, the Department of Veterans Affairs, the Social Security Administration, the Department of Education, the Internal Revenue Service, and GSA. USWDS is now a product of GSA’s [Technology Transformation Service](https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services), maintained by the Digital Services Division. Read about the [initial process](https://blog.18f.org/2015/09/28/web-design-standards/) and learn [where we’ve been and where we’re going](https://designsystem.digital.gov/about/monthly-calls/#september-2023-mission-vision-and-polestar).

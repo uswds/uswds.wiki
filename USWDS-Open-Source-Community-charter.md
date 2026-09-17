@@ -21,12 +21,12 @@ How will this Community make decisions when there is disagreement?
 
 **Where & how we communicate**
 
-[Google Group](https://groups.google.com/a/gsa.gov/g/uswds-community): conversations, announcements, process
+[USWDS GitHub Discussions](https://github.com/uswds/uswds/discussions): public conversations, announcements, and feedback
 
 ### Synchronous meetings
 **Who’s expected?**
 
-**How long / where?** e.g. Fifteen minutes Meet, move to Slack when people are unavailable
+**How long / where?** e.g. Fifteen minutes Meet, continue asynchronously in [USWDS GitHub Discussions](https://github.com/uswds/uswds/discussions) when people are unavailable
 Yesterday, Today, Blockers? Review Work in Progress? Open office hours?
 
 **Retros:** [frequency, method]

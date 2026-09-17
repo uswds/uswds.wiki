@@ -219,7 +219,7 @@ npm install --save-exact uswds@latest
 - - -
 
 #### Publicize the release
-- [ ] Post a message in the `#uswds-public` Slack channel linking to the release. Pin the message to the channel.
+- [ ] Announce the release in [USWDS GitHub Discussions](https://github.com/uswds/uswds/discussions), including a link to the release notes.
 
 - - -
 #### Setup the next draft release notes
@@ -248,6 +248,5 @@ npm install --save-exact uswds@latest
 [semver]: http://semver.org/
 [uswds on npm]: https://npmjs.com/package/uswds
 [what is npm]: https://docs.npmjs.com/getting-started/what-is-npm
-[Slack]: https://slack.com/
 [release candidates]: https://en.wikipedia.org/wiki/Software_release_life_cycle#Release_candidate
 [components.designsystem.digital.gov]: https://components.designsystem.digital.gov/
