@@ -1,5 +1,9 @@
-This is our official process for releasing new versions of the [U.S. Web Design
-System](https://designsystem.digital.gov).
+> **Historical reference:** This checklist predates the current release automation.
+> Use [Release operations](https://github.com/uswds/uswds/wiki/Release-operations)
+> and the linked workflows for current handoffs and recovery. Steps below must
+> not be treated as current publishing instructions.
+
+This page preserves earlier release-process context for the U.S. Web Design System.
 
 **Note: Running these steps while in a Google Hangout can degrade performance enough to cause a test failure. If you find tests timing out, try to shut down any concurrent intensive processes.**
 

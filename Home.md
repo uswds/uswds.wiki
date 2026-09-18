@@ -28,7 +28,8 @@ The U.S. Web Design System (USWDS) was created by a collaborative team at 18F an
 ## Planning
 
 ### [Release process](https://github.com/uswds/uswds/wiki/Release-process)
-How to cut new USWDS releases, step by step.
+Historical release context. For current workflow handoffs and recovery, see
+[Release operations](https://github.com/uswds/uswds/wiki/Release-operations).
 
 ### [Workflow](https://github.com/uswds/uswds/wiki/Workflow)
 The process the USWDS internal team uses for incoming issues and pull requests.
